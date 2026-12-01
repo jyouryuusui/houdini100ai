@@ -40,6 +40,7 @@ python scripts/add_initial.py
 # ネイティブHoudiniによるHIPノード／配布検証結果を用意した後
 python scripts/add_hip_learning.py
 python scripts/add_hip_index.py
+python scripts/minimalize.py
 python scripts/verify.py
 ```
 
