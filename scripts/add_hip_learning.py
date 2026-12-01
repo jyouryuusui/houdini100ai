@@ -11,7 +11,9 @@ def zip_has_preview(p):
   with zipfile.ZipFile(p) as z:return 'preview.webp' in z.namelist()
  except Exception:return False
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-publish=os.environ.get('PUBLISH_HIPS')=='1'
+release_tag=os.environ.get('HIP_RELEASE_TAG','')
+publish=bool(release_tag)
+release_base='https://github.com/jyouryuusui/houdini100ai/releases/download/'+release_tag
 manifest={r['id']:r for r in load(S/'accepted_solaris_v014.json')}
 works=load(D/'data/works.json')
 feedback=collections.defaultdict(list)
@@ -23,12 +25,15 @@ types={
 def desc(t):return types.get(t.split('::')[0],'ノードのパラメータ・接続先を確認')
 def count_desc(nodes):return collections.Counter(n['type'] for n in nodes)
 def fmt(x):return f'{float(x):.2f}' if x not in ('',None) else '欠測'
-downloads=D/'downloads';downloads.mkdir(exist_ok=True)
+downloads=A/'ready_zips';downloads.mkdir(exist_ok=True)
 result=[]
 for w in works:
  i=w['id']; mf=manifest[i]; rec=load(A/(i+'.json')); nodes=rec['nodes']; by={n['path']:n for n in nodes}; cats=collections.Counter(n['category'] for n in nodes)
  packpath=A/(i+'_package.json'); pack=load(packpath) if packpath.exists() else None
  ready=bool(pack and pack['status']=='READY')
+ relocation=load(A/'relocation_results'/(i+'.json')) if (A/'relocation_results'/(i+'.json')).exists() else None
+ verified=bool(relocation and relocation['status']=='PASS' and ready and relocation['hip_sha256']==pack['public_sha256'])
+ assert not publish or verified,(i,'relocation not verified')
  stage_receipt=A/(i+'_stage.json'); stage_audit=load(stage_receipt) if stage_receipt.exists() else None
  imp=load(A/(i+'_imports.json')) if (A/(i+'_imports.json')).exists() else {}
  sel=imp.get('sceneimport',{}); tokens=(sel.get('objects','')+' '+sel.get('forceobjects','')).split(); excluded=sel.get('excludeobjects','').split()
@@ -71,9 +76,10 @@ for w in works:
  for n in examples:lines+=['- `'+(', '.join(n['inputs'][:4]) or '(入力なし)')+'` → `'+n['path']+'`（'+n['type']+'）。'+desc(n['type'])+'。']
  if sel:lines+=['','### Scene Importの実指定','- Objects: `'+sel.get('objects','')+'`','- Force Objects: `'+sel.get('forceobjects','')+'`','- Exclude Objects: `'+sel.get('excludeobjects','')+'`','上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。']
  if imp.get('materials'):lines+=['','### マテリアルノード（OBJ側の記録）']+['- `'+m['path']+'`（'+m['type']+'）' for m in imp['materials']]
- lines+=['','上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。','','### Solaris / LOP の実接続','```text']+stage_lines+['```','', 'Scene Import → 個別ルック設定 → Karma Render Settings の流れを基本とし、作品によって光源・ボリューム・レイヤー復旧の追加ノードがあります。','', '### 全ノード接続データ','[nodes.json](nodes.json) にパス・カテゴリ・ノードタイプ・入力ノードを格納。','','## ファイルの使い方',f'Houdini 22.0.466 / Houdini Indie形式 (.hiplc)。採用フレーム: {mf["frame"]}。ZIPを解凍してHIPを開き、/stageの最終レンダー設定を確認します。']
+ lines+=['','上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。','','### Solaris / LOP の実接続','```text']+stage_lines+['```','', 'Scene Import → 個別ルック設定 → Karma Render Settings の流れを基本とし、作品によって光源・ボリューム・レイヤー復旧の追加ノードがあります。','', '### 全ノード接続データ','[nodes.json](nodes.json) にパス・カテゴリ・ノードタイプ・入力ノードを格納。','','## ファイルの使い方',f'Houdini 22.0.466 / Houdini Indie形式 (.hiplc)。採用フレーム: {mf["frame"]}。ZIPを解凍してHIPを開き、/stageの最終レンダー設定を確認します。HIP位置を基準とする $HIP で参照を解決し、追加の render.py はプロジェクトディレクトリを $JOB に設定します。Houdiniの hythonで render.py を実行すると採用フレームをレンダーします。']
  if ready:
-  lines += [f'公開用HIPは元の採用ファイルから複製。出力パスと必要な外部参照を相対化し、再読込とノードトポロジー一致を確認しました。変更パラメータ: {len(pack["changed"])}件。','元のファイルとのバイト一致ではなく、ノード構成を保持した配布用コピーです。公開用コピーを独立環境で再レンダーした保証はありません。']
+  lines += [f'公開用HIPは元の採用ファイルから複製。出力パスと必要な外部参照を相対化し、再読込とノードトポロジー一致を確認しました。変更パラメータ: {len(pack["changed"])}件。','元のファイルとのバイト一致ではなく、ノード構成を保持した配布用コピーです。同一PCの別ディレクトリにZIPを展開し、採用フレームを再レンダーして比較しました。別OS・GPUでの同一性は未検証です。']
+  if verified:lines += [f'移設レンダー: PASS。表示RGB平均絶対誤差（0–1正規化） {relocation["display_mae"]:.6f}、平均表示輝度比 {relocation["display_mean_luminance_ratio"]:.6f}。']
   if stage_audit:
    lines += [f'配布コピーのUSDステージ検査: {stage_audit["status"]}（{stage_audit.get("prims",0)} prims、カメラ {len(stage_audit.get("cameras",[]))}）。画像の同一性検証ではありません。']
   if pack['assets']:
@@ -86,23 +92,26 @@ for w in works:
  md.write_text('\n'.join(lines)+'\n',encoding='utf8')
  zipname=f'{i}_solaris_project.zip'; z=downloads/zipname
  if ready:
-  if not z.exists() or not zip_has_preview(z) or publish:
+  if publish:
+   assert verified and z.is_file() and zip_has_preview(z),(i,'Release package missing or unverified')
+  elif verified or not z.exists() or not zip_has_preview(z):
    with zipfile.ZipFile(z,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=5) as zz:
     for f in studio.rglob('*'):
      if f.is_file():zz.write(f,arcname=f.relative_to(studio).as_posix())
-    zz.writestr('README.md',md.read_text(encoding='utf8').replace('../../assets/works/'+i+'/final.webp','preview.webp'));zz.write(graph,'nodes.json');zz.write(D/'assets/works'/i/'final.webp','preview.webp')
+    zz.writestr('README.md',md.read_text(encoding='utf8').replace('../../assets/works/'+i+'/final.webp','preview.webp'));zz.write(graph,'nodes.json');zz.write(D/'assets/works'/i/'final.webp','preview.webp');zz.write(P/'scripts/render_portable.py','render.py');zz.writestr('project.json',json.dumps({'id':i,'hip':i+'_solaris.hiplc','frame':mf['frame'],'method':'separate_layers' if i=='013' else 'flatten_husk','resolution':mf['resolution']},indent=2))
+    if verified:zz.writestr('verification.json',json.dumps(relocation,indent=2))
     zz.writestr('render/README.txt','Render output directory.\n')
     zz.writestr('cache/README.txt','Cache output directory.\n')
    assert z.stat().st_size<100*1024*1024,(i,z.stat().st_size)
-  link=f'<a class="button primary" href="../../downloads/{zipname}" download>HIP + 素材 ZIP ({z.stat().st_size/1048576:.1f} MB)</a>'
+  link=f'<a class="button primary" href="{release_base}/{zipname}">HIP + 素材 ZIP ({z.stat().st_size/1048576:.1f} MB)</a>'
  else:link='<span class="muted">HIP配布準備中</span>'
  if not publish:link='<span class="muted">HIP ZIP: 移植性検証中</span>'
  # Link source markdown and machine-readable node inventory, and expose readable key nodes on site.
  block=f'<section id="hip-learning"><h2>HIPを開いて学ぶ</h2><p>{link} <a class="button" href="README.md" download>解説 Markdown</a> <a class="button" href="nodes.json" download>全ノード JSON</a></p><p class="muted">Houdini 22.0.466 / Indie (.hiplc)。採用フレーム {mf["frame"]}。ZIPはダウンロード時のみ転送されます。</p><div class="stats"><div><strong>{len(nodes):,}</strong>抽出ノード</div><div><strong>{len(sop):,}</strong>SOP</div><div><strong>{len(stage)}</strong>LOP</div></div><h3>主な形状ネットワーク</h3><div class="tablewrap"><table><thead><tr><th>OBJ</th><th>SOP数</th><th>主なノード</th></tr></thead><tbody>'+''.join(f'<tr><td>{esc(g[0])}</td><td>{g[1]}</td><td>{esc(g[2])}</td></tr>' for g in groups[:12])+'</tbody></table></div><h3>実際のノード接続例</h3><ul>'+''.join(f'<li><code>{esc(", ".join(n["inputs"][:3]) or "(入力なし)")}</code> → <code>{esc(n["path"])}</code>（{esc(n["type"])}）: {esc(desc(n["type"]))}</li>' for n in examples)+'</ul><h3>Solarisの構成</h3><pre class="nodegraph">'+esc('\n'.join(stage_lines))+'</pre>'
  if sel:block+='<h3>最終Solaris Scene Importの指定</h3><pre class="nodegraph">'+esc('Objects: '+sel.get('objects','')+'\nForce Objects: '+sel.get('forceobjects','')+'\nExclude: '+sel.get('excludeobjects',''))+'</pre><small>後続LOPの可視性調整もあり、取込対象がすべて画面に現れるとは限りません。</small>'
  if fb:block+='<h3>人間のディレクション</h3><ul>'+''.join('<li>'+esc(x)+'</li>' for x in fb)+'</ul>'
- block+='<small>抽出には非表示・履歴ノードを含みます。ロック済みHDA内部は除外。実際の形状処理はHIPで確認してください。配布用コピーの独立再レンダーまでは保証していません。</small></section>'
+ block+='<small>抽出には非表示・履歴ノードを含みます。ロック済みHDA内部は除外。実際の形状処理はHIPで確認してください。同一PCの別ディレクトリで採用フレームの再レンダーを確認。別OS・GPUでの同一性は未検証。</small></section>'
  file=folder/'index.html'; t=file.read_text(encoding='utf8');t=re.sub(r'<section id="hip-learning">.*?</section>','',t,flags=re.S); t=t.replace('</main>',block+'</main>');file.write_text(t,encoding='utf8')
- result.append({'id':i,'title':w['title'],'node_count':len(nodes),'sop_count':len(sop),'lop_count':len(stage),'package_status':'ready' if ready and publish else 'pending','zip_bytes':z.stat().st_size if ready and publish else None,'zip_sha256':sha(z) if ready and publish else None,'public_hip_sha256':pack.get('public_sha256') if ready and publish else None,'assets':len(pack['assets']) if ready else None})
+ result.append({'id':i,'title':w['title'],'node_count':len(nodes),'sop_count':len(sop),'lop_count':len(stage),'package_status':'ready' if ready and publish else 'pending','download_url':f'{release_base}/{zipname}' if ready and publish else None,'title_ja':w.get('title_ja'),'zip_bytes':z.stat().st_size if ready and publish else None,'zip_sha256':sha(z) if ready and publish else None,'public_hip_sha256':pack.get('public_sha256') if ready and publish else None,'assets':len(pack['assets']) if ready else None})
 (D/'data/hip-index.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf8')
 print('Markdown',len(result),'ready',sum(x['package_status']=='ready' for x in result),'zip bytes',sum(x['zip_bytes'] or 0 for x in result))
