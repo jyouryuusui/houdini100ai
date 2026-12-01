@@ -1,0 +1,81 @@
+# 099 The Paper Observatory
+
+![最終作品](../../assets/works/099/final.webp)
+
+## 制作の狙い
+紙の層で構成した天体観測の世界を作る。
+
+- 技術・観察点: 月・星・紙の階層と柔らかな拡散光。
+- この作例から学ぶこと: 主役・題材を見直した後の表現を比較する。
+- 根拠の範囲: 最終作品の題材とレビューに基づく編集上の解説
+
+## 初稿から最終へ
+初稿: The Resonance Pendulum Chamber。最終: The Paper Observatory。作品番号で対応付けています。
+
+題材変更があるため、同一形状のレンダラー比較ではありません。
+
+個別の人間指示は抽出済み59件の範囲では確認されていません。
+
+### 最終のルック判断（AIレビュー記録）
+Paper layers distinct, stars and moon clear, no lost motifs; soft diffuse paper-like finish. No stronger contrast needed.
+
+表示輝度比 1.09（最終／Mantra原版）。最終レンダー実測 22.75 秒。これは個別の成功記録で、全制作時間や品質スコアではありません。
+
+## HIPの構成（Houdini 22.0.466で実読込）
+抽出ノード数: **65**。Manager 9 / Object 19 / Sop 18 / Driver 1 / Vop 15 / Lop 3。
+ロック済みHDA内部は展開していません。非表示・旧版のノードも含み、すべてが最終画面に寄与するとは限りません。
+
+### OBJ / SOP の主要サブネット
+| OBJ | SOP数 | 頻出ノードタイプ |
+| --- | ---: | --- |
+| /obj/PAPER_THEATRE_CAMERA | 3 | add×1, file×1, xform×1 |
+| /obj/PAPER_BACK | 1 | python×1 |
+| /obj/PAPER_FRAME | 1 | python×1 |
+| /obj/PAPER_FRAME_INLAY | 1 | python×1 |
+| /obj/PAPER_MOON | 1 | python×1 |
+| /obj/PAPER_STARS | 1 | python×1 |
+| /obj/PAPER_SUMMIT | 1 | python×1 |
+| /obj/PAPER_SNOW | 1 | python×1 |
+| /obj/PAPER_MIDDLE | 1 | python×1 |
+| /obj/PAPER_NEAR | 1 | python×1 |
+| /obj/PAPER_PINES | 1 | python×1 |
+| /obj/PAPER_WAVE_A | 1 | python×1 |
+| /obj/PAPER_FOAM | 1 | python×1 |
+| /obj/PAPER_WAVE_B | 1 | python×1 |
+| /obj/PAPER_WAVE_C | 1 | python×1 |
+| /obj/PAPER_STUDIO | 1 | python×1 |
+
+### SOPノードタイプの内訳と役割
+| タイプ | 個数 | 一般的な役割 |
+| --- | ---: | --- |
+| python | 15 | Pythonによるカスタム処理 |
+| add | 1 | 点・線の生成／接続 |
+| file | 1 | 外部ジオメトリを読み込む |
+| xform | 1 | 配置・回転・スケールの調整 |
+
+### 形状の工夫を確認できる実際の接続例
+- `/obj/PAPER_THEATRE_CAMERA/file1` → `/obj/PAPER_THEATRE_CAMERA/xform1`（xform）。配置・回転・スケールの調整。
+
+上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
+
+### Solaris / LOP の実接続
+```text
+(入力なし) → /stage/SOLARIS_ACCEPTED_OBJ [sceneimport::2.0]
+/stage/INDIVIDUAL_ART_DIRECTION → /stage/KARMA_XPU_ART_DIRECTED [karmarendersettings]
+/stage/SOLARIS_ACCEPTED_OBJ → /stage/INDIVIDUAL_ART_DIRECTION [pythonscript]
+```
+
+Scene Import → 個別ルック設定 → Karma Render Settings の流れを基本とし、作品によって光源・ボリューム・レイヤー復旧の追加ノードがあります。
+
+### 全ノード接続データ
+[nodes.json](nodes.json) にパス・カテゴリ・ノードタイプ・入力ノードを格納。
+
+## ファイルの使い方
+Houdini 22.0.466 / Houdini Indie形式 (.hiplc)。採用フレーム: 1。ZIPを解凍してHIPを開き、/stageの最終レンダー設定を確認します。
+公開用HIPは元の採用ファイルから複製。出力パスと必要な外部参照を相対化し、再読込とノードトポロジー一致を確認しました。変更パラメータ: 2件。
+元のファイルとのバイト一致ではなく、ノード構成を保持した配布用コピーです。公開用コピーを独立環境で再レンダーした保証はありません。
+
+静止画用の選択フレームを対象としています。全フレームのシミュレーションキャッシュは配布しません。
+
+## 検証の範囲
+画像は採用時のレンダリング結果。技術・画像レビューは、人間の個別最終承認や第三者による独立品質評価、物理的妥当性を証明するものではありません。

@@ -16,11 +16,13 @@ for f in pages:
  for t in s.select("img"):
   if not t.get("alt"):errors.append((str(f),"missing alt"))
  if re.search(r"[A-Z]:\\\\|file://|data:image",f.read_text(encoding="utf8")):errors.append((str(f),"private/embedded"))
-assert len(pages)==106,len(pages)
-for route in ["gallery","migration","intent"]:
+assert len(pages)==109,len(pages)
+for route in ["gallery","migration","intent","initial","evolution","hip"]:
  s=B((p/route/"index.html").read_text(encoding="utf8"),"html.parser")
  assert len(s.select("[data-search]"))==100
 for f in p.rglob("*.webp"):
  with Image.open(f) as im: im.verify()
 print("pages",len(pages),"images",len(list(p.rglob("*.webp"))),"errors",errors,"total bytes",sum(f.stat().st_size for f in p.rglob("*") if f.is_file()))
 assert not errors
+
+
