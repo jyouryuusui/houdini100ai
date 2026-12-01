@@ -27,17 +27,17 @@ Nearly original luminance, attractive knot distinction and smooth round podium, 
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 155 | color×32, material×32, xform×25, box×20, polybevel::3.0×20 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_064_PAVILION02 | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/TREFOIL064_PAVILION02 | 1 | python×1 |
-| /obj/TREFOIL_ELLIPTIC_STONE_PODIUM | 1 | stash×1 |
-| /obj/TREFOIL_SEAMLESS_ATMOSPHERE | 1 | stash×1 |
+| /obj/ASSET（取込対象） | 155 | color×32, material×32, xform×25, box×20, polybevel::3.0×20 |
+| /obj/CAM_064_PAVILION02（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/TREFOIL_ELLIPTIC_STONE_PODIUM（取込対象） | 1 | stash×1 |
+| /obj/TREFOIL_SEAMLESS_ATMOSPHERE（取込対象） | 1 | stash×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/TREFOIL064_PAVILION02（履歴等） | 1 | python×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -55,13 +55,38 @@ Nearly original luminance, attractive knot distinction and smooth round podium, 
 | null | 2 | ノードのパラメータ・接続先を確認 |
 | normal | 2 | 法線の調整 |
 | file | 2 | 外部ジオメトリを読み込む |
-| stash | 2 | ノードのパラメータ・接続先を確認 |
+| stash | 2 | HIP内に保存したジオメトリを再利用 |
 | torus | 1 | 環状形状 |
 | sphere | 1 | 球状形状 |
 | python | 1 | Pythonによるカスタム処理 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_064_PAVILION02/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/ASSET/WORLD_ASSEMBLY` → `/obj/ASSET/FINISH_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/TREFOIL_ELLIPTIC_STONE_PODIUM/MESH`（stash）。HIP内に保存したジオメトリを再利用。
 - `/obj/ASSET/BOX_0013` → `/obj/ASSET/BOX_0013_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/TREFOIL_ELLIPTIC_STONE_PODIUM /obj/TREFOIL_SEAMLESS_ATMOSPHERE /obj/TREFOIL064_SKY_AMBER02 /obj/TREFOIL064_SKY_COLD02 /obj/TREFOIL064_FILL02 /obj/CAM_064_PAVILION02`
+- Force Objects: `/obj/ASSET /obj/TREFOIL_ELLIPTIC_STONE_PODIUM /obj/TREFOIL_SEAMLESS_ATMOSPHERE /obj/TREFOIL064_SKY_AMBER02 /obj/TREFOIL064_SKY_COLD02 /obj/TREFOIL064_FILL02 /obj/CAM_064_PAVILION02`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/TREFOIL_MAIN_V002`（principledshader::2.0）
+- `/mat/TREFOIL_GUIDES_V002`（principledshader::2.0）
+- `/mat/TREFOIL064_MATTE02`（principledshader::2.0）
+- `/mat/TREFOIL_ELLIPTIC_STONE_PODIUM_MATERIAL`（principledshader::2.0）
+- `/mat/TREFOIL_SEAMLESS_ATMOSPHERE_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

@@ -26,13 +26,13 @@ Bright cyan graphic marks and stronger tonal field; no lost linework.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 1693 | color×473, material×473, xform×248, tube×226, sphere×225 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
+| /obj/ASSET（取込対象） | 1693 | color×473, material×473, xform×248, tube×226, sphere×225 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -53,7 +53,26 @@ Bright cyan graphic marks and stronger tonal field; no lost linework.
 | file | 1 | 外部ジオメトリを読み込む |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/ASSET/WORLD_ASSEMBLY` → `/obj/ASSET/FINISH_NORMALS`（normal）。法線の調整。
 - `/obj/ASSET/BOX_0454` → `/obj/ASSET/BOX_0454_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Force Objects: `/obj/ASSET /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

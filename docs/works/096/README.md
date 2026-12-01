@@ -26,42 +26,42 @@ White architectural model brightly readable, orange accent and layers intact, so
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ACOUSTIC_FIELD | 5 | null×2, file×1, attribwrangle×1, normal×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_PLAN | 3 | add×1, file×1, xform×1 |
-| /obj/EXHIBIT_PLINTH | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/PLINTH_SHADOW_GAP | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/GALLERY_FLOOR | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RIGID_NORTH | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RIGID_CENTER | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RIGID_SOUTH | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/LINTEL | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RULER_m9_12 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RULER_9_12 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/END_m10_12 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/END_14_12 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/REAR_WALL | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/COLUMN_00 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/COLUMN_01 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/COLUMN_02 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/COLUMN_03 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/COLUMN_04 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/CANOPY | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_00 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_01 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_02 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_03 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_04 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_05 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_06 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/ROOF_RIB_07 | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/TITLE_LEDGE | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/FOCUS | 2 | control×1, add×1 |
-| /obj/RULER_TICKS | 1 | attribwrangle×1 |
-| /obj/TITLE | 1 | font×1 |
-| /obj/SUBTITLE | 1 | font×1 |
-| /obj/APERTURE_A | 1 | font×1 |
-| /obj/APERTURE_B | 1 | font×1 |
+| /obj/ACOUSTIC_FIELD（取込対象） | 5 | null×2, file×1, attribwrangle×1, normal×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/EXHIBIT_PLINTH（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/PLINTH_SHADOW_GAP（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/GALLERY_FLOOR（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RIGID_NORTH（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RIGID_CENTER（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RIGID_SOUTH（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/LINTEL（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RULER_m9_12（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RULER_9_12（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/END_m10_12（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/END_14_12（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/REAR_WALL（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/COLUMN_00（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/COLUMN_01（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/COLUMN_02（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/COLUMN_03（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/COLUMN_04（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/CANOPY（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_00（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_01（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_02（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_03（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_04（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_05（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_06（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/ROOF_RIB_07（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/TITLE_LEDGE（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RULER_TICKS（取込対象） | 1 | attribwrangle×1 |
+| /obj/TITLE（取込対象） | 1 | font×1 |
+| /obj/SUBTITLE（取込対象） | 1 | font×1 |
+| /obj/APERTURE_A（取込対象） | 1 | font×1 |
+| /obj/APERTURE_B（取込対象） | 1 | font×1 |
+| /obj/CAM_PLAN（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/FOCUS（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -79,7 +79,22 @@ White architectural model brightly readable, orange accent and layers intact, so
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/ACOUSTIC_FIELD/READ_FDTD_PRESSURE` → `/obj/ACOUSTIC_FIELD/SIGNED_PRESSURE_DISPLAY`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/ACOUSTIC_FIELD/READ_FDTD_PRESSURE`（file）。外部ジオメトリを読み込む。
+- `/obj/ACOUSTIC_FIELD/SIGNED_PRESSURE_DISPLAY` → `/obj/ACOUSTIC_FIELD/FIELD_NORMALS`（normal）。法線の調整。
 - `/obj/CANOPY/FORM` → `/obj/CANOPY/SOFT_EDGES`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ACOUSTIC_FIELD /obj/EXHIBIT_PLINTH /obj/PLINTH_SHADOW_GAP /obj/GALLERY_FLOOR /obj/RIGID_NORTH /obj/RIGID_CENTER /obj/RIGID_SOUTH /obj/LINTEL /obj/RULER_m9_12 /obj/RULER_9_12 /obj/END_m10_12 /obj/END_14_12 /obj/RULER_TICKS /obj/REAR_WALL /obj/COLUMN_00 /obj/COLUMN_01 /obj/COLUMN_02 /obj/COLUMN_03 /obj/COLUMN_04 /obj/CANOPY /obj/ROOF_RIB_00 /obj/ROOF_RIB_01 /obj/ROOF_RIB_02 /obj/ROOF_RIB_03 /obj/ROOF_RIB_04 /obj/ROOF_RIB_05 /obj/ROOF_RIB_06 /obj/ROOF_RIB_07 /obj/TITLE_LEDGE /obj/TITLE /obj/SUBTITLE /obj/APERTURE_A /obj/APERTURE_B /obj/SUN_WINDOW /obj/BOUNCE /obj/DAYLIGHT /obj/CAM_HERO`
+- Force Objects: `/obj/ACOUSTIC_FIELD /obj/EXHIBIT_PLINTH /obj/PLINTH_SHADOW_GAP /obj/GALLERY_FLOOR /obj/RIGID_NORTH /obj/RIGID_CENTER /obj/RIGID_SOUTH /obj/LINTEL /obj/RULER_m9_12 /obj/RULER_9_12 /obj/END_m10_12 /obj/END_14_12 /obj/RULER_TICKS /obj/REAR_WALL /obj/COLUMN_00 /obj/COLUMN_01 /obj/COLUMN_02 /obj/COLUMN_03 /obj/COLUMN_04 /obj/CANOPY /obj/ROOF_RIB_00 /obj/ROOF_RIB_01 /obj/ROOF_RIB_02 /obj/ROOF_RIB_03 /obj/ROOF_RIB_04 /obj/ROOF_RIB_05 /obj/ROOF_RIB_06 /obj/ROOF_RIB_07 /obj/TITLE_LEDGE /obj/TITLE /obj/SUBTITLE /obj/APERTURE_A /obj/APERTURE_B /obj/SUN_WINDOW /obj/BOUNCE /obj/DAYLIGHT /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/TRAVERTINE`（principledshader::2.0）
+- `/mat/PALE_LIMESTONE`（principledshader::2.0）
+- `/mat/BRONZE`（principledshader::2.0）
+- `/mat/INK`（principledshader::2.0）
+- `/mat/PRESSURE_ENAMEL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

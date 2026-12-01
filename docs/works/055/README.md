@@ -26,16 +26,16 @@ Fullres 105.5% source mean and 117% central mean. Actual off-camera reflectors p
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 53 | color×12, material×12, add×10, polywire×8, xform×3 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC055_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC055_HERO | 2 | object_merge×1, normal×1 |
-| /obj/AC055_FIELD | 1 | python×1 |
+| /obj/AC055_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC055_HERO（取込対象） | 2 | object_merge×1, normal×1 |
+| /obj/AC055_FIELD（取込対象） | 1 | python×1 |
+| /obj/ASSET（履歴等） | 53 | color×12, material×12, add×10, polywire×8, xform×3 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -57,12 +57,27 @@ Fullres 105.5% source mean and 117% central mean. Actual off-camera reflectors p
 | python | 1 | Pythonによるカスタム処理 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/MESH_0001` → `/obj/ASSET/MESH_0001_Cd`（color）。色属性の設定。
-- `/obj/ASSET/MESH_0001_Cd` → `/obj/ASSET/MESH_0001_MAT`（material）。材質割当。
-- `/obj/ASSET/TUBE_0002` → `/obj/ASSET/TUBE_0002_PLACE`（xform）。配置・回転・スケールの調整。
-- `/obj/ASSET/TUBE_0002_PLACE` → `/obj/ASSET/TUBE_0002_PLACE_Cd`（color）。色属性の設定。
-- `/obj/ASSET/TUBE_0002_PLACE_Cd` → `/obj/ASSET/TUBE_0002_PLACE_MAT`（material）。材質割当。
-- `/obj/ASSET/TORUS_0003` → `/obj/ASSET/TORUS_0003_PLACE`（xform）。配置・回転・スケールの調整。
+- `(入力なし)` → `/obj/AC055_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC055_HERO/SOURCE_HERO_ONLY` → `/obj/AC055_HERO/HERO_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC055_FIELD/GRADIENT_CARD`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/AC055_HERO /obj/AC055_FIELD /obj/AC055_KEY /obj/AC055_FILL /obj/AC055_RIM /obj/AC055_CAM`
+- Force Objects: `/obj/AC055_HERO /obj/AC055_FIELD /obj/AC055_KEY /obj/AC055_FILL /obj/AC055_RIM /obj/AC055_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC055_FIELD_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

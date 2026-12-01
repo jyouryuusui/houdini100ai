@@ -26,23 +26,23 @@ Native fog shader and light links restored, warm/cool stone relief and blue coas
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/OBSERVATORY | 255 | xform×57, color×57, material×57, tube×33, box×23 |
-| /obj/ASH_TERRAIN | 8 | file×1, object_merge×1, switch×1, convertheightfield×1, attribwrangle×1 |
-| /obj/SPECTRAL_SEA | 8 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
-| /obj/DISTANT_RIDGE_0 | 6 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
-| /obj/DISTANT_RIDGE_1 | 6 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
-| /obj/EROSION_NATIVE | 5 | heightfield_erode::3.0×2, heightfield×1, volumewrangle×1, null×1 |
-| /obj/SKY_BACKDROP | 5 | sphere×1, attribwrangle×1, material×1, normal×1, null×1 |
-| /obj/BASALT_JOINTS | 4 | attribwrangle×1, material×1, normal×1, null×1 |
-| /obj/STATIC_COAST_MIST | 4 | volume×1, volumewrangle×1, material×1, null×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/SUN_BREAK_TARGET | 2 | control×1, add×1 |
-| /obj/OVERCAST_FILL_TARGET | 2 | control×1, add×1 |
-| /obj/SEA_SOFTBOX_TARGET | 2 | control×1, add×1 |
-| /obj/STATION_INTERIOR_TARGET | 2 | control×1, add×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
-| /obj/CLIFF_FILL_TARGET | 2 | control×1, add×1 |
+| /obj/OBSERVATORY（取込対象） | 255 | xform×57, color×57, material×57, tube×33, box×23 |
+| /obj/ASH_TERRAIN（取込対象） | 8 | file×1, object_merge×1, switch×1, convertheightfield×1, attribwrangle×1 |
+| /obj/SPECTRAL_SEA（取込対象） | 8 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
+| /obj/DISTANT_RIDGE_0（取込対象） | 6 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
+| /obj/DISTANT_RIDGE_1（取込対象） | 6 | attribwrangle×2, grid×1, material×1, normal×1, null×1 |
+| /obj/EROSION_NATIVE（取込対象） | 5 | heightfield_erode::3.0×2, heightfield×1, volumewrangle×1, null×1 |
+| /obj/SKY_BACKDROP（取込対象） | 5 | sphere×1, attribwrangle×1, material×1, normal×1, null×1 |
+| /obj/BASALT_JOINTS（取込対象） | 4 | attribwrangle×1, material×1, normal×1, null×1 |
+| /obj/STATIC_COAST_MIST（取込対象） | 4 | volume×1, volumewrangle×1, material×1, null×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SUN_BREAK_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/OVERCAST_FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SEA_SOFTBOX_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/STATION_INTERIOR_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
+| /obj/CLIFF_FILL_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -75,7 +75,27 @@ Native fog shader and light links restored, warm/cool stone relief and blue coas
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/ASH_TERRAIN/SURFACE` → `/obj/ASH_TERRAIN/ASH_VARIATION`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/ASH_TERRAIN/NATIVE_EROSION_CACHE`（file）。外部ジオメトリを読み込む。
+- `/obj/ASH_TERRAIN/MATERIAL` → `/obj/ASH_TERRAIN/NORMALS`（normal）。法線の調整。
 - `/obj/OBSERVATORY/BOX_0001` → `/obj/OBSERVATORY/BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/EROSION_NATIVE /obj/ASH_TERRAIN /obj/DISTANT_RIDGE_0 /obj/DISTANT_RIDGE_1 /obj/BASALT_JOINTS /obj/SPECTRAL_SEA /obj/OBSERVATORY /obj/SKY_BACKDROP /obj/STATIC_COAST_MIST /obj/SUN_BREAK /obj/OVERCAST_FILL /obj/SEA_SOFTBOX /obj/STATION_INTERIOR /obj/CLIFF_FRONT_FILL /obj/SKY_HEMISPHERE /obj/CAM_HERO`
+- Force Objects: `/obj/EROSION_NATIVE /obj/ASH_TERRAIN /obj/DISTANT_RIDGE_0 /obj/DISTANT_RIDGE_1 /obj/BASALT_JOINTS /obj/SPECTRAL_SEA /obj/OBSERVATORY /obj/SKY_BACKDROP /obj/STATIC_COAST_MIST /obj/SUN_BREAK /obj/OVERCAST_FILL /obj/SEA_SOFTBOX /obj/STATION_INTERIOR /obj/CLIFF_FRONT_FILL /obj/SKY_HEMISPHERE /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_BASALT`（principledshader::2.0）
+- `/mat/BANK_ASH`（principledshader::2.0）
+- `/mat/BANK_SEA`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/COAST_MIST`（pyroshader）
+- `/mat/BANK_DISTANT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

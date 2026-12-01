@@ -29,21 +29,21 @@ F61 exact tessellation and gold seams preserved, brighter teal facets.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 956 | material×232, color×231, xform×164, box×138, polybevel::3.0×86 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_REVEAL_V013 | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_FACETFIELD_098 | 3 | add×1, file×1, xform×1 |
-| /obj/AC098_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/TARGET_REVEAL_V013 | 2 | control×1, add×1 |
-| /obj/AC098_HERO | 2 | object_merge×1, normal×1 |
-| /obj/AC098_PODIUM | 1 | stash×1 |
-| /obj/AC098_FIELD | 1 | python×1 |
-| /obj/PENROSE_VELVET_AQUA_FIELD | 1 | stash×1 |
+| /obj/AC098_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC098_HERO（取込対象） | 2 | object_merge×1, normal×1 |
+| /obj/AC098_PODIUM（取込対象） | 1 | stash×1 |
+| /obj/PENROSE_VELVET_AQUA_FIELD（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 956 | material×232, color×231, xform×164, box×138, polybevel::3.0×86 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_REVEAL_V013（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_FACETFIELD_098（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/TARGET_REVEAL_V013（履歴等） | 2 | control×1, add×1 |
+| /obj/AC098_FIELD（履歴等） | 1 | python×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -63,14 +63,45 @@ F61 exact tessellation and gold seams preserved, brighter teal facets.
 | file | 4 | 外部ジオメトリを読み込む |
 | null | 2 | ノードのパラメータ・接続先を確認 |
 | normal | 2 | 法線の調整 |
-| stash | 2 | ノードのパラメータ・接続先を確認 |
+| stash | 2 | HIP内に保存したジオメトリを再利用 |
 | polywire | 1 | ノードのパラメータ・接続先を確認 |
 | object_merge | 1 | ノードのパラメータ・接続先を確認 |
 | python | 1 | Pythonによるカスタム処理 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/MESH_0001` → `/obj/ASSET/GOLDEN_HINGE_MOTION`（attribwrangle）。VEXによる属性・形状処理。
-- `/obj/ASSET/BOX_0002` → `/obj/ASSET/BOX_0002_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/AC098_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC098_HERO/EXACT_F61_TESSELLATION` → `/obj/AC098_HERO/HERO_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC098_PODIUM/CIRCULAR_POLISHED_PLINTH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/AC098_HERO /obj/AC098_PODIUM /obj/PENROSE_VELVET_AQUA_FIELD /obj/AC098_KEY /obj/AC098_FILL /obj/AC098_RIM /obj/AC098_CAM`
+- Force Objects: `/obj/AC098_HERO /obj/AC098_PODIUM /obj/PENROSE_VELVET_AQUA_FIELD /obj/AC098_KEY /obj/AC098_FILL /obj/AC098_RIM /obj/AC098_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/P4_GLOBAL`（global）
+- `/mat/P4_WORLD`（transform）
+- `/mat/P4_LIMESTONE_STRATA`（aanoise）
+- `/mat/P4_LIMESTONE_COLORS`（mix）
+- `/mat/P4_STONE_POROSITY`（bumpnoise）
+- `/mat/P4_BRONZE_MICROGRAIN`（bumpnoise）
+- `/mat/PEN_BRONZE`（principledshader::2.0）
+- `/mat/PEN_PATINA`（principledshader::2.0）
+- `/mat/AC098_SLATE`（principledshader::2.0）
+- `/mat/AC098_DEEP`（principledshader::2.0）
+- `/mat/AC098_TRIM`（principledshader::2.0）
+- `/mat/AC098_FIELD_MAT`（principledshader::2.0）
+- `/mat/PENROSE_VELVET_AQUA_FIELD_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

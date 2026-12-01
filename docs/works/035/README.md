@@ -29,43 +29,43 @@ Brightness 102% source, separated sails and color distinction preserved, softer 
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 196 | color×43, material×43, xform×37, box×24, polybevel::3.0×24 |
-| /obj/TENSION_STUDY | 119 | xform×49, tube×36, box×12, null×5, merge×5 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/REVIEW035_TENSIONCOURT03_ART | 3 | python×2, file×1 |
-| /obj/REVIEW035_TENSIONCOURT03_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_TENSION_TRUE_CLEARANCE | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/TENSION_SAIL_1_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_1_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_1_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_2_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_2_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_2_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_3_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_3_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_3_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_4_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_4_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_4_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_5_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_5_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_5_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_6_CLOTH | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_6_STRUCTURE | 2 | stash×1, normal×1 |
-| /obj/TENSION_SAIL_6_FOOTINGS | 2 | stash×1, normal×1 |
-| /obj/ACCENT035_GEOMETRY | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_1 | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_2 | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_3 | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_4 | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_5 | 1 | stash×1 |
-| /obj/TENSION_ISOLATED_ACCENT_6 | 1 | stash×1 |
-| /obj/TENSION_SAGE_CONTINUOUS_GROUND | 1 | stash×1 |
+| /obj/CAM_TENSION_TRUE_CLEARANCE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/TENSION_SAIL_1_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_1_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_1_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_2_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_2_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_2_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_3_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_3_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_3_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_4_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_4_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_4_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_5_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_5_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_5_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_6_CLOTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_6_STRUCTURE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_SAIL_6_FOOTINGS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/TENSION_ISOLATED_ACCENT_1（取込対象） | 1 | stash×1 |
+| /obj/TENSION_ISOLATED_ACCENT_2（取込対象） | 1 | stash×1 |
+| /obj/TENSION_ISOLATED_ACCENT_3（取込対象） | 1 | stash×1 |
+| /obj/TENSION_ISOLATED_ACCENT_4（取込対象） | 1 | stash×1 |
+| /obj/TENSION_ISOLATED_ACCENT_5（取込対象） | 1 | stash×1 |
+| /obj/TENSION_ISOLATED_ACCENT_6（取込対象） | 1 | stash×1 |
+| /obj/TENSION_SAGE_CONTINUOUS_GROUND（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 196 | color×43, material×43, xform×37, box×24, polybevel::3.0×24 |
+| /obj/TENSION_STUDY（履歴等） | 119 | xform×49, tube×36, box×12, null×5, merge×5 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/REVIEW035_TENSIONCOURT03_ART（履歴等） | 3 | python×2, file×1 |
+| /obj/REVIEW035_TENSIONCOURT03_CAM（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/ACCENT035_GEOMETRY（履歴等） | 1 | stash×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -75,7 +75,7 @@ Brightness 102% source, separated sails and color distinction preserved, softer 
 | material | 47 | 材質割当 |
 | color | 46 | 色属性の設定 |
 | box | 36 | 基礎プリミティブ |
-| stash | 26 | ノードのパラメータ・接続先を確認 |
+| stash | 26 | HIP内に保存したジオメトリを再利用 |
 | polybevel::3.0 | 24 | エッジを面取りし反射の輪郭を作る |
 | normal | 23 | 法線の調整 |
 | add | 14 | 点・線の生成／接続 |
@@ -89,7 +89,56 @@ Brightness 102% source, separated sails and color distinction preserved, softer 
 | reverse | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0020` → `/obj/ASSET/BOX_0020_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_TENSION_TRUE_CLEARANCE/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/TENSION_SAIL_1_CLOTH/MESH` → `/obj/TENSION_SAIL_1_CLOTH/FINISHED_SURFACE`（normal）。法線の調整。
+- `(入力なし)` → `/obj/TENSION_ISOLATED_ACCENT_1/MESH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/TENSION_SAIL_1_CLOTH /obj/TENSION_SAIL_1_STRUCTURE /obj/TENSION_SAIL_1_FOOTINGS /obj/TENSION_SAIL_2_CLOTH /obj/TENSION_SAIL_2_STRUCTURE /obj/TENSION_SAIL_2_FOOTINGS /obj/TENSION_SAIL_3_CLOTH /obj/TENSION_SAIL_3_STRUCTURE /obj/TENSION_SAIL_3_FOOTINGS /obj/TENSION_SAIL_4_CLOTH /obj/TENSION_SAIL_4_STRUCTURE /obj/TENSION_SAIL_4_FOOTINGS /obj/TENSION_SAIL_5_CLOTH /obj/TENSION_SAIL_5_STRUCTURE /obj/TENSION_SAIL_5_FOOTINGS /obj/TENSION_SAIL_6_CLOTH /obj/TENSION_SAIL_6_STRUCTURE /obj/TENSION_SAIL_6_FOOTINGS /obj/TENSION_ISOLATED_ACCENT_1 /obj/TENSION_ISOLATED_ACCENT_2 /obj/TENSION_ISOLATED_ACCENT_3 /obj/TENSION_ISOLATED_ACCENT_4 /obj/TENSION_ISOLATED_ACCENT_5 /obj/TENSION_ISOLATED_ACCENT_6 /obj/TENSION_SAGE_CONTINUOUS_GROUND /obj/TENSION_CLEAR05_L0 /obj/TENSION_CLEAR05_L1 /obj/TENSION_CLEAR05_L2 /obj/CAM_TENSION_TRUE_CLEARANCE`
+- Force Objects: `/obj/TENSION_SAIL_1_CLOTH /obj/TENSION_SAIL_1_STRUCTURE /obj/TENSION_SAIL_1_FOOTINGS /obj/TENSION_SAIL_2_CLOTH /obj/TENSION_SAIL_2_STRUCTURE /obj/TENSION_SAIL_2_FOOTINGS /obj/TENSION_SAIL_3_CLOTH /obj/TENSION_SAIL_3_STRUCTURE /obj/TENSION_SAIL_3_FOOTINGS /obj/TENSION_SAIL_4_CLOTH /obj/TENSION_SAIL_4_STRUCTURE /obj/TENSION_SAIL_4_FOOTINGS /obj/TENSION_SAIL_5_CLOTH /obj/TENSION_SAIL_5_STRUCTURE /obj/TENSION_SAIL_5_FOOTINGS /obj/TENSION_SAIL_6_CLOTH /obj/TENSION_SAIL_6_STRUCTURE /obj/TENSION_SAIL_6_FOOTINGS /obj/TENSION_ISOLATED_ACCENT_1 /obj/TENSION_ISOLATED_ACCENT_2 /obj/TENSION_ISOLATED_ACCENT_3 /obj/TENSION_ISOLATED_ACCENT_4 /obj/TENSION_ISOLATED_ACCENT_5 /obj/TENSION_ISOLATED_ACCENT_6 /obj/TENSION_SAGE_CONTINUOUS_GROUND /obj/TENSION_CLEAR05_L0 /obj/TENSION_CLEAR05_L1 /obj/TENSION_CLEAR05_L2 /obj/CAM_TENSION_TRUE_CLEARANCE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/TENSION_SATIN_BRONZE`（principledshader::2.0）
+- `/mat/REVIEW035_TENSIONCOURT03_FLOOR_MATERIAL`（principledshader::2.0）
+- `/mat/ACCENT035_STONE`（principledshader::2.0）
+- `/mat/ACCENT035_LEAF`（principledshader::2.0）
+- `/mat/ACCENT035_STEM`（principledshader::2.0）
+- `/mat/TENSION_SAIL_1_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_1_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_1_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_2_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_2_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_2_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_3_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_3_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_3_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_4_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_4_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_4_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_5_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_5_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_5_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_6_CLOTH_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_6_STRUCTURE_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAIL_6_FOOTINGS_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_1_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_2_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_3_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_4_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_5_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_ISOLATED_ACCENT_6_MATERIAL`（principledshader::2.0）
+- `/mat/TENSION_SAGE_CONTINUOUS_GROUND_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

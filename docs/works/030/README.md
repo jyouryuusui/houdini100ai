@@ -26,16 +26,16 @@ Warm courtyard and upper sky, fabric folds, preserved streak shadows, 97.9% sour
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/WIND_COURT | 948 | color×241, material×241, xform×179, tube×97, box×82 |
-| /obj/ASSET | 262 | color×61, material×61, xform×49, tube×24, box×24 |
-| /obj/VELLUM_SAILS | 32 | material×8, add×7, color×7, null×2, merge×1 |
-| /obj/WIND_COLLISION | 10 | box×8, merge×1, null×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
+| /obj/WIND_COURT（取込対象） | 948 | color×241, material×241, xform×179, tube×97, box×82 |
+| /obj/VELLUM_SAILS（取込対象） | 32 | material×8, add×7, color×7, null×2, merge×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/ASSET（履歴等） | 262 | color×61, material×61, xform×49, tube×24, box×24 |
+| /obj/WIND_COLLISION（履歴等） | 10 | box×8, merge×1, null×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -62,9 +62,29 @@ Warm courtyard and upper sky, fabric folds, preserved streak shadows, 97.9% sour
 | object_merge | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
 - `/obj/VELLUM_SAILS/CPU_VELLUM_WIND` → `/obj/VELLUM_SAILS/CACHE_VELLUM_96F`（filecache::2.0）。計算済みジオメトリのキャッシュ。
+- `/obj/VELLUM_SAILS/RENDER_SUBDIVISION` → `/obj/VELLUM_SAILS/CLOTH_NORMALS`（normal）。法線の調整。
 - `/obj/VELLUM_SAILS/CLOTH_STRETCH_AND_BEND, /obj/VELLUM_SAILS/CLOTH_STRETCH_AND_BEND, /obj/VELLUM_SAILS/ARCHITECTURE_COLLIDER` → `/obj/VELLUM_SAILS/CPU_VELLUM_WIND`（vellumsolver）。布・変形体のシミュレーション。
-- `/obj/ASSET/BOX_0038` → `/obj/ASSET/BOX_0038_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `/obj/WIND_COURT/BOX_0001` → `/obj/WIND_COURT/BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/BACKGROUND /obj/WIND_COURT /obj/VELLUM_SAILS /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Force Objects: `/obj/BACKGROUND /obj/WIND_COURT /obj/VELLUM_SAILS /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/WIND_LINEN`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

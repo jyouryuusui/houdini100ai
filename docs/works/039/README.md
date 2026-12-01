@@ -26,50 +26,50 @@ Full resolution high-key iris sculpture, 113% source brightness, pale petals/gol
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/CAM_RING | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_01 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_02 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_03 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_04 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_05 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/BLADE_06 | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/FIXED_CHASSIS | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/LOWER_BEARING | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/PRISMATIC_GUIDES | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/SLIDING_SHOES | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/CAM_FOLLOWERS | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/DRIVE_HANDLE | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/HANDLE_INSERT | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/FASTENERS | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/WINDOW_TRIM | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/MECHANICAL_END_STOPS | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_PLAN | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_EXPLODED | 3 | add×1, file×1, xform×1 |
-| /obj/SCALE_TICKS | 3 | attribwrangle×1, normal×1, reverse×1 |
-| /obj/DISPLAY_BASE | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/BASE_SHADOW_GAP | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/STUDIO_FLOOR | 3 | box×1, polybevel::3.0×1, normal×1 |
-| /obj/RULER | 3 | attribwrangle×1, normal×1, reverse×1 |
-| /obj/LEAF_ID_01 | 3 | xform×2, font×1 |
-| /obj/LEAF_ID_02 | 3 | xform×2, font×1 |
-| /obj/LEAF_ID_03 | 3 | xform×2, font×1 |
-| /obj/LEAF_ID_04 | 3 | xform×2, font×1 |
-| /obj/LEAF_ID_05 | 3 | xform×2, font×1 |
-| /obj/LEAF_ID_06 | 3 | xform×2, font×1 |
-| /obj/FOCUS | 2 | control×1, add×1 |
-| /obj/IRIS_CONTROLS | 1 | null×1 |
-| /obj/TITLE | 1 | font×1 |
-| /obj/SUBTITLE | 1 | font×1 |
-| /obj/IDENTITY | 1 | font×1 |
-| /obj/CALIBRATION | 1 | font×1 |
-| /obj/SCALE_00 | 1 | font×1 |
-| /obj/SCALE_05 | 1 | font×1 |
-| /obj/SCALE_10 | 1 | font×1 |
-| /obj/SCALE_15 | 1 | font×1 |
-| /obj/SCALE_20 | 1 | font×1 |
-| /obj/SCALE_25 | 1 | font×1 |
-| /obj/RULER_LABEL | 1 | font×1 |
+| /obj/CAM_RING（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_01（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_02（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_03（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_04（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_05（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/BLADE_06（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/FIXED_CHASSIS（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/LOWER_BEARING（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/PRISMATIC_GUIDES（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/SLIDING_SHOES（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/CAM_FOLLOWERS（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/DRIVE_HANDLE（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/HANDLE_INSERT（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/FASTENERS（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/WINDOW_TRIM（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/MECHANICAL_END_STOPS（取込対象） | 4 | attribwrangle×1, polybevel::3.0×1, normal×1, reverse×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/SCALE_TICKS（取込対象） | 3 | attribwrangle×1, normal×1, reverse×1 |
+| /obj/DISPLAY_BASE（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/BASE_SHADOW_GAP（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/STUDIO_FLOOR（取込対象） | 3 | box×1, polybevel::3.0×1, normal×1 |
+| /obj/RULER（取込対象） | 3 | attribwrangle×1, normal×1, reverse×1 |
+| /obj/LEAF_ID_01（取込対象） | 3 | xform×2, font×1 |
+| /obj/LEAF_ID_02（取込対象） | 3 | xform×2, font×1 |
+| /obj/LEAF_ID_03（取込対象） | 3 | xform×2, font×1 |
+| /obj/LEAF_ID_04（取込対象） | 3 | xform×2, font×1 |
+| /obj/LEAF_ID_05（取込対象） | 3 | xform×2, font×1 |
+| /obj/LEAF_ID_06（取込対象） | 3 | xform×2, font×1 |
+| /obj/IRIS_CONTROLS（取込対象） | 1 | null×1 |
+| /obj/TITLE（取込対象） | 1 | font×1 |
+| /obj/SUBTITLE（取込対象） | 1 | font×1 |
+| /obj/IDENTITY（取込対象） | 1 | font×1 |
+| /obj/CALIBRATION（取込対象） | 1 | font×1 |
+| /obj/SCALE_00（取込対象） | 1 | font×1 |
+| /obj/SCALE_05（取込対象） | 1 | font×1 |
+| /obj/SCALE_10（取込対象） | 1 | font×1 |
+| /obj/SCALE_15（取込対象） | 1 | font×1 |
+| /obj/SCALE_20（取込対象） | 1 | font×1 |
+| /obj/SCALE_25（取込対象） | 1 | font×1 |
+| /obj/RULER_LABEL（取込対象） | 1 | font×1 |
+| /obj/CAM_PLAN（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_EXPLODED（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/FOCUS（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -87,7 +87,24 @@ Full resolution high-key iris sculpture, 113% source brightness, pale petals/gol
 | control | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/BASE_SHADOW_GAP/EDGE` → `/obj/BASE_SHADOW_GAP/OUT`（normal）。法線の調整。
 - `/obj/BASE_SHADOW_GAP/FORM` → `/obj/BASE_SHADOW_GAP/EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/IRIS_CONTROLS /obj/CAM_RING /obj/BLADE_01 /obj/BLADE_02 /obj/BLADE_03 /obj/BLADE_04 /obj/BLADE_05 /obj/BLADE_06 /obj/FIXED_CHASSIS /obj/LOWER_BEARING /obj/PRISMATIC_GUIDES /obj/SLIDING_SHOES /obj/CAM_FOLLOWERS /obj/DRIVE_HANDLE /obj/HANDLE_INSERT /obj/FASTENERS /obj/WINDOW_TRIM /obj/SCALE_TICKS /obj/DISPLAY_BASE /obj/BASE_SHADOW_GAP /obj/STUDIO_FLOOR /obj/TITLE /obj/SUBTITLE /obj/IDENTITY /obj/CALIBRATION /obj/SCALE_00 /obj/SCALE_05 /obj/SCALE_10 /obj/SCALE_15 /obj/SCALE_20 /obj/SCALE_25 /obj/RULER /obj/RULER_LABEL /obj/MECHANICAL_END_STOPS /obj/LEAF_ID_01 /obj/LEAF_ID_02 /obj/LEAF_ID_03 /obj/LEAF_ID_04 /obj/LEAF_ID_05 /obj/LEAF_ID_06 /obj/SOFTBOX_KEY /obj/STRIP_REFLECTION /obj/TOP_BOUNCE /obj/STUDIO_AMBIENCE /obj/CAM_HERO`
+- Force Objects: `/obj/IRIS_CONTROLS /obj/CAM_RING /obj/BLADE_01 /obj/BLADE_02 /obj/BLADE_03 /obj/BLADE_04 /obj/BLADE_05 /obj/BLADE_06 /obj/FIXED_CHASSIS /obj/LOWER_BEARING /obj/PRISMATIC_GUIDES /obj/SLIDING_SHOES /obj/CAM_FOLLOWERS /obj/DRIVE_HANDLE /obj/HANDLE_INSERT /obj/FASTENERS /obj/WINDOW_TRIM /obj/SCALE_TICKS /obj/DISPLAY_BASE /obj/BASE_SHADOW_GAP /obj/STUDIO_FLOOR /obj/TITLE /obj/SUBTITLE /obj/IDENTITY /obj/CALIBRATION /obj/SCALE_00 /obj/SCALE_05 /obj/SCALE_10 /obj/SCALE_15 /obj/SCALE_20 /obj/SCALE_25 /obj/RULER /obj/RULER_LABEL /obj/MECHANICAL_END_STOPS /obj/LEAF_ID_01 /obj/LEAF_ID_02 /obj/LEAF_ID_03 /obj/LEAF_ID_04 /obj/LEAF_ID_05 /obj/LEAF_ID_06 /obj/SOFTBOX_KEY /obj/STRIP_REFLECTION /obj/TOP_BOUNCE /obj/STUDIO_AMBIENCE /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/SATIN_ALUMINUM`（principledshader::2.0）
+- `/mat/CHAMPAGNE_BRONZE`（principledshader::2.0）
+- `/mat/GRAPHITE`（principledshader::2.0）
+- `/mat/STEEL`（principledshader::2.0）
+- `/mat/PALE_CERAMIC`（principledshader::2.0）
+- `/mat/INK`（principledshader::2.0）
+- `/mat/SIGNAL_ORANGE`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

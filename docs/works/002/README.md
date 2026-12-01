@@ -26,13 +26,13 @@ Original shadows and golden horizon restored, dimensional bronze layers, 89.9% m
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 1442 | color×390, material×390, add×165, box×134, polybevel::3.0×99 |
-| /obj/FL_BACKGROUND | 25 | color×19, material×2, add×1, sphere×1, merge×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/FL_CAM_TARGET | 2 | control×1, add×1 |
-| /obj/FL_SUN_KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FL_ROSE_SKY_FILL_TARGET | 2 | control×1, add×1 |
-| /obj/FL_WARM_AISLE_BOUNCE_TARGET | 2 | control×1, add×1 |
+| /obj/ASSET（取込対象） | 1442 | color×390, material×390, add×165, box×134, polybevel::3.0×99 |
+| /obj/FL_BACKGROUND（取込対象） | 25 | color×19, material×2, add×1, sphere×1, merge×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/FL_CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FL_SUN_KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FL_ROSE_SKY_FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FL_WARM_AISLE_BOUNCE_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -53,7 +53,30 @@ Original shadows and golden horizon restored, dimensional bronze layers, 89.9% m
 | file | 1 | 外部ジオメトリを読み込む |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/ASSET/CATHEDRAL_SCENE_ASSEMBLY` → `/obj/ASSET/FINAL_VERTEX_NORMALS`（normal）。法線の調整。
 - `/obj/ASSET/ALTAR_TERRACE_0` → `/obj/ASSET/ALTAR_TERRACE_0_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/FL_BACKGROUND /obj/FL_SUN_KEY /obj/FL_ROSE_SKY_FILL /obj/FL_WARM_AISLE_BOUNCE /obj/FL_RECEIVER_PRACTICAL /obj/CAM_HERO`
+- Force Objects: `/obj/ASSET /obj/FL_BACKGROUND /obj/FL_SUN_KEY /obj/FL_ROSE_SKY_FILL /obj/FL_WARM_AISLE_BOUNCE /obj/FL_RECEIVER_PRACTICAL /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/FL_OBSIDIAN`（principledshader::2.0）
+- `/mat/FL_BRONZE`（principledshader::2.0）
+- `/mat/FL_GOLD`（principledshader::2.0）
+- `/mat/FL_SALT`（principledshader::2.0）
+- `/mat/FL_CLOTH`（principledshader::2.0）
+- `/mat/FL_CERAMIC`（principledshader::2.0）
+- `/mat/FL_DISTANT_ROCK`（principledshader::2.0）
+- `/mat/FL_RECEIVER_HOT`（principledshader::2.0）
+- `/mat/FL_SKY`（principledshader::2.0）
+- `/mat/FL_SUN`（principledshader::2.0）
+- `/mat/FL_SHADER_GLOBALS`（global）
+- `/mat/FL_WORLD_POS`（transform）
+- `/mat/FL_SALT_MICROCRYSTALS`（bumpnoise）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

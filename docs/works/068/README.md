@@ -26,13 +26,13 @@ Increased light reveals metal/teal shapes and polished floor reflections; shadow
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/SANCTUARY | 244 | box×93, material×93, polybevel::3.0×55, merge×1, normal×1 |
-| /obj/INSCRIPTIONS | 8 | font×6, merge×1, null×1 |
-| /obj/HARMONIC_NAVE | 4 | null×2, attribwrangle×1, normal×1 |
-| /obj/SIGNAL_EDGES | 4 | attribwrangle×1, polywire×1, normal×1, null×1 |
-| /obj/LEFT_RETREAT | 4 | box×1, polybevel::3.0×1, material×1, normal×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AIM | 2 | control×1, add×1 |
+| /obj/SANCTUARY（取込対象） | 244 | box×93, material×93, polybevel::3.0×55, merge×1, normal×1 |
+| /obj/INSCRIPTIONS（取込対象） | 8 | font×6, merge×1, null×1 |
+| /obj/HARMONIC_NAVE（取込対象） | 4 | null×2, attribwrangle×1, normal×1 |
+| /obj/SIGNAL_EDGES（取込対象） | 4 | attribwrangle×1, polywire×1, normal×1, null×1 |
+| /obj/LEFT_RETREAT（取込対象） | 4 | box×1, polybevel::3.0×1, material×1, normal×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AIM（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -52,7 +52,25 @@ Increased light reveals metal/teal shapes and polished floor reflections; shadow
 | polywire | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/HARMONIC_NAVE/FOURIER_SERIES` → `/obj/HARMONIC_NAVE/CUSP_NORMALS`（normal）。法線の調整。
 - `/obj/LEFT_RETREAT/WALL` → `/obj/LEFT_RETREAT/SOFT_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/HARMONIC_NAVE /obj/SIGNAL_EDGES /obj/SANCTUARY /obj/INSCRIPTIONS /obj/LEFT_RETREAT /obj/KEY /obj/WARM_RIM /obj/FRONT_FILL /obj/BACK_WASH /obj/CAM_HERO`
+- Force Objects: `/obj/HARMONIC_NAVE /obj/SIGNAL_EDGES /obj/SANCTUARY /obj/INSCRIPTIONS /obj/LEFT_RETREAT /obj/KEY /obj/WARM_RIM /obj/FRONT_FILL /obj/BACK_WASH /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/PATINATED_TITANIUM`（principledshader::2.0）
+- `/mat/PORCELAIN`（principledshader::2.0）
+- `/mat/CHAMPAGNE`（principledshader::2.0）
+- `/mat/BASALT`（principledshader::2.0）
+- `/mat/OBSIDIAN`（principledshader::2.0）
+- `/mat/DARK_WALL`（principledshader::2.0）
+- `/mat/AMBER`（principledshader::2.0）
+- `/mat/TEAL_LIGHT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

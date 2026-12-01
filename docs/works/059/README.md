@@ -26,17 +26,17 @@ Brightness now equal, wave stripe and bubble curves restored and legible. Full-r
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 383 | color×94, material×94, xform×94, torus×91, merge×3 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC059_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC059_HERO | 2 | object_merge×1, normal×1 |
-| /obj/AC059_FIELD | 1 | python×1 |
-| /obj/AC059_REAR_SCENOGRAPHY | 1 | python×1 |
+| /obj/AC059_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC059_HERO（取込対象） | 2 | object_merge×1, normal×1 |
+| /obj/AC059_FIELD（取込対象） | 1 | python×1 |
+| /obj/AC059_REAR_SCENOGRAPHY（取込対象） | 1 | python×1 |
+| /obj/ASSET（履歴等） | 383 | color×94, material×94, xform×94, torus×91, merge×3 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -59,7 +59,27 @@ Brightness now equal, wave stripe and bubble curves restored and legible. Full-r
 | object_merge | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0094` → `/obj/ASSET/BOX_0094_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/AC059_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC059_HERO/SOURCE_HERO_ONLY` → `/obj/AC059_HERO/HERO_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC059_FIELD/GRADIENT_CARD`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/AC059_HERO /obj/AC059_FIELD /obj/AC059_REAR_SCENOGRAPHY /obj/AC059_KEY /obj/AC059_FILL /obj/AC059_RIM /obj/AC059_CAM`
+- Force Objects: `/obj/AC059_HERO /obj/AC059_FIELD /obj/AC059_REAR_SCENOGRAPHY /obj/AC059_KEY /obj/AC059_FILL /obj/AC059_RIM /obj/AC059_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC059_FIELD_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

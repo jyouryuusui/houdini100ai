@@ -28,20 +28,20 @@ Overall brightness restored, abstract sculpture silhouette and ground gradient v
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/LAUNCH051 | 463 | material×225, box×157, tube×39, torus×27, merge×4 |
-| /obj/ASSET | 199 | color×44, material×44, xform×44, torus×26, box×17 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_M051 | 3 | add×1, file×1, xform×1 |
-| /obj/REVIEW051_LUMINOUSECHO03_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/M051_TARGET | 2 | control×1, add×1 |
-| /obj/REVIEW051_LUMINOUSECHO03_ART | 2 | file×1, python×1 |
-| /obj/REVIEW051_LUMINOUSECHO03_FLOOR | 1 | python×1 |
-| /obj/REVIEW051_LUMINOUSECHO03_SCENIC_STORM | 1 | python×1 |
+| /obj/REVIEW051_LUMINOUSECHO03_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/REVIEW051_LUMINOUSECHO03_ART（取込対象） | 2 | file×1, python×1 |
+| /obj/REVIEW051_LUMINOUSECHO03_FLOOR（取込対象） | 1 | python×1 |
+| /obj/REVIEW051_LUMINOUSECHO03_SCENIC_STORM（取込対象） | 1 | python×1 |
+| /obj/LAUNCH051（履歴等） | 463 | material×225, box×157, tube×39, torus×27, merge×4 |
+| /obj/ASSET（履歴等） | 199 | color×44, material×44, xform×44, torus×26, box×17 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_M051（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/M051_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -65,7 +65,37 @@ Overall brightness restored, abstract sculpture silhouette and ground gradient v
 | grid | 1 | 平面・格子 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0004` → `/obj/ASSET/BOX_0004_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/REVIEW051_LUMINOUSECHO03_ART/FROZEN_ARCHIVE_F1`（file）。外部ジオメトリを読み込む。
+- `/obj/REVIEW051_LUMINOUSECHO03_ART/FROZEN_ARCHIVE_F1` → `/obj/REVIEW051_LUMINOUSECHO03_ART/PRESERVE_AUTHORED_HERO`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/REVIEW051_LUMINOUSECHO03_ART /obj/REVIEW051_LUMINOUSECHO03_FLOOR /obj/REVIEW051_LUMINOUSECHO03_SCENIC_STORM /obj/REVIEW051_LUMINOUSECHO03_L1 /obj/REVIEW051_LUMINOUSECHO03_L2 /obj/REVIEW051_LUMINOUSECHO03_L3 /obj/REVIEW051_LUMINOUSECHO03_CAM`
+- Force Objects: `/obj/REVIEW051_LUMINOUSECHO03_ART /obj/REVIEW051_LUMINOUSECHO03_FLOOR /obj/REVIEW051_LUMINOUSECHO03_SCENIC_STORM /obj/REVIEW051_LUMINOUSECHO03_L1 /obj/REVIEW051_LUMINOUSECHO03_L2 /obj/REVIEW051_LUMINOUSECHO03_L3 /obj/REVIEW051_LUMINOUSECHO03_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/M051_REGOLITH`（principledshader::2.0）
+- `/mat/M051_DARK`（principledshader::2.0）
+- `/mat/M051_STEEL`（principledshader::2.0）
+- `/mat/M051_CERAMIC`（principledshader::2.0）
+- `/mat/M051_COPPER`（principledshader::2.0）
+- `/mat/M051_ORANGE`（principledshader::2.0）
+- `/mat/M051_AMBER`（principledshader::2.0）
+- `/mat/M051_CYAN`（principledshader::2.0）
+- `/mat/REVIEW051_LUMINOUSECHO03_FLOOR_MATERIAL`（principledshader::2.0）
+- `/mat/REVIEW051_LUMINOUSECHO03_STORM_CORE`（principledshader::2.0）
+- `/mat/REVIEW051_LUMINOUSECHO03_STORM_HALO`（principledshader::2.0）
+- `/mat/REVIEW051_LUMINOUSECHO03_STORM_FORK`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

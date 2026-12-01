@@ -26,15 +26,15 @@ v008 full-res linear 86% but code mean close; stronger cool ring contrast and am
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/CHAMBER | 826 | color×192, material×192, xform×145, box×144, polybevel::3.0×100 |
-| /obj/VAULT | 28 | attribwrangle×7, null×4, switch×3, blast×2, file×2 |
-| /obj/ART_DUST | 5 | null×2, object_merge×1, volume×1, volumewrangle×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/TARGET | 2 | control×1, add×1 |
-| /obj/COLD_WINDOW_TARGET | 2 | control×1, add×1 |
-| /obj/WARM_BREACH_TARGET | 2 | control×1, add×1 |
-| /obj/SOFT_FRONT_TARGET | 2 | control×1, add×1 |
-| /obj/FLOOR_RIM_TARGET | 2 | control×1, add×1 |
+| /obj/CHAMBER（取込対象） | 826 | color×192, material×192, xform×145, box×144, polybevel::3.0×100 |
+| /obj/VAULT（取込対象） | 28 | attribwrangle×7, null×4, switch×3, blast×2, file×2 |
+| /obj/ART_DUST（取込対象） | 5 | null×2, object_merge×1, volume×1, volumewrangle×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/COLD_WINDOW_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/WARM_BREACH_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SOFT_FRONT_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FLOOR_RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -66,7 +66,33 @@ v008 full-res linear 86% but code mean close; stronger cool ring contrast and am
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/VAULT/STONE_SURFACE` → `/obj/VAULT/CUT_FACE_MATERIAL`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/CHAMBER/WORLD_ASSEMBLY` → `/obj/CHAMBER/FINISH_NORMALS`（normal）。法線の調整。
 - `/obj/CHAMBER/BOX_0001` → `/obj/CHAMBER/BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/VAULT /obj/CHAMBER /obj/ART_DUST /obj/COLD_WINDOW /obj/WARM_BREACH /obj/SOFT_FRONT /obj/FLOOR_RIM /obj/CAM_HERO`
+- Force Objects: `/obj/VAULT /obj/CHAMBER /obj/ART_DUST /obj/COLD_WINDOW /obj/WARM_BREACH /obj/SOFT_FRONT /obj/FLOOR_RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/LIMESTONE`（principledshader::2.0）
+- `/mat/FRESH_STONE`（principledshader::2.0）
+- `/mat/STEEL`（principledshader::2.0）
+- `/mat/BRONZE`（principledshader::2.0）
+- `/mat/CONCRETE`（principledshader::2.0）
+- `/mat/LIGHT`（principledshader::2.0）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/shop/ART_DUST`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

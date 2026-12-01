@@ -26,18 +26,18 @@ Mean matches original; cooler but clean wet reflections, ring brass readable, ha
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/WORLD | 647 | material×153, color×148, add×80, polyextrude::2.0×78, box×64 |
-| /obj/TIDE_REAR_DRUM | 202 | color×44, material×44, xform×23, box×22, polybevel::3.0×22 |
-| /obj/TIDE_ROOF_REFINEMENT | 7 | box×2, polybevel::3.0×2, material×2, merge×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/KEY_SUN_SLIT_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_CAMERA_COOL_TARGET | 2 | control×1, add×1 |
-| /obj/EXIT_CYAN_TARGET | 2 | control×1, add×1 |
-| /obj/CAM_LOOK | 2 | control×1, add×1 |
-| /obj/ATMOSPHERE | 2 | volume×1, null×1 |
-| /obj/WORKER_LIGHT_TARGET | 2 | control×1, add×1 |
-| /obj/TIDE_SKY | 2 | sphere×1, material×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
+| /obj/WORLD（取込対象） | 647 | material×153, color×148, add×80, polyextrude::2.0×78, box×64 |
+| /obj/TIDE_REAR_DRUM（取込対象） | 202 | color×44, material×44, xform×23, box×22, polybevel::3.0×22 |
+| /obj/TIDE_ROOF_REFINEMENT（取込対象） | 7 | box×2, polybevel::3.0×2, material×2, merge×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/ATMOSPHERE（取込対象） | 2 | volume×1, null×1 |
+| /obj/TIDE_SKY（取込対象） | 2 | sphere×1, material×1 |
+| /obj/KEY_SUN_SLIT_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_CAMERA_COOL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/EXIT_CYAN_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_LOOK（履歴等） | 2 | control×1, add×1 |
+| /obj/WORKER_LIGHT_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -62,10 +62,42 @@ Mean matches original; cooler but clean wet reflections, ring brass readable, ha
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/TIDE_REAR_DRUM/REAR_DRUM_WORLD` → `/obj/TIDE_REAR_DRUM/DRUM_NORMALS`（normal）。法線の調整。
 - `/obj/TIDE_REAR_DRUM/REAR_FLANGE_00_PROFILE` → `/obj/TIDE_REAR_DRUM/REAR_FLANGE_00_SOLID`（polyextrude::2.0）。面から厚みや立体を形成。
 - `/obj/WORLD/DAMAGED_FEED_CABLE_0` → `/obj/WORLD/DAMAGED_FEED_CABLE_0_SMOOTH`（resample）。曲線のサンプル間隔調整。
 - `/obj/WORLD/MAT_DISTANT_HEADER_Cd` → `/obj/WORLD/DISTANT_HEADERS`（copyxform）。変換行列による反復配置。
 - `/obj/TIDE_REAR_DRUM/AXIAL_RIB_00` → `/obj/TIDE_REAR_DRUM/AXIAL_RIB_00_BEVEL`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/WORLD /obj/ATMOSPHERE /obj/TIDE_REAR_DRUM /obj/TIDE_ROOF_REFINEMENT /obj/TIDE_SKY /obj/KEY_SUN_SLIT /obj/FILL_CAMERA_COOL /obj/EXIT_CYAN /obj/LANTERN_PRACTICAL /obj/DAWN_SKY /obj/WORKER_INSPECTION_BEAM /obj/CAM_HERO`
+- Force Objects: `/obj/WORLD /obj/ATMOSPHERE /obj/TIDE_REAR_DRUM /obj/TIDE_ROOF_REFINEMENT /obj/TIDE_SKY /obj/KEY_SUN_SLIT /obj/FILL_CAMERA_COOL /obj/EXIT_CYAN /obj/LANTERN_PRACTICAL /obj/DAWN_SKY /obj/WORKER_INSPECTION_BEAM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/M_CONCRETE`（principledshader::2.0）
+- `/mat/M_DARKMETAL`（principledshader::2.0）
+- `/mat/M_BRASS`（principledshader::2.0）
+- `/mat/M_WATER`（principledshader::2.0）
+- `/mat/M_EMISSIVE_WARM`（principledshader::2.0）
+- `/mat/M_EMISSIVE_COLD`（principledshader::2.0）
+- `/mat/M_SUIT`（principledshader::2.0）
+- `/mat/SHADING_GLOBALS`（global）
+- `/mat/WORLD_POS`（transform）
+- `/mat/CONCRETE_MOTTLE`（aanoise）
+- `/mat/CONCRETE_COLORS`（mix）
+- `/mat/CONCRETE_POROSITY`（bumpnoise）
+- `/mat/WATER_RIPPLES`（bumpnoise）
+- `/mat/METAL_AGING`（aanoise）
+- `/mat/METAL_ROUGHNESS`（mix）
+- `/mat/WORLD_HEIGHT`（vectofloat）
+- `/mat/HISTORIC_WATER_LINE`（smooth）
+- `/mat/WET_CONCRETE_DARKEN`（mix）
+- `/mat/CONCRETE_WET_DRY_COLOR`（mix）
+- `/mat/CONCRETE_WET_DRY_ROUGHNESS`（mix）
+- `/mat/M_DAWN_BACKDROP`（principledshader::2.0）
+- `/shop/M_HAZE`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

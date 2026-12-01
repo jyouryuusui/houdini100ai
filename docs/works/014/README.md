@@ -26,19 +26,19 @@ Brighter violet amethyst shape and material reflection, directional edges and ro
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/CRYSTALS | 31 | clip::2.0×20, xform×6, null×2, box×1, normal×1 |
-| /obj/GEOLOGY | 22 | mountain::2.0×9, normal×5, box×4, merge×1, attribwrangle×1 |
-| /obj/SCREE | 11 | attribrandomize×2, sphere×1, mountain::2.0×1, grid×1, scatter::2.0×1 |
-| /obj/SECONDARY | 11 | attribrandomize×3, object_merge×2, grid×1, scatter::2.0×1, copytopoints::2.0×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/ART_CONTROLS | 2 | control×1, add×1 |
-| /obj/LOOK_AT | 2 | control×1, add×1 |
-| /obj/SHAFT_AIM | 2 | control×1, add×1 |
-| /obj/VIOLET_RIM_AIM | 2 | control×1, add×1 |
-| /obj/SOFT_FRONT_AIM | 2 | control×1, add×1 |
-| /obj/WHITE_EDGE_AIM | 2 | control×1, add×1 |
-| /obj/BACK_WASH_AIM | 2 | control×1, add×1 |
-| /obj/ATMOSPHERE | 2 | volume×1, null×1 |
+| /obj/CRYSTALS（取込対象） | 31 | clip::2.0×20, xform×6, null×2, box×1, normal×1 |
+| /obj/GEOLOGY（取込対象） | 22 | mountain::2.0×9, normal×5, box×4, merge×1, attribwrangle×1 |
+| /obj/SCREE（取込対象） | 11 | attribrandomize×2, sphere×1, mountain::2.0×1, grid×1, scatter::2.0×1 |
+| /obj/SECONDARY（取込対象） | 11 | attribrandomize×3, object_merge×2, grid×1, scatter::2.0×1, copytopoints::2.0×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/ATMOSPHERE（取込対象） | 2 | volume×1, null×1 |
+| /obj/ART_CONTROLS（履歴等） | 2 | control×1, add×1 |
+| /obj/LOOK_AT（履歴等） | 2 | control×1, add×1 |
+| /obj/SHAFT_AIM（履歴等） | 2 | control×1, add×1 |
+| /obj/VIOLET_RIM_AIM（履歴等） | 2 | control×1, add×1 |
+| /obj/SOFT_FRONT_AIM（履歴等） | 2 | control×1, add×1 |
+| /obj/WHITE_EDGE_AIM（履歴等） | 2 | control×1, add×1 |
+| /obj/BACK_WASH_AIM（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -67,7 +67,22 @@ Brighter violet amethyst shape and material reflection, directional edges and ro
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/GEOLOGY/ROCK_BANKS` → `/obj/GEOLOGY/MINERAL_BANDING`（attribwrangle）。VEXによる属性・形状処理。
 - `/obj/SCREE/SOURCE_MATERIAL, /obj/SCREE/SEAT_ON_ROCK` → `/obj/SCREE/TALUS_COPY`（copytopoints::2.0）。点属性を使った複製配置。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/CRYSTALS/TIP_TABLE` → `/obj/CRYSTALS/FACET_NORMALS`（normal）。法線の調整。
 - `/obj/SCREE/TALUS_BED` → `/obj/SCREE/TALUS_POINTS`（scatter::2.0）。点の散布。
+
+### Scene Importの実指定
+- Objects: `/obj/CRYSTALS /obj/GEOLOGY /obj/SCREE /obj/SECONDARY /obj/ATMOSPHERE /obj/SHAFT /obj/VIOLET_RIM /obj/SOFT_FRONT /obj/WHITE_EDGE /obj/BACK_WASH /obj/CAM_HERO`
+- Force Objects: `/obj/CRYSTALS /obj/GEOLOGY /obj/SCREE /obj/SECONDARY /obj/ATMOSPHERE /obj/SHAFT /obj/VIOLET_RIM /obj/SOFT_FRONT /obj/WHITE_EDGE /obj/BACK_WASH /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/mineral_glass`（principledshader::2.0）
+- `/mat/clear_glass`（principledshader::2.0）
+- `/mat/basalt`（principledshader::2.0）
+- `/mat/scree_rock`（principledshader::2.0）
+- `/mat/cavern_air`（pyroshader）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

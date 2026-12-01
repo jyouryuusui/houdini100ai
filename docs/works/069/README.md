@@ -26,10 +26,10 @@ Linear 91% source but display brighter and warm traces clearer; full-size inspec
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/WORLD | 23 | material×5, attribcreate::2.0×5, python×3, polywire×3, null×2 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/VOID | 2 | sphere×1, material×1 |
-| /obj/TARGET | 2 | control×1, add×1 |
+| /obj/WORLD（取込対象） | 23 | material×5, attribcreate::2.0×5, python×3, polywire×3, null×2 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/VOID（取込対象） | 2 | sphere×1, material×1 |
+| /obj/TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -49,6 +49,21 @@ Linear 91% source but display brighter and warm traces clearer; full-size inspec
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/WORLD/HEAD_SPHERE, /obj/WORLD/BORIS_PARTICLE_HISTORY` → `/obj/WORLD/CURRENT_PARTICLES`（copytopoints::2.0）。点属性を使った複製配置。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `(入力なし)` → `/obj/WORLD/ANALYTIC_DIPOLE_STREAMLINES`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/WORLD /obj/VOID /obj/COOL_KEY /obj/GOLD_RIM /obj/CORE_REFLECTION_FILL02 /obj/CAM_HERO`
+- Force Objects: `/obj/WORLD /obj/VOID /obj/COOL_KEY /obj/GOLD_RIM /obj/CORE_REFLECTION_FILL02 /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/OBSIDIAN`（principledshader::2.0）
+- `/mat/FIELD`（principledshader::2.0）
+- `/mat/PARTICLES`（principledshader::2.0）
+- `/mat/ENGRAVING`（principledshader::2.0）
+- `/mat/VOID`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

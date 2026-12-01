@@ -27,15 +27,15 @@ Dune curves, shadow and storm haze restored; 110% source display.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/DUNES | 12 | point×8, grid×1, normal×1, material×1, null×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/DAYLIGHT_SKY | 3 | sphere×1, point×1, material×1 |
-| /obj/DISTANCE_HAZE | 3 | volume×1, null×1, convertvdb×1 |
-| /obj/CAM_MOTION_PREVIEW | 3 | add×1, file×1, xform×1 |
-| /obj/DUNESTORM_WIND_STREAMS | 3 | volume×1, volumewrangle×1, convertvdb×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/SUN_TARGET | 2 | control×1, add×1 |
+| /obj/DUNES（取込対象） | 12 | point×8, grid×1, normal×1, material×1, null×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/DAYLIGHT_SKY（取込対象） | 3 | sphere×1, point×1, material×1 |
+| /obj/DISTANCE_HAZE（取込対象） | 3 | volume×1, null×1, convertvdb×1 |
+| /obj/DUNESTORM_WIND_STREAMS（取込対象） | 3 | volume×1, volumewrangle×1, convertvdb×1 |
+| /obj/CAM_MOTION_PREVIEW（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SUN_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -56,6 +56,23 @@ Dune curves, shadow and storm haze restored; 110% source display.
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/DISTANCE_HAZE/OUT_HAZE` → `/obj/DISTANCE_HAZE/SOLARIS_PERSISTENT_VDB`（convertvdb）。VDBとポリゴン間の変換。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/DUNES/TWO_CROSSING_RIPPLE_FIELDS` → `/obj/DUNES/SAND_NORMALS`（normal）。法線の調整。
+
+### Scene Importの実指定
+- Objects: `/obj/DUNES /obj/DAYLIGHT_SKY /obj/DISTANCE_HAZE /obj/DUNESTORM_WIND_STREAMS /obj/LOW_DAYLIGHT_SUN /obj/BLUE_SKY /obj/CAM_HERO`
+- Force Objects: `/obj/DUNES /obj/DAYLIGHT_SKY /obj/DISTANCE_HAZE /obj/DUNESTORM_WIND_STREAMS /obj/LOW_DAYLIGHT_SUN /obj/BLUE_SKY /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/QUARTZ_SAND`（principledshader::2.0）
+- `/mat/SKY_GRADIENT`（principledshader::2.0）
+- `/mat/SAND_SHADING_GLOBALS`（global）
+- `/mat/SAND_WORLD_POS`（transform）
+- `/mat/FINE_ANISOTROPIC_SAND`（bumpnoise）
+- `/shop/THIN_DAYLIGHT_AEROSOL`（v_volumecloud）
+- `/shop/WARM_SAND_AEROSOL`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

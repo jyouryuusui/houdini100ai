@@ -29,24 +29,24 @@ Color-separated wave restored, clean silhouette, dusk backdrop.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 400 | color×81, material×81, xform×71, box×70, polybevel::3.0×42 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/REVIEW089_CITYSLICE02_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_CHROMATIC_INTERFERENCE | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/REVIEW089_CITYSLICE02_HERO | 2 | object_merge×1, normal×1 |
-| /obj/INTERFERENCE_LAPIS_TIDAL_LAMELLAE | 2 | stash×1, normal×1 |
-| /obj/INTERFERENCE_GOLD_LAMELLAE | 2 | stash×1, normal×1 |
-| /obj/REVIEW089_CITYSLICE02_ASPHALT | 1 | python×1 |
-| /obj/REVIEW089_CITYSLICE02_ARCHITECTURE | 1 | python×1 |
-| /obj/REVIEW089_CITYSLICE02_WINDOW | 1 | python×1 |
-| /obj/REVIEW089_CITYSLICE02_CURB | 1 | python×1 |
-| /obj/REVIEW089_CITYSLICE02_FAULT | 1 | python×1 |
-| /obj/INTERFERENCE_SPECTRAL_VOID | 1 | stash×1 |
+| /obj/CAM_CHROMATIC_INTERFERENCE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/INTERFERENCE_LAPIS_TIDAL_LAMELLAE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/INTERFERENCE_GOLD_LAMELLAE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/INTERFERENCE_SPECTRAL_VOID（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 400 | color×81, material×81, xform×71, box×70, polybevel::3.0×42 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/REVIEW089_CITYSLICE02_CAM（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/REVIEW089_CITYSLICE02_HERO（履歴等） | 2 | object_merge×1, normal×1 |
+| /obj/REVIEW089_CITYSLICE02_ASPHALT（履歴等） | 1 | python×1 |
+| /obj/REVIEW089_CITYSLICE02_ARCHITECTURE（履歴等） | 1 | python×1 |
+| /obj/REVIEW089_CITYSLICE02_WINDOW（履歴等） | 1 | python×1 |
+| /obj/REVIEW089_CITYSLICE02_CURB（履歴等） | 1 | python×1 |
+| /obj/REVIEW089_CITYSLICE02_FAULT（履歴等） | 1 | python×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -64,14 +64,43 @@ Color-separated wave restored, clean silhouette, dusk backdrop.
 | control | 4 | ノードのパラメータ・接続先を確認 |
 | merge | 3 | 複数の構造を合成 |
 | file | 3 | 外部ジオメトリを読み込む |
-| stash | 3 | ノードのパラメータ・接続先を確認 |
+| stash | 3 | HIP内に保存したジオメトリを再利用 |
 | null | 2 | ノードのパラメータ・接続先を確認 |
 | sphere | 1 | 球状形状 |
 | object_merge | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0002_EDGE` → `/obj/ASSET/ROAD_0002_SURFACES03`（attribwrangle）。VEXによる属性・形状処理。
-- `/obj/ASSET/BOX_0002` → `/obj/ASSET/BOX_0002_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_CHROMATIC_INTERFERENCE/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/INTERFERENCE_GOLD_LAMELLAE/MESH` → `/obj/INTERFERENCE_GOLD_LAMELLAE/LAMELLAR_SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/INTERFERENCE_GOLD_LAMELLAE/MESH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/INTERFERENCE_LAPIS_TIDAL_LAMELLAE /obj/INTERFERENCE_GOLD_LAMELLAE /obj/INTERFERENCE_SPECTRAL_VOID /obj/INTERFERENCE_L0 /obj/INTERFERENCE_L1 /obj/INTERFERENCE_L2 /obj/CAM_CHROMATIC_INTERFERENCE`
+- Force Objects: `/obj/INTERFERENCE_LAPIS_TIDAL_LAMELLAE /obj/INTERFERENCE_GOLD_LAMELLAE /obj/INTERFERENCE_SPECTRAL_VOID /obj/INTERFERENCE_L0 /obj/INTERFERENCE_L1 /obj/INTERFERENCE_L2 /obj/CAM_CHROMATIC_INTERFERENCE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/ASPHALT03`（principledshader::2.0）
+- `/mat/FRACTURE_CORE03`（principledshader::2.0）
+- `/mat/BUILDING04`（principledshader::2.0）
+- `/mat/REVIEW089_CITYSLICE02_ASPHALT`（principledshader::2.0）
+- `/mat/REVIEW089_CITYSLICE02_ARCHITECTURE`（principledshader::2.0）
+- `/mat/REVIEW089_CITYSLICE02_WINDOW`（principledshader::2.0）
+- `/mat/REVIEW089_CITYSLICE02_CURB`（principledshader::2.0）
+- `/mat/REVIEW089_CITYSLICE02_FAULT`（principledshader::2.0）
+- `/mat/INTERFERENCE_LAPIS_TIDAL_LAMELLAE_MATERIAL`（principledshader::2.0）
+- `/mat/INTERFERENCE_GOLD_LAMELLAE_MATERIAL`（principledshader::2.0）
+- `/mat/INTERFERENCE_SPECTRAL_VOID_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

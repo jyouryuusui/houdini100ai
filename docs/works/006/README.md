@@ -31,25 +31,25 @@ Chamber matches mean, warm organ relief and pipe specular detail, no composition
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 730 | color×152, material×152, xform×151, box×117, polybevel::3.0×117 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/SPEC006_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/SPEC006_HERO | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_BRONZE | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_DARKWOOD | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_GOLDWOOD | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_IVORY | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_MOUTH | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_PIPE | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_PIPERIM | 2 | stash×1, normal×1 |
-| /obj/VAULT_ORGAN_WOOD | 2 | stash×1, normal×1 |
-| /obj/SPEC006_PLATFORM | 1 | stash×1 |
-| /obj/SPEC006_BG | 1 | stash×1 |
+| /obj/SPEC006_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/VAULT_ORGAN_BRONZE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_DARKWOOD（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_GOLDWOOD（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_IVORY（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_MOUTH（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_PIPE（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_PIPERIM（取込対象） | 2 | stash×1, normal×1 |
+| /obj/VAULT_ORGAN_WOOD（取込対象） | 2 | stash×1, normal×1 |
+| /obj/SPEC006_PLATFORM（取込対象） | 1 | stash×1 |
+| /obj/SPEC006_BG（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 730 | color×152, material×152, xform×151, box×117, polybevel::3.0×117 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SPEC006_HERO（履歴等） | 2 | stash×1, normal×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -60,7 +60,7 @@ Chamber matches mean, warm organ relief and pipe specular detail, no composition
 | box | 117 | 基礎プリミティブ |
 | polybevel::3.0 | 117 | エッジを面取りし反射の輪郭を作る |
 | tube | 33 | 円筒・管状形状 |
-| stash | 11 | ノードのパラメータ・接続先を確認 |
+| stash | 11 | HIP内に保存したジオメトリを再利用 |
 | normal | 10 | 法線の調整 |
 | add | 8 | 点・線の生成／接続 |
 | control | 4 | ノードのパラメータ・接続先を確認 |
@@ -70,7 +70,36 @@ Chamber matches mean, warm organ relief and pipe specular detail, no composition
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0001` → `/obj/ASSET/BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/SPEC006_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/VAULT_ORGAN_BRONZE/MESH` → `/obj/VAULT_ORGAN_BRONZE/SCULPTED_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/SPEC006_BG/SURFACE`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/VAULT_ORGAN_BRONZE /obj/VAULT_ORGAN_DARKWOOD /obj/VAULT_ORGAN_GOLDWOOD /obj/VAULT_ORGAN_IVORY /obj/VAULT_ORGAN_MOUTH /obj/VAULT_ORGAN_PIPE /obj/VAULT_ORGAN_PIPERIM /obj/VAULT_ORGAN_WOOD /obj/SPEC006_BG /obj/SPEC006_PLATFORM /obj/SPEC006_KEY /obj/SPEC006_FILL /obj/SPEC006_RIM /obj/SPEC006_CAM`
+- Force Objects: `/obj/VAULT_ORGAN_BRONZE /obj/VAULT_ORGAN_DARKWOOD /obj/VAULT_ORGAN_GOLDWOOD /obj/VAULT_ORGAN_IVORY /obj/VAULT_ORGAN_MOUTH /obj/VAULT_ORGAN_PIPE /obj/VAULT_ORGAN_PIPERIM /obj/VAULT_ORGAN_WOOD /obj/SPEC006_BG /obj/SPEC006_PLATFORM /obj/SPEC006_KEY /obj/SPEC006_FILL /obj/SPEC006_RIM /obj/SPEC006_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/SPEC006_GROUND`（principledshader::2.0）
+- `/mat/SPEC006_BACKDROP`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_BRONZE_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_DARKWOOD_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_GOLDWOOD_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_IVORY_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_MOUTH_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_PIPE_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_PIPERIM_MATERIAL`（principledshader::2.0）
+- `/mat/VAULT_ORGAN_WOOD_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

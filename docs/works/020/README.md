@@ -28,29 +28,29 @@ Meandering river, both hulls, sculpted rock strata and scattered ground details 
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 245 | color×61, material×61, add×33, xform×29, box×28 |
-| /obj/FAULT_STUDY | 9 | object_merge×1, blast×1, add×1, color×1, material×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_FAULT_GLACIALFISSURE02 | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_MEANDERING_GORGE | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/FAULT_GLACIALFISSURE02 | 2 | object_merge×1, python×1 |
-| /obj/FAULT_ROCK_STRATA_MULTISCALE | 2 | stash×1, normal×1 |
-| /obj/FAULT_MEANDER_AUTHORED_ROCKS | 2 | stash×1, normal×1 |
-| /obj/FAULT_MEANDER_AUTHORED_TALUS | 2 | stash×1, normal×1 |
-| /obj/FAULT_SCULPTED_WOODEN_HULLS | 2 | stash×1, normal×1 |
-| /obj/FAULT_HULL_INTERIORS_AND_SEATS | 2 | stash×1, normal×1 |
-| /obj/FAULT_HULL_GUNWALES | 2 | stash×1, normal×1 |
-| /obj/FAULT_GLACIAL_SWEEP02 | 1 | python×1 |
-| /obj/GLACIAL_FRACTURE_TALUS | 1 | stash×1 |
-| /obj/FAULT_WATER_AND_STEPPING_STONES_ONLY | 1 | stash×1 |
-| /obj/FAULT_SEAMLESS_DARK_VALLEY | 1 | stash×1 |
-| /obj/FAULT_MEANDERING_BLUE_RIVER | 1 | stash×1 |
-| /obj/FAULT_ORGANIC_RIVERBANK | 1 | stash×1 |
+| /obj/CAM_MEANDERING_GORGE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/FAULT_MEANDER_AUTHORED_ROCKS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FAULT_MEANDER_AUTHORED_TALUS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FAULT_SCULPTED_WOODEN_HULLS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FAULT_HULL_INTERIORS_AND_SEATS（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FAULT_HULL_GUNWALES（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FAULT_SEAMLESS_DARK_VALLEY（取込対象） | 1 | stash×1 |
+| /obj/FAULT_MEANDERING_BLUE_RIVER（取込対象） | 1 | stash×1 |
+| /obj/FAULT_ORGANIC_RIVERBANK（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 245 | color×61, material×61, add×33, xform×29, box×28 |
+| /obj/FAULT_STUDY（履歴等） | 9 | object_merge×1, blast×1, add×1, color×1, material×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_FAULT_GLACIALFISSURE02（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FAULT_GLACIALFISSURE02（履歴等） | 2 | object_merge×1, python×1 |
+| /obj/FAULT_ROCK_STRATA_MULTISCALE（履歴等） | 2 | stash×1, normal×1 |
+| /obj/FAULT_GLACIAL_SWEEP02（履歴等） | 1 | python×1 |
+| /obj/GLACIAL_FRACTURE_TALUS（履歴等） | 1 | stash×1 |
+| /obj/FAULT_WATER_AND_STEPPING_STONES_ONLY（履歴等） | 1 | stash×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -61,7 +61,7 @@ Meandering river, both hulls, sculpted rock strata and scattered ground details 
 | xform | 33 | 配置・回転・スケールの調整 |
 | box | 28 | 基礎プリミティブ |
 | polybevel::3.0 | 27 | エッジを面取りし反射の輪郭を作る |
-| stash | 11 | ノードのパラメータ・接続先を確認 |
+| stash | 11 | HIP内に保存したジオメトリを再利用 |
 | normal | 8 | 法線の調整 |
 | merge | 4 | 複数の構造を合成 |
 | control | 4 | ノードのパラメータ・接続先を確認 |
@@ -73,7 +73,34 @@ Meandering river, both hulls, sculpted rock strata and scattered ground details 
 | blast | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0035` → `/obj/ASSET/BOX_0035_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_MEANDERING_GORGE/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/FAULT_HULL_GUNWALES/MESH` → `/obj/FAULT_HULL_GUNWALES/HULL_SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/FAULT_HULL_GUNWALES/MESH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/FAULT_MEANDER_AUTHORED_ROCKS /obj/FAULT_MEANDER_AUTHORED_TALUS /obj/FAULT_MEANDERING_BLUE_RIVER /obj/FAULT_ORGANIC_RIVERBANK /obj/FAULT_SEAMLESS_DARK_VALLEY /obj/FAULT_SCULPTED_WOODEN_HULLS /obj/FAULT_HULL_INTERIORS_AND_SEATS /obj/FAULT_HULL_GUNWALES /obj/FAULT_GLACIAL_KEY02 /obj/FAULT_GLACIAL_FILL02 /obj/FAULT_GLACIAL_RIM02 /obj/CAM_MEANDERING_GORGE`
+- Force Objects: `/obj/FAULT_MEANDER_AUTHORED_ROCKS /obj/FAULT_MEANDER_AUTHORED_TALUS /obj/FAULT_MEANDERING_BLUE_RIVER /obj/FAULT_ORGANIC_RIVERBANK /obj/FAULT_SEAMLESS_DARK_VALLEY /obj/FAULT_SCULPTED_WOODEN_HULLS /obj/FAULT_HULL_INTERIORS_AND_SEATS /obj/FAULT_HULL_GUNWALES /obj/FAULT_GLACIAL_KEY02 /obj/FAULT_GLACIAL_FILL02 /obj/FAULT_GLACIAL_RIM02 /obj/CAM_MEANDERING_GORGE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/FRACTURED_SLATE_AND_ICE`（principledshader::2.0）
+- `/mat/FAULT_ROCK_STRATA_MULTISCALE_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_SEAMLESS_DARK_VALLEY_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_MEANDERING_BLUE_RIVER_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_ORGANIC_RIVERBANK_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_SCULPTED_WOODEN_HULLS_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_HULL_INTERIORS_AND_SEATS_MATERIAL`（principledshader::2.0）
+- `/mat/FAULT_HULL_GUNWALES_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

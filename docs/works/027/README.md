@@ -28,16 +28,16 @@ Pearls and gilded tendrils luminous, polished base, source luminance maintained.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 410 | color×129, material×129, sphere×112, add×15, polywire×14 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC027_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC027_DESIGN | 2 | python×1, normal×1 |
-| /obj/AC027_FIELD | 1 | python×1 |
+| /obj/AC027_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC027_DESIGN（取込対象） | 2 | python×1, normal×1 |
+| /obj/AC027_FIELD（取込対象） | 1 | python×1 |
+| /obj/ASSET（履歴等） | 410 | color×129, material×129, sphere×112, add×15, polywire×14 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -58,12 +58,32 @@ Pearls and gilded tendrils luminous, polished base, source luminance maintained.
 | torus | 1 | 環状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/MESH_0001` → `/obj/ASSET/MESH_0001_Cd`（color）。色属性の設定。
-- `/obj/ASSET/MESH_0001_Cd` → `/obj/ASSET/MESH_0001_MAT`（material）。材質割当。
-- `/obj/ASSET/CURVE_0002` → `/obj/ASSET/CURVE_0002_SECTION`（polywire）。ノードのパラメータ・接続先を確認。
-- `/obj/ASSET/CURVE_0002_SECTION` → `/obj/ASSET/CURVE_0002_SECTION_Cd`（color）。色属性の設定。
-- `/obj/ASSET/CURVE_0002_SECTION_Cd` → `/obj/ASSET/CURVE_0002_SECTION_MAT`（material）。材質割当。
-- `/obj/ASSET/SPHERE_0003` → `/obj/ASSET/SPHERE_0003_Cd`（color）。色属性の設定。
+- `(入力なし)` → `/obj/AC027_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC027_DESIGN/PROCEDURAL_SCULPTURE` → `/obj/AC027_DESIGN/SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC027_DESIGN/PROCEDURAL_SCULPTURE`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/AC027_DESIGN /obj/AC027_FIELD /obj/AC027_KEY /obj/AC027_FILL /obj/AC027_RIM /obj/AC027_CAM`
+- Force Objects: `/obj/AC027_DESIGN /obj/AC027_FIELD /obj/AC027_KEY /obj/AC027_FILL /obj/AC027_RIM /obj/AC027_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC027_GOLD`（principledshader::2.0）
+- `/mat/AC027_COPPER`（principledshader::2.0）
+- `/mat/AC027_AMBER`（principledshader::2.0）
+- `/mat/AC027_IVORY`（principledshader::2.0）
+- `/mat/AC027_BODY`（principledshader::2.0）
+- `/mat/AC027_FIELD_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

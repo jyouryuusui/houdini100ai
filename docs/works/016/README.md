@@ -26,17 +26,17 @@ Fullres luminance almost exact, carved strata and floor shadows distinctly bette
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 160 | color×33, material×33, xform×21, box×20, polybevel::3.0×20 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_016_MINERALFOLIO03 | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/MINERALFOLIO016_HERO03 | 1 | stash×1 |
-| /obj/MINERALFOLIO016_LIMESTONE03 | 1 | box×1 |
-| /obj/MINERALFOLIO016_PAPER03 | 1 | box×1 |
+| /obj/CAM_016_MINERALFOLIO03（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/MINERALFOLIO016_HERO03（取込対象） | 1 | stash×1 |
+| /obj/MINERALFOLIO016_LIMESTONE03（取込対象） | 1 | box×1 |
+| /obj/MINERALFOLIO016_PAPER03（取込対象） | 1 | box×1 |
+| /obj/ASSET（履歴等） | 160 | color×33, material×33, xform×21, box×20, polybevel::3.0×20 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -47,7 +47,7 @@ Fullres luminance almost exact, carved strata and floor shadows distinctly bette
 | box | 22 | 基礎プリミティブ |
 | polybevel::3.0 | 20 | エッジを面取りし反射の輪郭を作る |
 | add | 19 | 点・線の生成／接続 |
-| stash | 14 | ノードのパラメータ・接続先を確認 |
+| stash | 14 | HIP内に保存したジオメトリを再利用 |
 | merge | 4 | 複数の構造を合成 |
 | control | 4 | ノードのパラメータ・接続先を確認 |
 | null | 2 | ノードのパラメータ・接続先を確認 |
@@ -56,7 +56,28 @@ Fullres luminance almost exact, carved strata and floor shadows distinctly bette
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0014` → `/obj/ASSET/BOX_0014_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_016_MINERALFOLIO03/file1`（file）。外部ジオメトリを読み込む。
+- `(入力なし)` → `/obj/MINERALFOLIO016_HERO03/HERO_LOCAL_ONLY`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/MINERALFOLIO016_HERO03 /obj/MINERALFOLIO016_LIMESTONE03 /obj/MINERALFOLIO016_PAPER03 /obj/MINERALFOLIO016_BROAD_IVORY03 /obj/MINERALFOLIO016_QUIET_LIFT03 /obj/MINERALFOLIO016_SILVER_REAR03 /obj/CAM_016_MINERALFOLIO03`
+- Force Objects: `/obj/MINERALFOLIO016_HERO03 /obj/MINERALFOLIO016_LIMESTONE03 /obj/MINERALFOLIO016_PAPER03 /obj/MINERALFOLIO016_BROAD_IVORY03 /obj/MINERALFOLIO016_QUIET_LIFT03 /obj/MINERALFOLIO016_SILVER_REAR03 /obj/CAM_016_MINERALFOLIO03`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/STRATA_STONE03`（principledshader::2.0）
+- `/mat/MINERALFOLIO016_LIMESTONE03`（principledshader::2.0）
+- `/mat/MINERALFOLIO016_PAPER03`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

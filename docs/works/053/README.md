@@ -30,24 +30,24 @@ V013 fullres actual water highlights and transparent material recovered, no refl
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 111 | color×34, material×34, sphere×30, xform×3, merge×3 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC053_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_FLUID_CROWN_MACRO | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC053_DESIGN | 2 | python×1, normal×1 |
-| /obj/FLUID_CROWN_CLOSED_WALL | 2 | stash×1, normal×1 |
-| /obj/FLUID_ROUNDED_ROLLING_LIP | 2 | stash×1, normal×1 |
-| /obj/FLUID_CURVED_LANCES | 2 | stash×1, normal×1 |
-| /obj/FLUID_IRREGULAR_SPRAY | 2 | stash×1, normal×1 |
-| /obj/FLUID_CONTINUOUS_CAPILLARY_POOL | 2 | stash×1, normal×1 |
-| /obj/AC053_FIELD | 1 | stash×1 |
-| /obj/AC053_GROUND | 1 | box×1 |
-| /obj/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME | 1 | stash×1 |
+| /obj/CAM_FLUID_CROWN_MACRO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/FLUID_CROWN_CLOSED_WALL（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FLUID_ROUNDED_ROLLING_LIP（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FLUID_CURVED_LANCES（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FLUID_IRREGULAR_SPRAY（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FLUID_CONTINUOUS_CAPILLARY_POOL（取込対象） | 2 | stash×1, normal×1 |
+| /obj/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME（取込対象） | 1 | stash×1 |
+| /obj/ASSET（履歴等） | 111 | color×34, material×34, sphere×30, xform×3, merge×3 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/AC053_CAM（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/AC053_DESIGN（履歴等） | 2 | python×1, normal×1 |
+| /obj/AC053_FIELD（履歴等） | 1 | stash×1 |
+| /obj/AC053_GROUND（履歴等） | 1 | box×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -57,7 +57,7 @@ V013 fullres actual water highlights and transparent material recovered, no refl
 | sphere | 31 | 球状形状 |
 | add | 9 | 点・線の生成／接続 |
 | normal | 7 | 法線の調整 |
-| stash | 7 | ノードのパラメータ・接続先を確認 |
+| stash | 7 | HIP内に保存したジオメトリを再利用 |
 | xform | 6 | 配置・回転・スケールの調整 |
 | control | 4 | ノードのパラメータ・接続先を確認 |
 | merge | 3 | 複数の構造を合成 |
@@ -69,12 +69,35 @@ V013 fullres actual water highlights and transparent material recovered, no refl
 | box | 1 | 基礎プリミティブ |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/MESH_0001` → `/obj/ASSET/MESH_0001_Cd`（color）。色属性の設定。
-- `/obj/ASSET/MESH_0001_Cd` → `/obj/ASSET/MESH_0001_MAT`（material）。材質割当。
-- `/obj/ASSET/TUBE_0002` → `/obj/ASSET/TUBE_0002_PLACE`（xform）。配置・回転・スケールの調整。
-- `/obj/ASSET/TUBE_0002_PLACE` → `/obj/ASSET/TUBE_0002_PLACE_Cd`（color）。色属性の設定。
-- `/obj/ASSET/TUBE_0002_PLACE_Cd` → `/obj/ASSET/TUBE_0002_PLACE_MAT`（material）。材質割当。
-- `/obj/ASSET/TORUS_0003` → `/obj/ASSET/TORUS_0003_PLACE`（xform）。配置・回転・スケールの調整。
+- `(入力なし)` → `/obj/CAM_FLUID_CROWN_MACRO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/FLUID_CONTINUOUS_CAPILLARY_POOL/MESH` → `/obj/FLUID_CONTINUOUS_CAPILLARY_POOL/WATER_SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME/MESH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/FLUID_CROWN_CLOSED_WALL /obj/FLUID_ROUNDED_ROLLING_LIP /obj/FLUID_CURVED_LANCES /obj/FLUID_IRREGULAR_SPRAY /obj/FLUID_CONTINUOUS_CAPILLARY_POOL /obj/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME /obj/FLUID_CROWN_L0 /obj/FLUID_CROWN_L1 /obj/FLUID_CROWN_L2 /obj/CAM_FLUID_CROWN_MACRO`
+- Force Objects: `/obj/FLUID_CROWN_CLOSED_WALL /obj/FLUID_ROUNDED_ROLLING_LIP /obj/FLUID_CURVED_LANCES /obj/FLUID_IRREGULAR_SPRAY /obj/FLUID_CONTINUOUS_CAPILLARY_POOL /obj/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME /obj/FLUID_CROWN_L0 /obj/FLUID_CROWN_L1 /obj/FLUID_CROWN_L2 /obj/CAM_FLUID_CROWN_MACRO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC053_WATER`（principledshader::2.0）
+- `/mat/AC053_FIELD_MAT`（principledshader::2.0）
+- `/mat/AC053_GROUND_MAT`（principledshader::2.0）
+- `/mat/FLUID_CROWN_CLOSED_WALL_MATERIAL`（principledshader::2.0）
+- `/mat/FLUID_ROUNDED_ROLLING_LIP_MATERIAL`（principledshader::2.0）
+- `/mat/FLUID_CURVED_LANCES_MATERIAL`（principledshader::2.0）
+- `/mat/FLUID_IRREGULAR_SPRAY_MATERIAL`（principledshader::2.0）
+- `/mat/FLUID_CONTINUOUS_CAPILLARY_POOL_MATERIAL`（principledshader::2.0）
+- `/mat/FLUID_COMPLETELY_ENCLOSED_LIGHT_DOME_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

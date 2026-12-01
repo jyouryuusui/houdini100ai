@@ -26,33 +26,33 @@ Volumetric ring silhouette, paper and colored spines clearer without washing out
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 129 | color×26, material×26, xform×23, box×20, polybevel::3.0×20 |
-| /obj/MOBIUS_LIBRARY | 61 | file×16, normal×16, material×16, polybevel::3.0×6, xform×4 |
-| /obj/ARCHIVE_COURIER | 12 | box×3, material×3, xform×2, polybevel::3.0×1, merge×1 |
-| /obj/BOUNDARY_PROBE | 4 | sphere×1, xform×1, material×1, normal×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_FOCUS | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_ORIENTATION | 3 | add×1, file×1, xform×1 |
-| /obj/EXTENDED_HALL | 3 | box×1, material×1, normal×1 |
-| /obj/CAM_COURIER | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_061_VELLUM02 | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/FOCUS_TARGET | 2 | control×1, add×1 |
-| /obj/DIAG_TARGET | 2 | control×1, add×1 |
-| /obj/FOCUS_KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FOCUS_FILL_TARGET | 2 | control×1, add×1 |
-| /obj/FOCUS_RIM_TARGET | 2 | control×1, add×1 |
-| /obj/FOCUS_TOP_TARGET | 2 | control×1, add×1 |
-| /obj/TRACKING_TARGET | 2 | control×1, add×1 |
-| /obj/BOOK_REFLECTION_TARGET | 2 | control×1, add×1 |
-| /obj/WALL_WASH_TARGET | 2 | control×1, add×1 |
-| /obj/VELLUM061_HERO02 | 2 | file×1, python×1 |
-| /obj/VELLUM061_FROZEN_COURIER03 | 1 | file×1 |
-| /obj/VELLUM061_CYC02 | 1 | box×1 |
+| /obj/CAM_061_VELLUM02（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/VELLUM061_HERO02（取込対象） | 2 | file×1, python×1 |
+| /obj/VELLUM061_FROZEN_COURIER03（取込対象） | 1 | file×1 |
+| /obj/VELLUM061_CYC02（取込対象） | 1 | box×1 |
+| /obj/ASSET（履歴等） | 129 | color×26, material×26, xform×23, box×20, polybevel::3.0×20 |
+| /obj/MOBIUS_LIBRARY（履歴等） | 61 | file×16, normal×16, material×16, polybevel::3.0×6, xform×4 |
+| /obj/ARCHIVE_COURIER（履歴等） | 12 | box×3, material×3, xform×2, polybevel::3.0×1, merge×1 |
+| /obj/BOUNDARY_PROBE（履歴等） | 4 | sphere×1, xform×1, material×1, normal×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_FOCUS（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_ORIENTATION（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/EXTENDED_HALL（履歴等） | 3 | box×1, material×1, normal×1 |
+| /obj/CAM_COURIER（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FOCUS_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/DIAG_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FOCUS_KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FOCUS_FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FOCUS_RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FOCUS_TOP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/TRACKING_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BOOK_REFLECTION_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/WALL_WASH_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -76,7 +76,45 @@ Volumetric ring silhouette, paper and colored spines clearer without washing out
 | python | 1 | Pythonによるカスタム処理 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ARCHIVE_COURIER/CourierBody` → `/obj/ARCHIVE_COURIER/MachinedEdges`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_061_VELLUM02/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/VELLUM061_HERO02/FROZEN_ARCHIVE` → `/obj/VELLUM061_HERO02/VELLUM02_LIBRARY_ONLY`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/VELLUM061_HERO02 /obj/VELLUM061_FROZEN_COURIER03 /obj/VELLUM061_CYC02 /obj/VELLUM061_PARCHMENT02 /obj/VELLUM061_SLATE_FILL02 /obj/VELLUM061_BRONZE_SEAM02 /obj/CAM_061_VELLUM02`
+- Force Objects: `/obj/VELLUM061_HERO02 /obj/VELLUM061_FROZEN_COURIER03 /obj/VELLUM061_CYC02 /obj/VELLUM061_PARCHMENT02 /obj/VELLUM061_SLATE_FILL02 /obj/VELLUM061_BRONZE_SEAM02 /obj/CAM_061_VELLUM02`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/FOCUS_topology`（principledshader::2.0）
+- `/mat/FOCUS_bronze`（principledshader::2.0）
+- `/mat/FOCUS_shelves`（principledshader::2.0）
+- `/mat/FOCUS_pages`（principledshader::2.0）
+- `/mat/FOCUS_book_ink`（principledshader::2.0）
+- `/mat/FOCUS_book_rust`（principledshader::2.0）
+- `/mat/FOCUS_book_teal`（principledshader::2.0）
+- `/mat/FOCUS_book_cream`（principledshader::2.0）
+- `/mat/FOCUS_boundary`（principledshader::2.0）
+- `/mat/FOCUS_floor`（principledshader::2.0）
+- `/mat/FOCUS_wall`（principledshader::2.0）
+- `/mat/FOCUS_ceiling`（principledshader::2.0）
+- `/mat/FOCUS_lightpanel`（principledshader::2.0）
+- `/mat/FOCUS_people`（principledshader::2.0）
+- `/mat/FOCUS_desk`（principledshader::2.0）
+- `/mat/FOCUS_floor_inlay`（principledshader::2.0）
+- `/mat/FOCUS_courier`（principledshader::2.0）
+- `/mat/FOCUS_red`（principledshader::2.0）
+- `/mat/FOCUS_boundary_probe`（principledshader::2.0）
+- `/mat/VELLUM061_SLATE02`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

@@ -26,13 +26,13 @@ Shell and architecture brighter, warm wood and floor detail increased; exact res
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/CONSERVATORY | 6 | attribwrangle×2, attribcast×1, polybevel::3.0×1, normal×1, null×1 |
-| /obj/SHELL_DISPLAY | 5 | attribwrangle×2, object_merge×1, normal×1, null×1 |
-| /obj/CHAMBER_PARTITIONS | 5 | attribwrangle×2, attribcast×1, normal×1, null×1 |
-| /obj/SHELL_CORE | 4 | attribwrangle×2, attribcast×1, null×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
-| /obj/STUDY_GROUND | 1 | box×1 |
+| /obj/CONSERVATORY（取込対象） | 6 | attribwrangle×2, attribcast×1, polybevel::3.0×1, normal×1, null×1 |
+| /obj/SHELL_DISPLAY（取込対象） | 5 | attribwrangle×2, object_merge×1, normal×1, null×1 |
+| /obj/CHAMBER_PARTITIONS（取込対象） | 5 | attribwrangle×2, attribcast×1, normal×1, null×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/SHELL_CORE（履歴等） | 4 | attribwrangle×2, attribcast×1, null×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
+| /obj/STUDY_GROUND（履歴等） | 1 | box×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -51,7 +51,25 @@ Shell and architecture brighter, warm wood and floor detail increased; exact res
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/CHAMBER_PARTITIONS/P64` → `/obj/CHAMBER_PARTITIONS/BUILD_SEPTA`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/CHAMBER_PARTITIONS/BUILD_SEPTA` → `/obj/CHAMBER_PARTITIONS/NORMALS`（normal）。法線の調整。
 - `/obj/CONSERVATORY/BUILD` → `/obj/CONSERVATORY/EDGE_LIGHT`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/SHELL_DISPLAY /obj/CHAMBER_PARTITIONS /obj/CONSERVATORY /obj/SKY_FILL /obj/COAST_KEY /obj/WATER_FILL /obj/WINDOW_RIM /obj/CAM_HERO`
+- Force Objects: `/obj/SHELL_DISPLAY /obj/CHAMBER_PARTITIONS /obj/CONSERVATORY /obj/SKY_FILL /obj/COAST_KEY /obj/WATER_FILL /obj/WINDOW_RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/SHELL_OUTER`（principledshader::2.0）
+- `/mat/SHELL_INNER`（principledshader::2.0）
+- `/mat/CUT_MINERAL`（principledshader::2.0）
+- `/mat/PALE_STONE`（principledshader::2.0）
+- `/mat/LAMINATED_OAK`（principledshader::2.0）
+- `/mat/ROOF_LINER`（principledshader::2.0）
+- `/mat/CRADLE_BRONZE`（principledshader::2.0）
+- `/mat/DARK_JOINERY`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

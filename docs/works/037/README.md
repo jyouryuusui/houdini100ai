@@ -26,26 +26,26 @@ Brighter source hero, metal gear details and warm hub readable, room rail struct
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/STAGE | 266 | material×72, box×61, xform×61, polybevel::3.0×58, tube×9 |
-| /obj/HOUSING | 193 | material×67, box×54, xform×54, tube×9, add×4 |
-| /obj/SUN | 63 | material×23, add×8, tube×8, box×7, polybevel::3.0×7 |
-| /obj/PLANET_1 | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
-| /obj/PLANET_2 | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
-| /obj/PLANET_3 | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
-| /obj/RING | 55 | material×26, tube×24, add×2, merge×1, normal×1 |
-| /obj/CARRIER | 41 | material×13, box×6, polybevel::3.0×6, xform×6, tube×6 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_DETAIL | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_TECHNICAL | 3 | add×1, file×1, xform×1 |
-| /obj/MECHANISM_CONTROLS | 2 | control×1, add×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/DETAIL_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/TOP_TARGET | 2 | control×1, add×1 |
-| /obj/FRONT_TARGET | 2 | control×1, add×1 |
+| /obj/STAGE（取込対象） | 266 | material×72, box×61, xform×61, polybevel::3.0×58, tube×9 |
+| /obj/HOUSING（取込対象） | 193 | material×67, box×54, xform×54, tube×9, add×4 |
+| /obj/SUN（取込対象） | 63 | material×23, add×8, tube×8, box×7, polybevel::3.0×7 |
+| /obj/PLANET_1（取込対象） | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
+| /obj/PLANET_2（取込対象） | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
+| /obj/PLANET_3（取込対象） | 61 | material×22, tube×8, add×7, box×7, polybevel::3.0×7 |
+| /obj/RING（取込対象） | 55 | material×26, tube×24, add×2, merge×1, normal×1 |
+| /obj/CARRIER（取込対象） | 41 | material×13, box×6, polybevel::3.0×6, xform×6, tube×6 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/CAM_DETAIL（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_TECHNICAL（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/MECHANISM_CONTROLS（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/DETAIL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/TOP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FRONT_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -65,7 +65,28 @@ Brighter source hero, metal gear details and warm hub readable, room rail struct
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/CARRIER/PARTS` → `/obj/CARRIER/MACHINED_NORMALS`（normal）。法線の調整。
 - `/obj/CARRIER/BLOCK_001` → `/obj/CARRIER/BLOCK_001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/SUN /obj/PLANET_1 /obj/PLANET_2 /obj/PLANET_3 /obj/RING /obj/CARRIER /obj/HOUSING /obj/STAGE /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/TOP /obj/FRONT /obj/CAM_HERO`
+- Force Objects: `/obj/SUN /obj/PLANET_1 /obj/PLANET_2 /obj/PLANET_3 /obj/RING /obj/CARRIER /obj/HOUSING /obj/STAGE /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/TOP /obj/FRONT /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BRASS`（principledshader::2.0）
+- `/mat/STEEL`（principledshader::2.0）
+- `/mat/FACE_STEEL`（principledshader::2.0）
+- `/mat/ETCH`（principledshader::2.0）
+- `/mat/BLACK`（principledshader::2.0）
+- `/mat/STONE`（principledshader::2.0）
+- `/mat/IVORY`（principledshader::2.0）
+- `/mat/RED`（principledshader::2.0）
+- `/mat/CYAN`（principledshader::2.0）
+- `/mat/LAMP`（principledshader::2.0）
+- `/mat/SKY`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

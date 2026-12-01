@@ -26,19 +26,19 @@ Sharp white thermal panels and blue solar panels, neat cutaway, no clipping beyo
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/VESSEL_STRUCTURE | 1440 | color×337, material×337, xform×317, box×266, polybevel::3.0×106 |
-| /obj/FORWARD_BULKHEAD | 183 | color×51, material×51, xform×23, tube×17, add×16 |
-| /obj/HULL_DYNAMICS | 17 | attribwrangle×4, null×4, add×2, object_merge×1, rbdmaterialfracture::4.0×1 |
-| /obj/RENDER_HULL | 15 | attribwrangle×2, object_merge×2, file×2, add×1, color×1 |
-| /obj/PLANET | 5 | sphere×1, attribwrangle×1, xform×1, material×1, normal×1 |
-| /obj/STARFIELD | 5 | add×1, attribwrangle×1, sphere×1, copytopoints::2.0×1, material×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_SEAM_090 | 3 | add×1, file×1, xform×1 |
-| /obj/HULL_SOURCE | 2 | box×1, null×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
+| /obj/VESSEL_STRUCTURE（取込対象） | 1440 | color×337, material×337, xform×317, box×266, polybevel::3.0×106 |
+| /obj/FORWARD_BULKHEAD（取込対象） | 183 | color×51, material×51, xform×23, tube×17, add×16 |
+| /obj/RENDER_HULL（取込対象） | 15 | attribwrangle×2, object_merge×2, file×2, add×1, color×1 |
+| /obj/STARFIELD（取込対象） | 5 | add×1, attribwrangle×1, sphere×1, copytopoints::2.0×1, material×1 |
+| /obj/CAM_SEAM_090（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/HULL_DYNAMICS（履歴等） | 17 | attribwrangle×4, null×4, add×2, object_merge×1, rbdmaterialfracture::4.0×1 |
+| /obj/PLANET（履歴等） | 5 | sphere×1, attribwrangle×1, xform×1, material×1, normal×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/HULL_SOURCE（履歴等） | 2 | box×1, null×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -69,9 +69,30 @@ Sharp white thermal panels and blue solar panels, neat cutaway, no clipping beyo
 | copytopoints::2.0 | 1 | 点属性を使った複製配置 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/HULL_DYNAMICS/EMPTY_PANEL_SOURCE` → `/obj/HULL_DYNAMICS/AUTHORED_HULL_PANELS`（attribwrangle）。VEXによる属性・形状処理。
+- `/obj/RENDER_HULL/CARGO_SOURCE` → `/obj/RENDER_HULL/CARGO_RENDER_ATTRIBUTES`（attribwrangle）。VEXによる属性・形状処理。
 - `/obj/STARFIELD/STAR, /obj/STARFIELD/STAR_POINTS` → `/obj/STARFIELD/STARS`（copytopoints::2.0）。点属性を使った複製配置。
+- `(入力なし)` → `/obj/CAM_SEAM_090/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/FORWARD_BULKHEAD/STAGE_ASSEMBLY` → `/obj/FORWARD_BULKHEAD/FINISH_NORMALS`（normal）。法線の調整。
 - `/obj/FORWARD_BULKHEAD/BOX_0036` → `/obj/FORWARD_BULKHEAD/BOX_0036_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/VESSEL_STRUCTURE /obj/RENDER_HULL /obj/PLANET /obj/STARFIELD /obj/FORWARD_BULKHEAD /obj/KEY /obj/FILL /obj/RIM /obj/CAM_SEAM_090`
+- Force Objects: `/obj/VESSEL_STRUCTURE /obj/RENDER_HULL /obj/PLANET /obj/STARFIELD /obj/FORWARD_BULKHEAD /obj/KEY /obj/FILL /obj/RIM /obj/CAM_SEAM_090`
+- Exclude Objects: `/obj/PLANET`
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/PLANET_SURFACE`（principledshader::2.0）
+- `/mat/STARLIGHT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

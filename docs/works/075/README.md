@@ -26,15 +26,15 @@ Cyan/gold reflective ring and dark pedestal details close to source, shallow foc
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/TEST_FIXTURE | 539 | color×124, material×124, xform×120, box×105, polybevel::3.0×40 |
-| /obj/TURING_SPECIMEN | 9 | file×1, volume×1, volumewrangle×1, convertvolume×1, normal×1 |
-| /obj/REACTION | 4 | null×1, grid×1, attribwrangle×1, solver×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
+| /obj/TEST_FIXTURE（取込対象） | 539 | color×124, material×124, xform×120, box×105, polybevel::3.0×40 |
+| /obj/TURING_SPECIMEN（取込対象） | 9 | file×1, volume×1, volumewrangle×1, convertvolume×1, normal×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/REACTION（履歴等） | 4 | null×1, grid×1, attribwrangle×1, solver×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -65,8 +65,28 @@ Cyan/gold reflective ring and dark pedestal details close to source, shallow foc
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/REACTION/MODEL_DOMAIN` → `/obj/REACTION/SEEDED_CONCENTRATIONS`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/TEST_FIXTURE/WORLD` → `/obj/TEST_FIXTURE/FINISH_NORMALS`（normal）。法線の調整。
 - `/obj/TEST_FIXTURE/BOX_0001` → `/obj/TEST_FIXTURE/BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/TEST_FIXTURE /obj/TURING_SPECIMEN /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Force Objects: `/obj/TEST_FIXTURE /obj/TURING_SPECIMEN /obj/BACKGROUND /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/CHIP_SPECIMEN`（principledshader::2.0）
+- `/mat/CHIP_LABEL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

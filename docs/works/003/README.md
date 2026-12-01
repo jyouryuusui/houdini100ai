@@ -27,21 +27,21 @@ Ice relief and smoke/fire restored, 99% source display mean, no volume cut or bl
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 617 | color×162, material×162, box×113, polybevel::3.0×71, xform×34 |
-| /obj/BF_TERRAIN_V008 | 36 | attribwrangle×12, normal×6, attribdelete×5, grid×4, material×3 |
-| /obj/BF_BACKGROUND | 18 | color×13, null×2, add×1, material×1, attribwrangle×1 |
-| /obj/BF_WORKLIGHT_V013 | 13 | color×3, material×3, box×2, tube×1, polybevel::3.0×1 |
-| /obj/BF_PYRO | 9 | object_merge×1, pyrosource×1, volumerasterizeattributes×1, pyrosolver×1, filecache::2.0×1 |
-| /obj/BF_SOURCE | 5 | sphere×3, merge×1, null×1 |
-| /obj/BF_VALLEY_HAZE_V010 | 4 | volume×1, volumewrangle×1, null×1, convertvdb×1 |
-| /obj/BF_CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/BF_CAMERA_TARGET | 2 | control×1, add×1 |
-| /obj/BF_OVERCAST_KEY_TARGET | 2 | control×1, add×1 |
-| /obj/BF_SOFT_SKY_FILL_TARGET | 2 | control×1, add×1 |
-| /obj/BF_SEARCH_WEST_TARGET | 2 | control×1, add×1 |
-| /obj/BF_SEARCH_EAST_TARGET | 2 | control×1, add×1 |
-| /obj/BF_CABIN_POOL_TARGET_V008 | 2 | control×1, add×1 |
-| /obj/BF_WORKLIGHT_TARGET_V013 | 2 | control×1, add×1 |
+| /obj/ASSET（取込対象） | 617 | color×162, material×162, box×113, polybevel::3.0×71, xform×34 |
+| /obj/BF_TERRAIN_V008（取込対象） | 36 | attribwrangle×12, normal×6, attribdelete×5, grid×4, material×3 |
+| /obj/BF_BACKGROUND（取込対象） | 18 | color×13, null×2, add×1, material×1, attribwrangle×1 |
+| /obj/BF_WORKLIGHT_V013（取込対象） | 13 | color×3, material×3, box×2, tube×1, polybevel::3.0×1 |
+| /obj/BF_PYRO（取込対象） | 9 | object_merge×1, pyrosource×1, volumerasterizeattributes×1, pyrosolver×1, filecache::2.0×1 |
+| /obj/BF_VALLEY_HAZE_V010（取込対象） | 4 | volume×1, volumewrangle×1, null×1, convertvdb×1 |
+| /obj/BF_CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BF_SOURCE（履歴等） | 5 | sphere×3, merge×1, null×1 |
+| /obj/BF_CAMERA_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_OVERCAST_KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_SOFT_SKY_FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_SEARCH_WEST_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_SEARCH_EAST_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_CABIN_POOL_TARGET_V008（履歴等） | 2 | control×1, add×1 |
+| /obj/BF_WORKLIGHT_TARGET_V013（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -78,9 +78,39 @@ Ice relief and smoke/fire restored, 99% source display mean, no volume cut or bl
 - `/obj/BF_BACKGROUND/SKY_MATERIAL` → `/obj/BF_BACKGROUND/V008_BLUE_HOUR_SKY`（attribwrangle）。VEXによる属性・形状処理。
 - `/obj/BF_PYRO/CACHE_FRAME_48` → `/obj/BF_PYRO/SOLARIS_PERSISTENT_VDB`（convertvdb）。VDBとポリゴン間の変換。
 - `/obj/BF_TERRAIN_V008/TALUS_FRACTURE, /obj/BF_TERRAIN_V008/TALUS_SCALE_VARIATION` → `/obj/BF_TERRAIN_V008/TALUS_INSTANCES`（copytopoints::2.0）。点属性を使った複製配置。
+- `(入力なし)` → `/obj/BF_CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
 - `/obj/BF_PYRO/pyro_solver1` → `/obj/BF_PYRO/file_cache1`（filecache::2.0）。計算済みジオメトリのキャッシュ。
+- `/obj/ASSET/BREATHING_FAULT_ASSEMBLY` → `/obj/ASSET/FINAL_VERTEX_NORMALS`（normal）。法線の調整。
 - `/obj/BF_PYRO/rasterize_source1` → `/obj/BF_PYRO/pyro_solver1`（pyrosolver）。煙・炎のシミュレーション。
 - `/obj/ASSET/B_VENT_CASING` → `/obj/ASSET/B_VENT_CASING_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/BF_BACKGROUND /obj/BF_PYRO /obj/BF_TERRAIN_V008 /obj/BF_VALLEY_HAZE_V010 /obj/BF_WORKLIGHT_V013 /obj/BF_OVERCAST_KEY /obj/BF_SOFT_SKY_FILL /obj/BF_SEARCH_WEST /obj/BF_SEARCH_EAST /obj/BF_VENT_BOUNCE /obj/BF_CABIN_POOL_V008 /obj/BF_WORKLIGHT_POOL_V013 /obj/BF_CAM_HERO`
+- Force Objects: `/obj/ASSET /obj/BF_BACKGROUND /obj/BF_PYRO /obj/BF_TERRAIN_V008 /obj/BF_VALLEY_HAZE_V010 /obj/BF_WORKLIGHT_V013 /obj/BF_OVERCAST_KEY /obj/BF_SOFT_SKY_FILL /obj/BF_SEARCH_WEST /obj/BF_SEARCH_EAST /obj/BF_VENT_BOUNCE /obj/BF_CABIN_POOL_V008 /obj/BF_WORKLIGHT_POOL_V013 /obj/BF_CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BF_SNOW`（principledshader::2.0）
+- `/mat/BF_ICE`（principledshader::2.0）
+- `/mat/BF_DISTANT_ICE`（principledshader::2.0）
+- `/mat/BF_BASALT`（principledshader::2.0）
+- `/mat/BF_STEEL`（principledshader::2.0）
+- `/mat/BF_PAINT`（principledshader::2.0）
+- `/mat/BF_REFRACTORY`（principledshader::2.0）
+- `/mat/BF_RUBBER`（principledshader::2.0）
+- `/mat/BF_CLOTH`（principledshader::2.0）
+- `/mat/BF_DARK_GLASS`（principledshader::2.0）
+- `/mat/BF_RED_SIGNAL`（principledshader::2.0）
+- `/mat/BF_SEARCH_LENS`（principledshader::2.0）
+- `/mat/BF_SKY`（principledshader::2.0）
+- `/mat/BF_WINDOW_WARM_V008`（principledshader::2.0）
+- `/mat/BF_SURFACE_GLOBALS_V010`（global）
+- `/mat/BF_WORLD_POSITION_V010`（transform）
+- `/mat/BF_ICE_MICROFRACTURE_V010`（bumpnoise）
+- `/mat/BF_SNOW_GRAIN_V010`（bumpnoise）
+- `/shop/BF_PYRO_SHADER`（pyro::2.0）
+- `/shop/BF_COLD_HAZE_V010`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

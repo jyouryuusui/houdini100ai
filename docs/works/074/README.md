@@ -26,17 +26,17 @@ Original warm sunset restored and sea more readable, lighthouse accent separated
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/COAST | 419 | color×107, material×107, xform×67, box×34, sphere×33 |
-| /obj/BIRDS | 9 | file×1, add×1, attribwrangle×1, normal×1, material×1 |
-| /obj/BACKGROUND | 5 | attribwrangle×2, material×2, sphere×1 |
-| /obj/BOIDS | 4 | add×1, solver×1, null×1, attribwrangle×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/SEA_MIST | 3 | volume×1, volumewrangle×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/BLUE074_BEACON_TARGET | 2 | control×1, add×1 |
+| /obj/COAST（取込対象） | 419 | color×107, material×107, xform×67, box×34, sphere×33 |
+| /obj/BIRDS（取込対象） | 9 | file×1, add×1, attribwrangle×1, normal×1, material×1 |
+| /obj/BACKGROUND（取込対象） | 5 | attribwrangle×2, material×2, sphere×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/SEA_MIST（取込対象） | 3 | volume×1, volumewrangle×1, material×1 |
+| /obj/BOIDS（履歴等） | 4 | add×1, solver×1, null×1, attribwrangle×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/BLUE074_BEACON_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -66,7 +66,35 @@ Original warm sunset restored and sea more readable, lighthouse accent separated
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/BACKGROUND/SKY` → `/obj/BACKGROUND/BLUE074_STRATUS`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/BIRDS/CACHED_AGENTS`（file）。外部ジオメトリを読み込む。
+- `/obj/BIRDS/INDIVIDUAL_BIRD_SKINS` → `/obj/BIRDS/BIRD_NORMALS`（normal）。法線の調整。
+- `/obj/BIRDS/OUT` → `/obj/BIRDS/MURMURATION_F96`（python）。Pythonによるカスタム処理。
 - `/obj/COAST/BOX_0050` → `/obj/COAST/BOX_0050_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/BIRDS /obj/COAST /obj/SEA_MIST /obj/BACKGROUND /obj/BLUE074_EDGE /obj/BLUE074_COAST /obj/BLUE074_STONE /obj/BLUE074_TWILIGHT_FILL /obj/CAM_HERO`
+- Force Objects: `/obj/BIRDS /obj/COAST /obj/SEA_MIST /obj/BACKGROUND /obj/BLUE074_EDGE /obj/BLUE074_COAST /obj/BLUE074_STONE /obj/BLUE074_TWILIGHT_FILL /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/BIRD_PLUMAGE`（principledshader::2.0）
+- `/mat/F7_GLOBAL`（global）
+- `/mat/F7_WORLD_P`（transform）
+- `/mat/F7_STONE_GRAIN`（bumpnoise）
+- `/mat/F7_WIND_RIPPLES`（bumpnoise）
+- `/mat/F8_BASALT`（principledshader::2.0）
+- `/mat/F9_WET_BASALT`（principledshader::2.0）
+- `/shop/F7_SEA_HAZE`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

@@ -28,22 +28,22 @@ Paper layers distinct, stars and moon clear, no lost motifs; soft diffuse paper-
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/PAPER_THEATRE_CAMERA | 3 | add×1, file×1, xform×1 |
-| /obj/PAPER_BACK | 1 | python×1 |
-| /obj/PAPER_FRAME | 1 | python×1 |
-| /obj/PAPER_FRAME_INLAY | 1 | python×1 |
-| /obj/PAPER_MOON | 1 | python×1 |
-| /obj/PAPER_STARS | 1 | python×1 |
-| /obj/PAPER_SUMMIT | 1 | python×1 |
-| /obj/PAPER_SNOW | 1 | python×1 |
-| /obj/PAPER_MIDDLE | 1 | python×1 |
-| /obj/PAPER_NEAR | 1 | python×1 |
-| /obj/PAPER_PINES | 1 | python×1 |
-| /obj/PAPER_WAVE_A | 1 | python×1 |
-| /obj/PAPER_FOAM | 1 | python×1 |
-| /obj/PAPER_WAVE_B | 1 | python×1 |
-| /obj/PAPER_WAVE_C | 1 | python×1 |
-| /obj/PAPER_STUDIO | 1 | python×1 |
+| /obj/PAPER_THEATRE_CAMERA（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/PAPER_BACK（取込対象） | 1 | python×1 |
+| /obj/PAPER_FRAME（取込対象） | 1 | python×1 |
+| /obj/PAPER_FRAME_INLAY（取込対象） | 1 | python×1 |
+| /obj/PAPER_MOON（取込対象） | 1 | python×1 |
+| /obj/PAPER_STARS（取込対象） | 1 | python×1 |
+| /obj/PAPER_SUMMIT（取込対象） | 1 | python×1 |
+| /obj/PAPER_SNOW（取込対象） | 1 | python×1 |
+| /obj/PAPER_MIDDLE（取込対象） | 1 | python×1 |
+| /obj/PAPER_NEAR（取込対象） | 1 | python×1 |
+| /obj/PAPER_PINES（取込対象） | 1 | python×1 |
+| /obj/PAPER_WAVE_A（取込対象） | 1 | python×1 |
+| /obj/PAPER_FOAM（取込対象） | 1 | python×1 |
+| /obj/PAPER_WAVE_B（取込対象） | 1 | python×1 |
+| /obj/PAPER_WAVE_C（取込対象） | 1 | python×1 |
+| /obj/PAPER_STUDIO（取込対象） | 1 | python×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -54,7 +54,31 @@ Paper layers distinct, stars and moon clear, no lost motifs; soft diffuse paper-
 | xform | 1 | 配置・回転・スケールの調整 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/PAPER_THEATRE_CAMERA/file1` → `/obj/PAPER_THEATRE_CAMERA/xform1`（xform）。配置・回転・スケールの調整。
+- `(入力なし)` → `/obj/PAPER_THEATRE_CAMERA/file1`（file）。外部ジオメトリを読み込む。
+- `(入力なし)` → `/obj/PAPER_BACK/LASER_CUT_LAYER`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/PAPER_BACK /obj/PAPER_FRAME /obj/PAPER_FRAME_INLAY /obj/PAPER_MOON /obj/PAPER_STARS /obj/PAPER_SUMMIT /obj/PAPER_SNOW /obj/PAPER_MIDDLE /obj/PAPER_NEAR /obj/PAPER_PINES /obj/PAPER_WAVE_A /obj/PAPER_FOAM /obj/PAPER_WAVE_B /obj/PAPER_WAVE_C /obj/PAPER_STUDIO /obj/PAPER_LIGHT0 /obj/PAPER_LIGHT1 /obj/PAPER_LIGHT2 /obj/PAPER_THEATRE_CAMERA`
+- Force Objects: `/obj/PAPER_BACK /obj/PAPER_FRAME /obj/PAPER_FRAME_INLAY /obj/PAPER_MOON /obj/PAPER_STARS /obj/PAPER_SUMMIT /obj/PAPER_SNOW /obj/PAPER_MIDDLE /obj/PAPER_NEAR /obj/PAPER_PINES /obj/PAPER_WAVE_A /obj/PAPER_FOAM /obj/PAPER_WAVE_B /obj/PAPER_WAVE_C /obj/PAPER_STUDIO /obj/PAPER_LIGHT0 /obj/PAPER_LIGHT1 /obj/PAPER_LIGHT2 /obj/PAPER_THEATRE_CAMERA`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/PAPER_BACK`（principledshader::2.0）
+- `/mat/PAPER_FRAME`（principledshader::2.0）
+- `/mat/PAPER_FRAME_INLAY`（principledshader::2.0）
+- `/mat/PAPER_MOON`（principledshader::2.0）
+- `/mat/PAPER_STARS`（principledshader::2.0）
+- `/mat/PAPER_SUMMIT`（principledshader::2.0）
+- `/mat/PAPER_SNOW`（principledshader::2.0）
+- `/mat/PAPER_MIDDLE`（principledshader::2.0）
+- `/mat/PAPER_NEAR`（principledshader::2.0）
+- `/mat/PAPER_PINES`（principledshader::2.0）
+- `/mat/PAPER_WAVE_A`（principledshader::2.0）
+- `/mat/PAPER_FOAM`（principledshader::2.0）
+- `/mat/PAPER_WAVE_B`（principledshader::2.0）
+- `/mat/PAPER_WAVE_C`（principledshader::2.0）
+- `/mat/PAPER_STUDIO`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

@@ -26,16 +26,16 @@ Clean turbine highlights, shadow depth, no clipping; 129% source display mean.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 296 | color×79, material×79, add×49, xform×31, box×22 |
-| /obj/TURBINE044 | 277 | normal×90, material×90, tube×49, box×23, attribexpression×12 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_T044 | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/T044_TARGET | 2 | control×1, add×1 |
+| /obj/TURBINE044（取込対象） | 277 | normal×90, material×90, tube×49, box×23, attribexpression×12 |
+| /obj/CAM_T044（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/ASSET（履歴等） | 296 | color×79, material×79, add×49, xform×31, box×22 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/T044_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -57,7 +57,33 @@ Clean turbine highlights, shadow depth, no clipping; 129% source display mean.
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0058` → `/obj/ASSET/BOX_0058_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/CAM_T044/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/TURBINE044/AXLE` → `/obj/TURBINE044/AXLE_N`（normal）。法線の調整。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/BACKGROUND /obj/TURBINE044 /obj/KEY /obj/FILL /obj/RIM /obj/CAM_T044`
+- Force Objects: `/obj/ASSET /obj/BACKGROUND /obj/TURBINE044 /obj/KEY /obj/FILL /obj/RIM /obj/CAM_T044`
+- Exclude Objects: `ASSET`
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/T044_BLADE`（principledshader::2.0）
+- `/mat/T044_MARKER`（principledshader::2.0）
+- `/mat/T044_HUB`（principledshader::2.0）
+- `/mat/T044_CASE`（principledshader::2.0）
+- `/mat/T044_TRIM`（principledshader::2.0）
+- `/mat/T044_STEEL`（principledshader::2.0）
+- `/mat/T044_PLINTH`（principledshader::2.0）
+- `/mat/T044_GROUND`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

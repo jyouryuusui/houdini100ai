@@ -26,17 +26,17 @@ Elegant translucent rainbow RGB approximation with physical graph retained; 124.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/EXPERIMENT_RIG | 381 | xform×92, color×91, material×91, box×80, polybevel::3.0×8 |
-| /obj/GALLERY | 30 | box×6, xform×6, color×6, material×6, null×2 |
-| /obj/BOUNDARY_RINGS | 4 | attribwrangle×1, normal×1, material×1, null×1 |
-| /obj/CATENOID_FILM | 3 | attribwrangle×1, material×1, null×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_STRIP_TARGET | 2 | control×1, add×1 |
-| /obj/COOL_STRIP_TARGET | 2 | control×1, add×1 |
-| /obj/TOP_SOFT_TARGET | 2 | control×1, add×1 |
-| /obj/REAR_WASH_TARGET | 2 | control×1, add×1 |
+| /obj/EXPERIMENT_RIG（取込対象） | 381 | xform×92, color×91, material×91, box×80, polybevel::3.0×8 |
+| /obj/GALLERY（取込対象） | 30 | box×6, xform×6, color×6, material×6, null×2 |
+| /obj/BOUNDARY_RINGS（取込対象） | 4 | attribwrangle×1, normal×1, material×1, null×1 |
+| /obj/CATENOID_FILM（取込対象） | 3 | attribwrangle×1, material×1, null×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_STRIP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/COOL_STRIP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/TOP_SOFT_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/REAR_WASH_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -58,7 +58,23 @@ Elegant translucent rainbow RGB approximation with physical graph retained; 124.
 | file | 1 | 外部ジオメトリを読み込む |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/BOUNDARY_RINGS/PARAMETRIC_RINGS` → `/obj/BOUNDARY_RINGS/NORMALS`（normal）。法線の調整。
 - `/obj/EXPERIMENT_RIG/BOX_0004` → `/obj/EXPERIMENT_RIG/BOX_0004_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/CATENOID_FILM /obj/BOUNDARY_RINGS /obj/EXPERIMENT_RIG /obj/GALLERY /obj/KEY_STRIP /obj/COOL_STRIP /obj/TOP_SOFT /obj/REAR_WASH /obj/GALLERY_AMBIENT /obj/CAM_HERO`
+- Force Objects: `/obj/CATENOID_FILM /obj/BOUNDARY_RINGS /obj/EXPERIMENT_RIG /obj/GALLERY /obj/KEY_STRIP /obj/COOL_STRIP /obj/TOP_SOFT /obj/REAR_WASH /obj/GALLERY_AMBIENT /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/COHERENT_FILM`（materialbuilder）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

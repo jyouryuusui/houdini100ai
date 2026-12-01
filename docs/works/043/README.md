@@ -26,14 +26,14 @@
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 6354 | color×1370, material×1370, xform×1223, box×1118, polybevel::3.0×786 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/ARCHIVE_ATMOSPHERE | 2 | volume×1, material×1 |
+| /obj/ASSET（取込対象） | 6354 | color×1370, material×1370, xform×1223, box×1118, polybevel::3.0×786 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/ARCHIVE_ATMOSPHERE（取込対象） | 2 | volume×1, material×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -61,7 +61,32 @@
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/ASSET/C4_LEG_00_L_BARREL_TOPO, /obj/ASSET/LEG_00_L_IK` → `/obj/ASSET/C4_LEG_00_L_BARREL_FOLLOW`（attribwrangle）。VEXによる属性・形状処理。
 - `/obj/ASSET/JOINT_SOURCE_MAT, /obj/ASSET/LEG_00_L_IK` → `/obj/ASSET/LEG_00_L_JOINTS`（copytopoints::2.0）。点属性を使った複製配置。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/ASSET/C6_WORLD_ASSEMBLY` → `/obj/ASSET/FINISH_NORMALS`（normal）。法線の調整。
 - `/obj/ASSET/BOX_0002` → `/obj/ASSET/BOX_0002_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/BACKGROUND /obj/ARCHIVE_ATMOSPHERE /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Force Objects: `/obj/ASSET /obj/BACKGROUND /obj/ARCHIVE_ATMOSPHERE /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/C4_GLOBAL`（global）
+- `/mat/C4_BODY_REST`（bind）
+- `/mat/C4_PAINT_MICROGRAIN`（bumpnoise）
+- `/mat/C4_WORLD_P`（transform）
+- `/mat/C4_WET_FLOOR_GRAIN`（bumpnoise）
+- `/shop/C4_HAZE`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

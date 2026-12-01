@@ -26,12 +26,12 @@ Full resolution near exact source radiance and orange gradient, central dark sha
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/RAY_DIAGNOSTIC | 36 | attribwrangle×14, font×9, polywire×4, circle×2, merge×2 |
-| /obj/RELATIVISTIC_IMAGE | 8 | attribwrangle×3, null×2, grid×1, attribcast×1, attribblur×1 |
-| /obj/SCIENTIFIC_TESTS | 5 | attribwrangle×2, grid×1, attribcast×1, null×1 |
-| /obj/CAM_IMAGE | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_RAY_PATHS | 3 | add×1, file×1, xform×1 |
-| /obj/OBSERVATORY | 2 | control×1, add×1 |
+| /obj/RELATIVISTIC_IMAGE（取込対象） | 8 | attribwrangle×3, null×2, grid×1, attribcast×1, attribblur×1 |
+| /obj/CAM_IMAGE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/RAY_DIAGNOSTIC（履歴等） | 36 | attribwrangle×14, font×9, polywire×4, circle×2, merge×2 |
+| /obj/SCIENTIFIC_TESTS（履歴等） | 5 | attribwrangle×2, grid×1, attribcast×1, null×1 |
+| /obj/CAM_RAY_PATHS（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/OBSERVATORY（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -51,7 +51,17 @@ Full resolution near exact source radiance and orange gradient, central dark sha
 | attribblur | 1 | ノードのパラメータ・接続先を確認 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/RAY_DIAGNOSTIC/GRID_LINES` → `/obj/RAY_DIAGNOSTIC/GRID_COLOR`（attribwrangle）。VEXによる属性・形状処理。
+- `/obj/RELATIVISTIC_IMAGE/LENS_GLARE` → `/obj/RELATIVISTIC_IMAGE/COMPOSITE_RADIANCE`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_IMAGE/file1`（file）。外部ジオメトリを読み込む。
+
+### Scene Importの実指定
+- Objects: `/obj/RELATIVISTIC_IMAGE  /obj/CAM_IMAGE`
+- Force Objects: `/obj/RELATIVISTIC_IMAGE  /obj/CAM_IMAGE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/RADIANCE`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

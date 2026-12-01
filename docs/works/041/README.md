@@ -30,16 +30,16 @@ Fullres 85% original luminance but stronger walnut tonal edges and carved detail
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 1159 | color×244, material×244, xform×244, box×177, polybevel::3.0×177 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC041_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC041_DESIGN | 2 | python×1, normal×1 |
-| /obj/AC041_FIELD | 1 | python×1 |
+| /obj/AC041_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC041_DESIGN（取込対象） | 2 | python×1, normal×1 |
+| /obj/AC041_FIELD（取込対象） | 1 | python×1 |
+| /obj/ASSET（履歴等） | 1159 | color×244, material×244, xform×244, box×177, polybevel::3.0×177 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -61,7 +61,38 @@ Fullres 85% original luminance but stronger walnut tonal edges and carved detail
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0005` → `/obj/ASSET/BOX_0005_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/AC041_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC041_DESIGN/PROCEDURAL_SCULPTURE` → `/obj/AC041_DESIGN/SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC041_DESIGN/PROCEDURAL_SCULPTURE`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/AC041_DESIGN /obj/AC041_FIELD /obj/AC041_KEY /obj/AC041_FILL /obj/AC041_RIM /obj/AC041_CAM`
+- Force Objects: `/obj/AC041_DESIGN /obj/AC041_FIELD /obj/AC041_KEY /obj/AC041_FILL /obj/AC041_RIM /obj/AC041_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC041_TOP`（principledshader::2.0）
+- `/mat/AC041_TOP2`（principledshader::2.0）
+- `/mat/AC041_TOP3`（principledshader::2.0）
+- `/mat/AC041_BACK`（principledshader::2.0）
+- `/mat/AC041_RIB`（principledshader::2.0）
+- `/mat/AC041_RIM`（principledshader::2.0）
+- `/mat/AC041_PURFLE`（principledshader::2.0）
+- `/mat/AC041_MAPLE`（principledshader::2.0）
+- `/mat/AC041_EBONY`（principledshader::2.0）
+- `/mat/AC041_STRING`（principledshader::2.0）
+- `/mat/AC041_STAND`（principledshader::2.0）
+- `/mat/AC041_FIELD_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

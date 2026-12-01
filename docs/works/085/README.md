@@ -26,20 +26,20 @@ Warm stone relief and recovered crisp roof-bar shadows, 85.8% source display mea
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/VENUE | 535 | xform×116, box×115, color×115, material×115, polybevel::3.0×69 |
-| /obj/RBD_FILM_ARCHITECTURE | 439 | color×101, material×101, xform×100, box×67, tube×33 |
-| /obj/ASSET | 360 | color×71, material×71, xform×71, box×70, polybevel::3.0×70 |
-| /obj/RBD_COLLAPSE | 10 | object_merge×1, rbdmaterialfracture::4.0×1, rbdbulletsolver×1, rbdio::2.0×1, material×1 |
-| /obj/RBD_DUST | 10 | object_merge×3, pyrosource×1, volumerasterizeattributes×1, pyrosolver×1, filecache::2.0×1 |
-| /obj/RBD_DUST_COLLIDERS | 9 | merge×2, null×2, object_merge×1, box×1, attribwrangle×1 |
-| /obj/RBD_DUST_SOURCE | 6 | add×2, attribwrangle×2, null×1, object_merge×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/RBD_SOURCE | 3 | box×1, xform×1, null×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
+| /obj/VENUE（取込対象） | 535 | xform×116, box×115, color×115, material×115, polybevel::3.0×69 |
+| /obj/RBD_FILM_ARCHITECTURE（取込対象） | 439 | color×101, material×101, xform×100, box×67, tube×33 |
+| /obj/RBD_COLLAPSE（取込対象） | 10 | object_merge×1, rbdmaterialfracture::4.0×1, rbdbulletsolver×1, rbdio::2.0×1, material×1 |
+| /obj/RBD_DUST（取込対象） | 10 | object_merge×3, pyrosource×1, volumerasterizeattributes×1, pyrosolver×1, filecache::2.0×1 |
+| /obj/CAM_HERO（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（取込対象） | 2 | sphere×1, material×1 |
+| /obj/ASSET（履歴等） | 360 | color×71, material×71, xform×71, box×70, polybevel::3.0×70 |
+| /obj/RBD_DUST_COLLIDERS（履歴等） | 9 | merge×2, null×2, object_merge×1, box×1, attribwrangle×1 |
+| /obj/RBD_DUST_SOURCE（履歴等） | 6 | add×2, attribwrangle×2, null×1, object_merge×1 |
+| /obj/RBD_SOURCE（履歴等） | 3 | box×1, xform×1, null×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -71,10 +71,39 @@ Warm stone relief and recovered crisp roof-bar shadows, 85.8% source display mea
 | filecache::2.0 | 1 | 計算済みジオメトリのキャッシュ |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/RBD_DUST_COLLIDERS/GROUND` → `/obj/RBD_DUST_COLLIDERS/STATIC_GROUND_V`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_HERO/file1`（file）。外部ジオメトリを読み込む。
 - `/obj/RBD_DUST/pyro_solver1` → `/obj/RBD_DUST/file_cache1`（filecache::2.0）。計算済みジオメトリのキャッシュ。
+- `/obj/RBD_COLLAPSE/FRACTURE_SURFACE` → `/obj/RBD_COLLAPSE/DEBRIS_NORMALS`（normal）。法線の調整。
 - `/obj/RBD_DUST/rasterize_source1, /obj/RBD_DUST/IMPORTED_COLLISION_WORLD` → `/obj/RBD_DUST/pyro_solver1`（pyrosolver）。煙・炎のシミュレーション。
-- `/obj/ASSET/BOX_0002` → `/obj/ASSET/BOX_0002_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `/obj/RBD_FILM_ARCHITECTURE/R10_BOX_0001` → `/obj/RBD_FILM_ARCHITECTURE/R10_BOX_0001_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/BACKGROUND /obj/RBD_COLLAPSE /obj/VENUE /obj/RBD_DUST /obj/RBD_FILM_ARCHITECTURE /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Force Objects: `/obj/BACKGROUND /obj/RBD_COLLAPSE /obj/VENUE /obj/RBD_DUST /obj/RBD_FILM_ARCHITECTURE /obj/KEY /obj/FILL /obj/RIM /obj/CAM_HERO`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/RBD_STONE`（principledshader::2.0）
+- `/mat/RBD_INTERIOR`（principledshader::2.0）
+- `/mat/R7_GLOBAL`（global）
+- `/mat/R7_REST`（bind）
+- `/mat/R7_BASALT_VARIATION`（aanoise）
+- `/mat/R7_BASALT_COLOR`（mix）
+- `/mat/R7_FRESH_COLOR`（mix）
+- `/mat/R7_STONE_MICROPORES`（bumpnoise）
+- `/mat/R7_WORLD`（transform）
+- `/mat/R7_BUILDING_POROSITY`（bumpnoise）
+- `/shop/RBD_DUST_SHADER`（v_volumecloud）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

@@ -26,15 +26,15 @@ Satin bronze curvature and pedestal legible, no white cloth-like clipping; more 
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 132 | material×28, color×25, xform×23, box×21, polybevel::3.0×20 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_DINI066_SCULPTURE | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/DINI066_SWEEP_WASH_02_TARGET | 2 | control×1, add×1 |
+| /obj/ASSET（取込対象） | 132 | material×28, color×25, xform×23, box×21, polybevel::3.0×20 |
+| /obj/CAM_DINI066_SCULPTURE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/DINI066_SWEEP_WASH_02_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -58,7 +58,31 @@ Satin bronze curvature and pedestal legible, no white cloth-like clipping; more 
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
+- `(入力なし)` → `/obj/CAM_DINI066_SCULPTURE/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/ASSET/WORLD_ASSEMBLY` → `/obj/ASSET/FINISH_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/ASSET/DINI066_SEAMLESS_CYC02`（python）。Pythonによるカスタム処理。
 - `/obj/ASSET/BOX_0006` → `/obj/ASSET/BOX_0006_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+
+### Scene Importの実指定
+- Objects: `/obj/ASSET /obj/KEY /obj/FILL /obj/RIM /obj/DINI066_SWEEP_WASH_02 /obj/CAM_DINI066_SCULPTURE`
+- Force Objects: `/obj/ASSET /obj/KEY /obj/FILL /obj/RIM /obj/DINI066_SWEEP_WASH_02 /obj/CAM_DINI066_SCULPTURE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/DINI_BRONZE_V002`（principledshader::2.0）
+- `/mat/DINI066_PLINTH_MAT`（principledshader::2.0）
+- `/mat/DINI066_GALLERY_MAT`（principledshader::2.0）
+- `/mat/DINI066_CYC_STONE_02`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

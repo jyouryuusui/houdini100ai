@@ -27,19 +27,19 @@ Filaments and pedestal highlight match source with restored full tonal range.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/LORENZ_GALLERY | 174 | color×37, material×37, xform×34, box×26, polybevel::3.0×26 |
-| /obj/CHAOS | 91 | xform×32, line×8, attribwrangle×8, resample×8, color×8 |
-| /obj/CH_BACKGROUND | 12 | color×9, add×1, material×1, null×1 |
-| /obj/CH_FLOOR | 4 | box×1, polybevel::3.0×1, material×1, null×1 |
-| /obj/CAM_CHAOS | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_WHISPER_NOCTURNE | 3 | add×1, file×1, xform×1 |
-| /obj/CH_CAMERA_TARGET | 2 | control×1, add×1 |
-| /obj/CH_KEY_STRIP_TARGET | 2 | control×1, add×1 |
-| /obj/CH_VIOLET_RIM_TARGET | 2 | control×1, add×1 |
-| /obj/CH_SOFT_TOP_TARGET | 2 | control×1, add×1 |
-| /obj/CH_GALLERY_LIGHT_TARGET | 2 | control×1, add×1 |
-| /obj/WHISPER_LOW_PEDESTAL | 1 | stash×1 |
-| /obj/WHISPER_CONTINUOUS_DARK_SWEEP | 1 | stash×1 |
+| /obj/CHAOS（取込対象） | 91 | xform×32, line×8, attribwrangle×8, resample×8, color×8 |
+| /obj/CAM_WHISPER_NOCTURNE（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/WHISPER_LOW_PEDESTAL（取込対象） | 1 | stash×1 |
+| /obj/WHISPER_CONTINUOUS_DARK_SWEEP（取込対象） | 1 | stash×1 |
+| /obj/LORENZ_GALLERY（履歴等） | 174 | color×37, material×37, xform×34, box×26, polybevel::3.0×26 |
+| /obj/CH_BACKGROUND（履歴等） | 12 | color×9, add×1, material×1, null×1 |
+| /obj/CH_FLOOR（履歴等） | 4 | box×1, polybevel::3.0×1, material×1, null×1 |
+| /obj/CAM_CHAOS（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CH_CAMERA_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CH_KEY_STRIP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CH_VIOLET_RIM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CH_SOFT_TOP_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/CH_GALLERY_LIGHT_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -61,13 +61,35 @@ Filaments and pedestal highlight match source with restored full tonal range.
 | merge | 2 | 複数の構造を合成 |
 | file | 2 | 外部ジオメトリを読み込む |
 | torus | 2 | 環状形状 |
-| stash | 2 | ノードのパラメータ・接続先を確認 |
+| stash | 2 | HIP内に保存したジオメトリを再利用 |
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/CHAOS/T00_SAMPLE_TOPOLOGY` → `/obj/CHAOS/T00_LORENZ_RK4`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_WHISPER_NOCTURNE/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/CHAOS/T00_METAL_FILAMENT` → `/obj/CHAOS/T00_SMOOTH_NORMALS`（normal）。法線の調整。
 - `/obj/CHAOS/T00_ROLL_AND_LIFT` → `/obj/CHAOS/T00_ARC_LENGTH_SAMPLING`（resample）。曲線のサンプル間隔調整。
-- `/obj/CH_FLOOR/OBSIDIAN_STAGE` → `/obj/CH_FLOOR/STAGE_MICRO_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/WHISPER_CONTINUOUS_DARK_SWEEP/MESH`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/CHAOS /obj/WHISPER_LOW_PEDESTAL /obj/WHISPER_CONTINUOUS_DARK_SWEEP /obj/WHISPER_KEY /obj/WHISPER_FILL /obj/WHISPER_RIM /obj/CAM_WHISPER_NOCTURNE`
+- Force Objects: `/obj/CHAOS /obj/WHISPER_LOW_PEDESTAL /obj/WHISPER_CONTINUOUS_DARK_SWEEP /obj/WHISPER_KEY /obj/WHISPER_FILL /obj/WHISPER_RIM /obj/CAM_WHISPER_NOCTURNE`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/CH_COPPER`（principledshader::2.0）
+- `/mat/CH_TITANIUM`（principledshader::2.0）
+- `/mat/CH_BLACK_GLASS`（principledshader::2.0）
+- `/mat/CH_BACKGROUND`（principledshader::2.0）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/WHISPER_LOW_PEDESTAL_MATERIAL`（principledshader::2.0）
+- `/mat/WHISPER_CONTINUOUS_DARK_SWEEP_MATERIAL`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

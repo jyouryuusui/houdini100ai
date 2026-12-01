@@ -27,18 +27,18 @@ Fullres brighter, all water arcs visible, specular crest and floor reflection di
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 203 | color×49, material×49, xform×19, add×16, box×16 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC056_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC056_HERO | 2 | object_merge×1, normal×1 |
-| /obj/AC056_FIELD | 1 | python×1 |
-| /obj/AC056_ACC_ART | 1 | stash×1 |
-| /obj/AC056_GROUND | 1 | box×1 |
+| /obj/AC056_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC056_HERO（取込対象） | 2 | object_merge×1, normal×1 |
+| /obj/AC056_FIELD（取込対象） | 1 | python×1 |
+| /obj/AC056_ACC_ART（取込対象） | 1 | stash×1 |
+| /obj/AC056_GROUND（取込対象） | 1 | box×1 |
+| /obj/ASSET（履歴等） | 203 | color×49, material×49, xform×19, add×16, box×16 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -60,10 +60,36 @@ Fullres brighter, all water arcs visible, specular crest and floor reflection di
 | torus | 1 | 環状形状 |
 | object_merge | 1 | ノードのパラメータ・接続先を確認 |
 | python | 1 | Pythonによるカスタム処理 |
-| stash | 1 | ノードのパラメータ・接続先を確認 |
+| stash | 1 | HIP内に保存したジオメトリを再利用 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0005` → `/obj/ASSET/BOX_0005_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/AC056_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC056_HERO/SOURCE_HERO_ONLY` → `/obj/AC056_HERO/HERO_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC056_FIELD/GRADIENT_CARD`（python）。Pythonによるカスタム処理。
+- `(入力なし)` → `/obj/AC056_ACC_ART/PROCEDURAL_ART`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/AC056_HERO /obj/AC056_FIELD /obj/AC056_ACC_ART /obj/AC056_GROUND /obj/AC056_KEY /obj/AC056_FILL /obj/AC056_RIM /obj/AC056_CAM`
+- Force Objects: `/obj/AC056_HERO /obj/AC056_FIELD /obj/AC056_ACC_ART /obj/AC056_GROUND /obj/AC056_KEY /obj/AC056_FILL /obj/AC056_RIM /obj/AC056_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC056_FIELD_MAT`（principledshader::2.0）
+- `/mat/AC056_ACC_WATER`（principledshader::2.0）
+- `/mat/AC056_ACC_CREST`（principledshader::2.0）
+- `/mat/AC056_ACC_DROPLET`（principledshader::2.0）
+- `/mat/AC056_ACC_RIPPLE`（principledshader::2.0）
+- `/mat/AC056_GROUND_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

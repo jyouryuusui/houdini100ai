@@ -28,22 +28,35 @@ Golden type and slate background gradation recovered, near source brightness.
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/TYPE095_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/TYPE095_GLYPHS | 1 | stash×1 |
-| /obj/TYPE095_BLOCKS | 1 | stash×1 |
-| /obj/TYPE095_DETAIL | 1 | stash×1 |
-| /obj/TYPE095_BG | 1 | stash×1 |
+| /obj/TYPE095_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/TYPE095_GLYPHS（取込対象） | 1 | stash×1 |
+| /obj/TYPE095_BLOCKS（取込対象） | 1 | stash×1 |
+| /obj/TYPE095_DETAIL（取込対象） | 1 | stash×1 |
+| /obj/TYPE095_BG（取込対象） | 1 | stash×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
 | --- | ---: | --- |
-| stash | 4 | ノードのパラメータ・接続先を確認 |
+| stash | 4 | HIP内に保存したジオメトリを再利用 |
 | add | 1 | 点・線の生成／接続 |
 | file | 1 | 外部ジオメトリを読み込む |
 | xform | 1 | 配置・回転・スケールの調整 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/TYPE095_CAM/file1` → `/obj/TYPE095_CAM/xform1`（xform）。配置・回転・スケールの調整。
+- `(入力なし)` → `/obj/TYPE095_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `(入力なし)` → `/obj/TYPE095_BG/SURFACE`（stash）。HIP内に保存したジオメトリを再利用。
+
+### Scene Importの実指定
+- Objects: `/obj/TYPE095_GLYPHS /obj/TYPE095_BLOCKS /obj/TYPE095_DETAIL /obj/TYPE095_BG /obj/TYPE095_KEY /obj/TYPE095_FILL /obj/TYPE095_RIM /obj/TYPE095_CAM`
+- Force Objects: `/obj/TYPE095_GLYPHS /obj/TYPE095_BLOCKS /obj/TYPE095_DETAIL /obj/TYPE095_BG /obj/TYPE095_KEY /obj/TYPE095_FILL /obj/TYPE095_RIM /obj/TYPE095_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/TYPE095_BRASS`（principledshader::2.0）
+- `/mat/TYPE095_GRAPHITE`（principledshader::2.0）
+- `/mat/TYPE095_ETCH`（principledshader::2.0）
+- `/mat/TYPE095_BACKDROP`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

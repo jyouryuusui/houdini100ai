@@ -28,16 +28,16 @@ Generic decorative helix has full visible ends, strong ivory/cyan color separati
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/ASSET | 390 | color×91, material×91, xform×89, tube×67, box×20 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/AC077_CAM | 3 | add×1, file×1, xform×1 |
-| /obj/BACKGROUND | 2 | sphere×1, material×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/KEY_TARGET | 2 | control×1, add×1 |
-| /obj/FILL_TARGET | 2 | control×1, add×1 |
-| /obj/RIM_TARGET | 2 | control×1, add×1 |
-| /obj/AC077_DESIGN | 2 | python×1, normal×1 |
-| /obj/AC077_FIELD | 1 | python×1 |
+| /obj/AC077_CAM（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/AC077_DESIGN（取込対象） | 2 | python×1, normal×1 |
+| /obj/AC077_FIELD（取込対象） | 1 | python×1 |
+| /obj/ASSET（履歴等） | 390 | color×91, material×91, xform×89, tube×67, box×20 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/BACKGROUND（履歴等） | 2 | sphere×1, material×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/KEY_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/FILL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/RIM_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -60,7 +60,31 @@ Generic decorative helix has full visible ends, strong ivory/cyan color separati
 | sphere | 1 | 球状形状 |
 
 ### 形状の工夫を確認できる実際の接続例
-- `/obj/ASSET/BOX_0072` → `/obj/ASSET/BOX_0072_EDGE`（polybevel::3.0）。エッジを面取りし反射の輪郭を作る。
+- `(入力なし)` → `/obj/AC077_CAM/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/AC077_DESIGN/PROCEDURAL_SCULPTURE` → `/obj/AC077_DESIGN/SURFACE_NORMALS`（normal）。法線の調整。
+- `(入力なし)` → `/obj/AC077_DESIGN/PROCEDURAL_SCULPTURE`（python）。Pythonによるカスタム処理。
+
+### Scene Importの実指定
+- Objects: `/obj/AC077_DESIGN /obj/AC077_FIELD /obj/AC077_KEY /obj/AC077_FILL /obj/AC077_RIM /obj/AC077_CAM`
+- Force Objects: `/obj/AC077_DESIGN /obj/AC077_FIELD /obj/AC077_KEY /obj/AC077_FILL /obj/AC077_RIM /obj/AC077_CAM`
+- Exclude Objects: ``
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/BANK_STONE`（principledshader::2.0）
+- `/mat/BANK_METAL`（principledshader::2.0）
+- `/mat/BANK_GOLD`（principledshader::2.0）
+- `/mat/BANK_CERAMIC`（principledshader::2.0）
+- `/mat/BANK_ORGANIC`（principledshader::2.0）
+- `/mat/BANK_WATER`（principledshader::2.0）
+- `/mat/BANK_WARM`（principledshader::2.0）
+- `/mat/BANK_COLD`（principledshader::2.0）
+- `/mat/BANK_SKY`（principledshader::2.0）
+- `/mat/AC077_IVORY`（principledshader::2.0）
+- `/mat/AC077_TURQUOISE`（principledshader::2.0）
+- `/mat/AC077_BRASS`（principledshader::2.0）
+- `/mat/AC077_STONE`（principledshader::2.0）
+- `/mat/AC077_FIELD_MAT`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 

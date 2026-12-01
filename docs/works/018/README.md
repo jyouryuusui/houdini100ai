@@ -26,27 +26,27 @@ Brighter, stronger stratified white limestone and turquoise pools; geometry and 
 ### OBJ / SOP の主要サブネット
 | OBJ | SOP数 | 頻出ノードタイプ |
 | --- | ---: | --- |
-| /obj/DISTANT_RIDGES | 7 | attribwrangle×3, attribcast×1, normal×1, material×1, file×1 |
-| /obj/VALLEY_FLOOR | 7 | attribwrangle×3, box×1, material×1, attribcast×1, normal×1 |
-| /obj/POOLS | 6 | attribwrangle×3, object_merge×1, null×1, material×1 |
-| /obj/TERRACE_MODEL | 5 | attribwrangle×3, attribcast×1, null×1 |
-| /obj/LIMESTONE_TERRACES | 5 | attribwrangle×2, object_merge×1, normal×1, material×1 |
-| /obj/SKY_BACKDROP | 5 | attribwrangle×2, material×2, sphere×1 |
-| /obj/OBSERVATION_PAVILION | 5 | attribwrangle×2, attribcast×1, object_merge×1, normal×1 |
-| /obj/CAM_HERO | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_AERIAL | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_LOW | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_DETAIL | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_WATER_DETAIL | 3 | add×1, file×1, xform×1 |
-| /obj/CAM_POOL | 3 | add×1, file×1, xform×1 |
-| /obj/ART_DIRECTION | 2 | control×1, add×1 |
-| /obj/CAM_TARGET | 2 | control×1, add×1 |
-| /obj/AERIAL_TARGET | 2 | control×1, add×1 |
-| /obj/LOW_TARGET | 2 | control×1, add×1 |
-| /obj/SUN_TARGET | 2 | control×1, add×1 |
-| /obj/DETAIL_TARGET | 2 | control×1, add×1 |
-| /obj/WATER_TARGET | 2 | control×1, add×1 |
-| /obj/POOL_TARGET | 2 | control×1, add×1 |
+| /obj/DISTANT_RIDGES（取込対象） | 7 | attribwrangle×3, attribcast×1, normal×1, material×1, file×1 |
+| /obj/VALLEY_FLOOR（取込対象） | 7 | attribwrangle×3, box×1, material×1, attribcast×1, normal×1 |
+| /obj/POOLS（取込対象） | 6 | attribwrangle×3, object_merge×1, null×1, material×1 |
+| /obj/LIMESTONE_TERRACES（取込対象） | 5 | attribwrangle×2, object_merge×1, normal×1, material×1 |
+| /obj/OBSERVATION_PAVILION（取込対象） | 5 | attribwrangle×2, attribcast×1, object_merge×1, normal×1 |
+| /obj/CAM_AERIAL（取込対象） | 3 | add×1, file×1, xform×1 |
+| /obj/TERRACE_MODEL（履歴等） | 5 | attribwrangle×3, attribcast×1, null×1 |
+| /obj/SKY_BACKDROP（履歴等） | 5 | attribwrangle×2, material×2, sphere×1 |
+| /obj/CAM_HERO（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_LOW（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_DETAIL（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_WATER_DETAIL（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/CAM_POOL（履歴等） | 3 | add×1, file×1, xform×1 |
+| /obj/ART_DIRECTION（履歴等） | 2 | control×1, add×1 |
+| /obj/CAM_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/AERIAL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/LOW_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/SUN_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/DETAIL_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/WATER_TARGET（履歴等） | 2 | control×1, add×1 |
+| /obj/POOL_TARGET（履歴等） | 2 | control×1, add×1 |
 
 ### SOPノードタイプの内訳と役割
 | タイプ | 個数 | 一般的な役割 |
@@ -66,6 +66,26 @@ Brighter, stronger stratified white limestone and turquoise pools; geometry and 
 
 ### 形状の工夫を確認できる実際の接続例
 - `/obj/DISTANT_RIDGES/RIDGE_FIELD` → `/obj/DISTANT_RIDGES/CLOSE_RIDGES`（attribwrangle）。VEXによる属性・形状処理。
+- `(入力なし)` → `/obj/CAM_AERIAL/file1`（file）。外部ジオメトリを読み込む。
+- `/obj/DISTANT_RIDGES/CLOSE_RIDGES` → `/obj/DISTANT_RIDGES/SOFT_NORMALS`（normal）。法線の調整。
+
+### Scene Importの実指定
+- Objects: `/obj/TERRACE_MODEL /obj/POOLS /obj/LIMESTONE_TERRACES /obj/DISTANT_RIDGES /obj/VALLEY_FLOOR /obj/SKY_BACKDROP /obj/OBSERVATION_PAVILION /obj/SUN_KEY /obj/SKY_FILL /obj/CAM_AERIAL`
+- Force Objects: `/obj/TERRACE_MODEL /obj/POOLS /obj/LIMESTONE_TERRACES /obj/DISTANT_RIDGES /obj/VALLEY_FLOOR /obj/SKY_BACKDROP /obj/OBSERVATION_PAVILION /obj/SUN_KEY /obj/SKY_FILL /obj/CAM_AERIAL`
+- Exclude Objects: `/obj/TERRACE_MODEL /obj/SKY_BACKDROP`
+上記はScene Importのパラメータ指定。後続LOPの可視性変更もあり、全対象が最終レンダーに見えるとは限りません。
+
+### マテリアルノード（OBJ側の記録）
+- `/mat/LIMESTONE`（principledshader::2.0）
+- `/mat/MINERAL_WATER`（principledshader::2.0）
+- `/mat/DISTANT_STONE`（principledshader::2.0）
+- `/mat/VALLEY_GROUND`（principledshader::2.0）
+- `/mat/PALE_SKY`（principledshader::2.0）
+- `/mat/BRONZE_FRAME`（principledshader::2.0）
+- `/mat/PALE_ARCH_STONE`（principledshader::2.0）
+- `/mat/PAVILION_GLASS`（principledshader::2.0）
+- `/mat/OBS_INSTRUMENT`（principledshader::2.0）
+- `/mat/WARM_LINE`（principledshader::2.0）
 
 上記はノード構造から読み取れる学習ポイント。具体的な数式やパラメータの意味はHIP内で確認する必要があります。
 
