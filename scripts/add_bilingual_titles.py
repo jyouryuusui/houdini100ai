@@ -53,6 +53,8 @@ for p in D.rglob('*.html'):
    for i,(en,ja) in final.items():
     en,ja=old.get(i,(en,ja)) if '初稿' in text else (en,ja)
     if text.endswith(en):add(s,cap,en,ja);break
+ for link in s.select('link[rel=stylesheet][href]'):
+  if 'assets/style.css' in link['href']:link['href']=link['href'].split('?')[0]+'?v=bilingual1'
  p.write_text(str(s),encoding='utf8')
 for w in W:
  i=w['id'];w['title_ja']=final[i][1];w['initial_title_ja']=old.get(i,final[i])[1]
