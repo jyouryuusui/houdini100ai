@@ -14,7 +14,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0292025758205028",
-    "parity_display_ratio": "0.35983247446975053"
+    "parity_display_ratio": "0.35983247446975053",
+    "title_ja": "最後の潮",
+    "initial_title_ja": "最後の潮"
   },
   {
     "id": "002",
@@ -31,7 +33,9 @@
     "lookdev_success_records": "6",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8958043133159",
-    "parity_display_ratio": "0.9030439391581444"
+    "parity_display_ratio": "0.9030439391581444",
+    "title_ja": "折り重なる光の大聖堂",
+    "initial_title_ja": "折り重なる光の大聖堂"
   },
   {
     "id": "003",
@@ -48,7 +52,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9867776977707896",
-    "parity_display_ratio": "2.260256879990842"
+    "parity_display_ratio": "2.260256879990842",
+    "title_ja": "息づく断層",
+    "initial_title_ja": "息づく断層"
   },
   {
     "id": "004",
@@ -65,7 +71,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9512272936364543",
-    "parity_display_ratio": "1.5208851518845266"
+    "parity_display_ratio": "1.5208851518845266",
+    "title_ja": "ささやきの形",
+    "initial_title_ja": "ささやきの形"
   },
   {
     "id": "005",
@@ -82,7 +90,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0573523355872705",
-    "parity_display_ratio": "1.0890150559114895"
+    "parity_display_ratio": "1.0890150559114895",
+    "title_ja": "ケーブルで支えられた橋",
+    "initial_title_ja": "ケーブルで支えられた橋"
   },
   {
     "id": "006",
@@ -99,7 +109,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0126080418109749",
-    "parity_display_ratio": "1.437053266311622"
+    "parity_display_ratio": "1.437053266311622",
+    "title_ja": "共鳴するヴォールト",
+    "initial_title_ja": "石の王冠を戴く橋"
   },
   {
     "id": "007",
@@ -116,7 +128,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9909153227144082",
-    "parity_display_ratio": "1.6758095559687425"
+    "parity_display_ratio": "1.6758095559687425",
+    "title_ja": "金継ぎの器",
+    "initial_title_ja": "峡谷のハープ"
   },
   {
     "id": "008",
@@ -133,7 +147,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9541978268352863",
-    "parity_display_ratio": "1.2000942169559066"
+    "parity_display_ratio": "1.2000942169559066",
+    "title_ja": "螺旋の避難経路",
+    "initial_title_ja": "螺旋の避難経路"
   },
   {
     "id": "009",
@@ -150,7 +166,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.921707400019655",
-    "parity_display_ratio": "1.4712702509525182"
+    "parity_display_ratio": "1.4712702509525182",
+    "title_ja": "放射状の水道橋",
+    "initial_title_ja": "放射状の水道橋"
   },
   {
     "id": "010",
@@ -167,7 +185,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9689266349404427",
-    "parity_display_ratio": "1.6199259147379825"
+    "parity_display_ratio": "1.6199259147379825",
+    "title_ja": "根に包まれた通路",
+    "initial_title_ja": "根に包まれた通路"
   },
   {
     "id": "011",
@@ -184,7 +204,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9789181793191915",
-    "parity_display_ratio": "2.5700928508921654"
+    "parity_display_ratio": "2.5700928508921654",
+    "title_ja": "薔薇の破裂",
+    "initial_title_ja": "断たれた子午線"
   },
   {
     "id": "012",
@@ -201,7 +223,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9645580772269854",
-    "parity_display_ratio": "1.0773486344536682"
+    "parity_display_ratio": "1.0773486344536682",
+    "title_ja": "跳ね上げ式水門",
+    "initial_title_ja": "跳ね上げ式水門"
   },
   {
     "id": "013",
@@ -218,7 +242,9 @@
     "lookdev_success_records": "8",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0167642377589665",
-    "parity_display_ratio": "1.2088864701049136"
+    "parity_display_ratio": "1.2088864701049136",
+    "title_ja": "玄武岩の記憶",
+    "initial_title_ja": "玄武岩の記憶"
   },
   {
     "id": "014",
@@ -235,7 +261,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.4692850358697602",
-    "parity_display_ratio": "2.1448300497786343"
+    "parity_display_ratio": "2.1448300497786343",
+    "title_ja": "結晶の傷跡",
+    "initial_title_ja": "結晶の傷跡"
   },
   {
     "id": "015",
@@ -252,7 +280,9 @@
     "lookdev_success_records": "5",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.1021986129870724",
-    "parity_display_ratio": "1.0598386492190597"
+    "parity_display_ratio": "1.0598386492190597",
+    "title_ja": "干渉する砂丘",
+    "initial_title_ja": "干渉する砂丘"
   },
   {
     "id": "016",
@@ -269,7 +299,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0014522048445935",
-    "parity_display_ratio": "0.9507519397838556"
+    "parity_display_ratio": "0.9507519397838556",
+    "title_ja": "折りたたまれた時間",
+    "initial_title_ja": "折りたたまれた時間"
   },
   {
     "id": "017",
@@ -286,7 +318,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.1019528222670618",
-    "parity_display_ratio": "1.1036039957151986"
+    "parity_display_ratio": "1.1036039957151986",
+    "title_ja": "衝撃で生まれたガラスの盆地",
+    "initial_title_ja": "衝撃で生まれたガラスの盆地"
   },
   {
     "id": "018",
@@ -303,7 +337,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0239627257977115",
-    "parity_display_ratio": "1.1612294606128613"
+    "parity_display_ratio": "1.1612294606128613",
+    "title_ja": "石灰華の観測所",
+    "initial_title_ja": "石灰華の観測所"
   },
   {
     "id": "019",
@@ -320,7 +356,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.122318522342108",
-    "parity_display_ratio": "2.010746635078603"
+    "parity_display_ratio": "2.010746635078603",
+    "title_ja": "七宝焼きの蛾",
+    "initial_title_ja": "黒曜石の雨"
   },
   {
     "id": "020",
@@ -337,7 +375,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8359210208190406",
-    "parity_display_ratio": "1.232554165311551"
+    "parity_display_ratio": "1.232554165311551",
+    "title_ja": "青い断層の大聖堂",
+    "initial_title_ja": "青い断層の大聖堂"
   },
   {
     "id": "021",
@@ -354,7 +394,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9034142207755905",
-    "parity_display_ratio": "2.286120671366005"
+    "parity_display_ratio": "2.286120671366005",
+    "title_ja": "種子の灯る果樹園",
+    "initial_title_ja": "種子の灯る果樹園"
   },
   {
     "id": "022",
@@ -371,7 +413,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.942363613829532",
-    "parity_display_ratio": "2.3315686649835126"
+    "parity_display_ratio": "2.3315686649835126",
+    "title_ja": "サンゴの中継林",
+    "initial_title_ja": "サンゴの中継林"
   },
   {
     "id": "023",
@@ -388,7 +432,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9635044991290596",
-    "parity_display_ratio": "1.888067564297894"
+    "parity_display_ratio": "1.888067564297894",
+    "title_ja": "菌糸の交差点",
+    "initial_title_ja": "菌糸の交差点"
   },
   {
     "id": "024",
@@ -405,7 +451,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8958336168808477",
-    "parity_display_ratio": "1.7668423791483687"
+    "parity_display_ratio": "1.7668423791483687",
+    "title_ja": "月を象った漆の扇",
+    "initial_title_ja": "巨大な蓮の門"
   },
   {
     "id": "025",
@@ -422,7 +470,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9746886869671699",
-    "parity_display_ratio": "2.573237742356429"
+    "parity_display_ratio": "2.573237742356429",
+    "title_ja": "胞子の光る盆地",
+    "initial_title_ja": "胞子の光る盆地"
   },
   {
     "id": "026",
@@ -439,7 +489,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.258738926552998",
-    "parity_display_ratio": "0.9836362103527256"
+    "parity_display_ratio": "0.9836362103527256",
+    "title_ja": "オウムガイの育成場",
+    "initial_title_ja": "オウムガイの育成場"
   },
   {
     "id": "027",
@@ -456,7 +508,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.031485152025722",
-    "parity_display_ratio": "2.164308742143945"
+    "parity_display_ratio": "2.164308742143945",
+    "title_ja": "巻きひげの集積",
+    "initial_title_ja": "巻きひげの集積"
   },
   {
     "id": "028",
@@ -473,7 +527,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "3",
     "final_display_ratio": "1.1690086388935168",
-    "parity_display_ratio": "1.0563834334323132"
+    "parity_display_ratio": "1.0563834334323132",
+    "title_ja": "夜の樹状突起",
+    "initial_title_ja": "夜の樹状突起"
   },
   {
     "id": "029",
@@ -490,7 +546,9 @@
     "lookdev_success_records": "7",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9525392222406031",
-    "parity_display_ratio": "0.2950424202350968"
+    "parity_display_ratio": "0.2950424202350968",
+    "title_ja": "凍りついた布の滝",
+    "initial_title_ja": "凍りついた布の滝"
   },
   {
     "id": "030",
@@ -507,7 +565,9 @@
     "lookdev_success_records": "8",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9792579916219103",
-    "parity_display_ratio": "0.6089541864253771"
+    "parity_display_ratio": "0.6089541864253771",
+    "title_ja": "風が奏でる天蓋",
+    "initial_title_ja": "風が奏でる天蓋"
   },
   {
     "id": "031",
@@ -524,7 +584,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "2.168670173125899",
-    "parity_display_ratio": "0.4251178822905685"
+    "parity_display_ratio": "0.4251178822905685",
+    "title_ja": "ひだを織りなす海",
+    "initial_title_ja": "ひだを織りなす海"
   },
   {
     "id": "032",
@@ -541,7 +603,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0674319615018975",
-    "parity_display_ratio": "1.1293895809438912"
+    "parity_display_ratio": "1.1293895809438912",
+    "title_ja": "リボン状の重力井戸",
+    "initial_title_ja": "リボン状の重力井戸"
   },
   {
     "id": "033",
@@ -558,7 +622,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.1261240096651939",
-    "parity_display_ratio": "1.1546834347724364"
+    "parity_display_ratio": "1.1546834347724364",
+    "title_ja": "織り上げた鞍型曲面",
+    "initial_title_ja": "織り上げた鞍型曲面"
   },
   {
     "id": "034",
@@ -575,7 +641,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.003285190659436",
-    "parity_display_ratio": "2.2537474991922446"
+    "parity_display_ratio": "2.2537474991922446",
+    "title_ja": "金属の潮の観測所",
+    "initial_title_ja": "金属の潮の観測所"
   },
   {
     "id": "035",
@@ -592,7 +660,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0220307483148947",
-    "parity_display_ratio": "1.3114317833395273"
+    "parity_display_ratio": "1.3114317833395273",
+    "title_ja": "張力の庭",
+    "initial_title_ja": "張力の庭"
   },
   {
     "id": "036",
@@ -609,7 +679,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.3898447175909936",
-    "parity_display_ratio": "2.3533968354138133"
+    "parity_display_ratio": "2.3533968354138133",
+    "title_ja": "裂けた絹の峡谷",
+    "initial_title_ja": "裂けた絹の峡谷"
   },
   {
     "id": "037",
@@ -626,7 +698,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.4820506577796775",
-    "parity_display_ratio": "1.1482047028582887"
+    "parity_display_ratio": "1.1482047028582887",
+    "title_ja": "遊星歯車時計の鋳造所",
+    "initial_title_ja": "遊星歯車時計の鋳造所"
   },
   {
     "id": "038",
@@ -643,7 +717,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.084796879856416",
-    "parity_display_ratio": "0.809370563665797"
+    "parity_display_ratio": "0.809370563665797",
+    "title_ja": "時の果ての振り子",
+    "initial_title_ja": "時の果ての振り子"
   },
   {
     "id": "039",
@@ -660,7 +736,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.1258058939911306",
-    "parity_display_ratio": "1.0636534325906613"
+    "parity_display_ratio": "1.0636534325906613",
+    "title_ja": "虹彩機構エンジン",
+    "initial_title_ja": "虹彩機構エンジン"
   },
   {
     "id": "040",
@@ -677,7 +755,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.030813643855975",
-    "parity_display_ratio": "2.156161504943161"
+    "parity_display_ratio": "2.156161504943161",
+    "title_ja": "ジャイロ式救助基地",
+    "initial_title_ja": "ジャイロ式救助基地"
   },
   {
     "id": "041",
@@ -694,7 +774,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8443267757454395",
-    "parity_display_ratio": "2.234710689716131"
+    "parity_display_ratio": "2.234710689716131",
+    "title_ja": "弦楽器職人の音色",
+    "initial_title_ja": "差動歯車の集積"
   },
   {
     "id": "042",
@@ -711,7 +793,9 @@
     "lookdev_success_records": "9",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9351770410774619",
-    "parity_display_ratio": "0.01260782872990515"
+    "parity_display_ratio": "0.01260782872990515",
+    "title_ja": "釣り合い重りの合唱",
+    "initial_title_ja": "釣り合い重りの合唱"
   },
   {
     "id": "043",
@@ -728,7 +812,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.8664318474683385",
-    "parity_display_ratio": "0.4403933335493563"
+    "parity_display_ratio": "0.4403933335493563",
+    "title_ja": "ムカデ型歩行機械",
+    "initial_title_ja": "ムカデ型歩行機械"
   },
   {
     "id": "044",
@@ -745,7 +831,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2907173564819676",
-    "parity_display_ratio": "0.16862985445582382"
+    "parity_display_ratio": "0.16862985445582382",
+    "title_ja": "タービンの聖遺物",
+    "initial_title_ja": "タービンの聖遺物"
   },
   {
     "id": "045",
@@ -762,7 +850,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9990182569967943",
-    "parity_display_ratio": "2.0739409551325765"
+    "parity_display_ratio": "2.0739409551325765",
+    "title_ja": "軌道テザーの終着点",
+    "initial_title_ja": "軌道テザーの終着点"
   },
   {
     "id": "046",
@@ -779,7 +869,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.014674350098807",
-    "parity_display_ratio": "3.717687446768994"
+    "parity_display_ratio": "3.717687446768994",
+    "title_ja": "壊れた天体観測儀",
+    "initial_title_ja": "壊れた天体観測儀"
   },
   {
     "id": "047",
@@ -796,7 +888,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9614846032254184",
-    "parity_display_ratio": "3.3957243623600553"
+    "parity_display_ratio": "3.3957243623600553",
+    "title_ja": "近日点の太陽帆",
+    "initial_title_ja": "近日点の太陽帆"
   },
   {
     "id": "048",
@@ -813,7 +907,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0199467444508585",
-    "parity_display_ratio": "1.9313843263401156"
+    "parity_display_ratio": "1.9313843263401156",
+    "title_ja": "翡翠の透かし細工のトンボ",
+    "initial_title_ja": "リングワールドの発掘"
   },
   {
     "id": "049",
@@ -830,7 +926,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.876227222840038",
-    "parity_display_ratio": "0.7415074906729546"
+    "parity_display_ratio": "0.7415074906729546",
+    "title_ja": "彗星誘導アレイ",
+    "initial_title_ja": "彗星誘導アレイ"
   },
   {
     "id": "050",
@@ -847,7 +945,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0007372111445318",
-    "parity_display_ratio": "5.270367036418642"
+    "parity_display_ratio": "5.270367036418642",
+    "title_ja": "降着円盤の観測所",
+    "initial_title_ja": "降着円盤の観測所"
   },
   {
     "id": "051",
@@ -864,7 +964,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0456588206828472",
-    "parity_display_ratio": "1.2267950291571403"
+    "parity_display_ratio": "1.2267950291571403",
+    "title_ja": "月面マスドライバー",
+    "initial_title_ja": "月面マスドライバー"
   },
   {
     "id": "052",
@@ -881,7 +983,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0096550343725232",
-    "parity_display_ratio": "2.516736307640877"
+    "parity_display_ratio": "2.516736307640877",
+    "title_ja": "真夜中の収穫",
+    "initial_title_ja": "空洞の月の探査機"
   },
   {
     "id": "053",
@@ -898,7 +1002,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8994650192010986",
-    "parity_display_ratio": "1.1473937361227826"
+    "parity_display_ratio": "1.1473937361227826",
+    "title_ja": "宙に浮かぶ水の王冠",
+    "initial_title_ja": "宙に浮かぶ水の王冠"
   },
   {
     "id": "054",
@@ -915,7 +1021,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9689141639059546",
-    "parity_display_ratio": "2.426337290596354"
+    "parity_display_ratio": "2.426337290596354",
+    "title_ja": "薄暮の潮汐水門",
+    "initial_title_ja": "薄暮の潮汐水門"
   },
   {
     "id": "055",
@@ -932,7 +1040,9 @@
     "lookdev_success_records": "6",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.055454367206749",
-    "parity_display_ratio": "3.239836003537229"
+    "parity_display_ratio": "3.239836003537229",
+    "title_ja": "渦流エンジン",
+    "initial_title_ja": "渦流エンジン"
   },
   {
     "id": "056",
@@ -949,7 +1059,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.3400041785456804",
-    "parity_display_ratio": "3.038735996370881"
+    "parity_display_ratio": "3.038735996370881",
+    "title_ja": "層流の水のハープ",
+    "initial_title_ja": "層流の水のハープ"
   },
   {
     "id": "057",
@@ -966,7 +1078,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9375407225772813",
-    "parity_display_ratio": "1.4262441228453377"
+    "parity_display_ratio": "1.4262441228453377",
+    "title_ja": "衝突直前の千の水滴",
+    "initial_title_ja": "衝突直前の千の水滴"
   },
   {
     "id": "058",
@@ -983,7 +1097,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9724911693451385",
-    "parity_display_ratio": "1.433470884894951"
+    "parity_display_ratio": "1.433470884894951",
+    "title_ja": "凍りついた衝撃波",
+    "initial_title_ja": "凍りついた衝撃波"
   },
   {
     "id": "059",
@@ -1000,7 +1116,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.984538596037003",
-    "parity_display_ratio": "2.9629134984916337"
+    "parity_display_ratio": "2.9629134984916337",
+    "title_ja": "泡の大聖堂",
+    "initial_title_ja": "泡の大聖堂"
   },
   {
     "id": "060",
@@ -1017,7 +1135,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.0206961687083913",
-    "parity_display_ratio": "3.325924880413109"
+    "parity_display_ratio": "3.325924880413109",
+    "title_ja": "螺旋状の滝",
+    "initial_title_ja": "螺旋状の滝"
   },
   {
     "id": "061",
@@ -1034,7 +1154,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2888622819063882",
-    "parity_display_ratio": "1.3534506326040743"
+    "parity_display_ratio": "1.3534506326040743",
+    "title_ja": "メビウスの図書館",
+    "initial_title_ja": "メビウスの図書館"
   },
   {
     "id": "062",
@@ -1051,7 +1173,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.8147240388324837",
-    "parity_display_ratio": "0.8712624200997178"
+    "parity_display_ratio": "0.8712624200997178",
+    "title_ja": "エンネパー曲面のパビリオン",
+    "initial_title_ja": "エンネパー曲面のパビリオン"
   },
   {
     "id": "063",
@@ -1068,7 +1192,9 @@
     "lookdev_success_records": "5",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2493788927102358",
-    "parity_display_ratio": "1.8117766242521047"
+    "parity_display_ratio": "1.8117766242521047",
+    "title_ja": "二つの地平を結ぶ懸垂面",
+    "initial_title_ja": "二つの地平を結ぶ懸垂面"
   },
   {
     "id": "064",
@@ -1085,7 +1211,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9823335784943531",
-    "parity_display_ratio": "1.3039248903515124"
+    "parity_display_ratio": "1.3039248903515124",
+    "title_ja": "三葉結び目の通路",
+    "initial_title_ja": "三葉結び目の通路"
   },
   {
     "id": "065",
@@ -1102,7 +1230,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8505936143336419",
-    "parity_display_ratio": "1.7392807900862917"
+    "parity_display_ratio": "1.7392807900862917",
+    "title_ja": "ジャイロイドの境界",
+    "initial_title_ja": "ジャイロイドの境界"
   },
   {
     "id": "066",
@@ -1119,7 +1249,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.3063858677360138",
-    "parity_display_ratio": "1.6499646580487515"
+    "parity_display_ratio": "1.6499646580487515",
+    "title_ja": "ディニ曲面の灯台",
+    "initial_title_ja": "ディニ曲面の灯台"
   },
   {
     "id": "067",
@@ -1136,7 +1268,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.036657864869197",
-    "parity_display_ratio": "4.996372265878556"
+    "parity_display_ratio": "4.996372265878556",
+    "title_ja": "貝殻の方程式",
+    "initial_title_ja": "貝殻の方程式"
   },
   {
     "id": "068",
@@ -1153,7 +1287,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.6184135754154119",
-    "parity_display_ratio": "1.1999444643390584"
+    "parity_display_ratio": "1.1999444643390584",
+    "title_ja": "フーリエの聖域",
+    "initial_title_ja": "フーリエの聖域"
   },
   {
     "id": "069",
@@ -1170,7 +1306,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.5668327691883825",
-    "parity_display_ratio": "2.6574730080537274"
+    "parity_display_ratio": "2.6574730080537274",
+    "title_ja": "磁力線の巡礼",
+    "initial_title_ja": "磁力線の巡礼"
   },
   {
     "id": "070",
@@ -1187,7 +1325,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9313834395119768",
-    "parity_display_ratio": "1.0294150077204267"
+    "parity_display_ratio": "1.0294150077204267",
+    "title_ja": "フィボナッチの発射場",
+    "initial_title_ja": "フィボナッチの発射場"
   },
   {
     "id": "071",
@@ -1204,7 +1344,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.7714920215615273",
-    "parity_display_ratio": "0.37599434237290125"
+    "parity_display_ratio": "0.37599434237290125",
+    "title_ja": "ストレンジアトラクターの標識",
+    "initial_title_ja": "ストレンジアトラクターの標識"
   },
   {
     "id": "072",
@@ -1221,7 +1363,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "1.3108560029985465",
-    "parity_display_ratio": "0.37467058484706756"
+    "parity_display_ratio": "0.37467058484706756",
+    "title_ja": "ベクトルの岩礁",
+    "initial_title_ja": "ベクトルの岩礁"
   },
   {
     "id": "073",
@@ -1238,7 +1382,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.027258271556087",
-    "parity_display_ratio": "0.8288175106059007"
+    "parity_display_ratio": "0.8288175106059007",
+    "title_ja": "干渉模様の集積",
+    "initial_title_ja": "干渉模様の集積"
   },
   {
     "id": "074",
@@ -1255,7 +1401,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2490485908327802",
-    "parity_display_ratio": "2.271823840347678"
+    "parity_display_ratio": "2.271823840347678",
+    "title_ja": "群れが描く地平線",
+    "initial_title_ja": "群れが描く地平線"
   },
   {
     "id": "075",
@@ -1272,7 +1420,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9109612389906898",
-    "parity_display_ratio": "0.6131524502494821"
+    "parity_display_ratio": "0.6131524502494821",
+    "title_ja": "拡散の迷宮",
+    "initial_title_ja": "拡散の迷宮"
   },
   {
     "id": "076",
@@ -1289,7 +1439,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9411784613554605",
-    "parity_display_ratio": "2.985027595336816"
+    "parity_display_ratio": "2.985027595336816",
+    "title_ja": "神経信号の大聖堂",
+    "initial_title_ja": "神経信号の大聖堂"
   },
   {
     "id": "077",
@@ -1306,7 +1458,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9033774828040717",
-    "parity_display_ratio": "1.8016935105795178"
+    "parity_display_ratio": "1.8016935105795178",
+    "title_ja": "DNAの回廊",
+    "initial_title_ja": "DNAの回廊"
   },
   {
     "id": "078",
@@ -1323,7 +1477,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9040033873484585",
-    "parity_display_ratio": "1.757088341258685"
+    "parity_display_ratio": "1.757088341258685",
+    "title_ja": "珪藻の宇宙港",
+    "initial_title_ja": "珪藻の宇宙港"
   },
   {
     "id": "079",
@@ -1340,7 +1496,9 @@
     "lookdev_success_records": "6",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0633899886374973",
-    "parity_display_ratio": "0.0642273854216643"
+    "parity_display_ratio": "0.0642273854216643",
+    "title_ja": "バクテリオファージの要塞",
+    "initial_title_ja": "バクテリオファージの要塞"
   },
   {
     "id": "080",
@@ -1357,7 +1515,9 @@
     "lookdev_success_records": "3",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9837261261944266",
-    "parity_display_ratio": "1.4750534580893622"
+    "parity_display_ratio": "1.4750534580893622",
+    "title_ja": "炭素格子の境界",
+    "initial_title_ja": "炭素格子の境界"
   },
   {
     "id": "081",
@@ -1374,7 +1534,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9421978721482939",
-    "parity_display_ratio": "3.4385246569236436"
+    "parity_display_ratio": "3.4385246569236436",
+    "title_ja": "共鳴する装飾",
+    "initial_title_ja": "シナプスの交差点"
   },
   {
     "id": "082",
@@ -1391,7 +1553,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9509513080133694",
-    "parity_display_ratio": "4.589526989784894"
+    "parity_display_ratio": "4.589526989784894",
+    "title_ja": "拡散律速凝集の実験室",
+    "initial_title_ja": "結晶成長の実験室"
   },
   {
     "id": "083",
@@ -1408,7 +1572,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9778684661020179",
-    "parity_display_ratio": "3.2055787477685915"
+    "parity_display_ratio": "3.2055787477685915",
+    "title_ja": "ウイルス外膜の観測所",
+    "initial_title_ja": "ウイルス外膜の観測所"
   },
   {
     "id": "084",
@@ -1425,7 +1591,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2717188869841678",
-    "parity_display_ratio": "1.6119631345657213"
+    "parity_display_ratio": "1.6119631345657213",
+    "title_ja": "ミトコンドリアの機械",
+    "initial_title_ja": "ミトコンドリアの機械"
   },
   {
     "id": "085",
@@ -1442,7 +1610,9 @@
     "lookdev_success_records": "8",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.857973947592882",
-    "parity_display_ratio": "0.9727350133632551"
+    "parity_display_ratio": "0.9727350133632551",
+    "title_ja": "砕けた記念碑",
+    "initial_title_ja": "砕けた記念碑"
   },
   {
     "id": "086",
@@ -1459,7 +1629,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9281590618140306",
-    "parity_display_ratio": "2.1782686569892555"
+    "parity_display_ratio": "2.1782686569892555",
+    "title_ja": "ザクロの習作",
+    "initial_title_ja": "崩壊する瞬間の橋"
   },
   {
     "id": "087",
@@ -1476,7 +1648,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0060221358428212",
-    "parity_display_ratio": "0.7216835441218749"
+    "parity_display_ratio": "0.7216835441218749",
+    "title_ja": "放射状の衝撃空間",
+    "initial_title_ja": "放射状の衝撃空間"
   },
   {
     "id": "088",
@@ -1493,7 +1667,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.8111387144938143",
-    "parity_display_ratio": "0.9244019058155956"
+    "parity_display_ratio": "0.9244019058155956",
+    "title_ja": "降り注ぐガラス",
+    "initial_title_ja": "降り注ぐガラス"
   },
   {
     "id": "089",
@@ -1510,7 +1686,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9166293356700815",
-    "parity_display_ratio": "2.434395172382825"
+    "parity_display_ratio": "2.434395172382825",
+    "title_ja": "色彩の干渉",
+    "initial_title_ja": "地殻変動の街路"
   },
   {
     "id": "090",
@@ -1527,7 +1705,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.0653250624246977",
-    "parity_display_ratio": "1.0970582873050265"
+    "parity_display_ratio": "1.0970582873050265",
+    "title_ja": "裂けた宇宙船の外殻",
+    "initial_title_ja": "裂けた宇宙船の外殻"
   },
   {
     "id": "091",
@@ -1544,7 +1724,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.3084164425270992",
-    "parity_display_ratio": "0.9564884684503754"
+    "parity_display_ratio": "0.9564884684503754",
+    "title_ja": "崩れゆく柱の森",
+    "initial_title_ja": "崩れゆく柱の森"
   },
   {
     "id": "092",
@@ -1561,7 +1743,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.5246271071953654",
-    "parity_display_ratio": "0.6305435014580414"
+    "parity_display_ratio": "0.6305435014580414",
+    "title_ja": "記憶する環",
+    "initial_title_ja": "記憶する環"
   },
   {
     "id": "093",
@@ -1578,7 +1762,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9688537393078247",
-    "parity_display_ratio": "0.28398693632880123"
+    "parity_display_ratio": "0.28398693632880123",
+    "title_ja": "集光するリボンの礼拝堂",
+    "initial_title_ja": "集光するリボンの礼拝堂"
   },
   {
     "id": "094",
@@ -1595,7 +1781,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.8943463081866738",
-    "parity_display_ratio": "5.245627736719678"
+    "parity_display_ratio": "5.245627736719678",
+    "title_ja": "リサージュ曲線の標本",
+    "initial_title_ja": "リサージュ曲線の標本"
   },
   {
     "id": "095",
@@ -1612,7 +1800,9 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "2",
     "final_display_ratio": "0.9107102029870645",
-    "parity_display_ratio": "2.6678102583871133"
+    "parity_display_ratio": "2.6678102583871133",
+    "title_ja": "活字鋳造所",
+    "initial_title_ja": "光の不可能階段"
   },
   {
     "id": "096",
@@ -1629,7 +1819,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.108717531587842",
-    "parity_display_ratio": "0.8036093545254207"
+    "parity_display_ratio": "0.8036093545254207",
+    "title_ja": "重なり合う波面",
+    "initial_title_ja": "重なり合う波面"
   },
   {
     "id": "097",
@@ -1646,7 +1838,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.2662121949700693",
-    "parity_display_ratio": "1.3315718507196177"
+    "parity_display_ratio": "1.3315718507196177",
+    "title_ja": "アナモルフォーシスの目",
+    "initial_title_ja": "アナモルフォーシスの目"
   },
   {
     "id": "098",
@@ -1663,7 +1857,9 @@
     "lookdev_success_records": "2",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.9922753292062216",
-    "parity_display_ratio": "1.5740294070892389"
+    "parity_display_ratio": "1.5740294070892389",
+    "title_ja": "ペンローズの三角形と地平線",
+    "initial_title_ja": "ペンローズの地平線"
   },
   {
     "id": "099",
@@ -1680,7 +1876,9 @@
     "lookdev_success_records": "1",
     "full_candidate_success_records": "1",
     "final_display_ratio": "1.094529925594602",
-    "parity_display_ratio": "1.1364419715104137"
+    "parity_display_ratio": "1.1364419715104137",
+    "title_ja": "紙の観測所",
+    "initial_title_ja": "共鳴する振り子の部屋"
   },
   {
     "id": "100",
@@ -1697,6 +1895,8 @@
     "lookdev_success_records": "4",
     "full_candidate_success_records": "1",
     "final_display_ratio": "0.8998661174757062",
-    "parity_display_ratio": "0.31372214365713463"
+    "parity_display_ratio": "0.31372214365713463",
+    "title_ja": "最後の信号の庭",
+    "initial_title_ja": "最後の信号の庭"
   }
 ]
