@@ -1,0 +1,3110 @@
+[
+  {
+    "id": "001",
+    "title": "The Last Tide",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/001/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/001/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.36",
+        "asset": "assets/works/001/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.03 / v011",
+        "asset": "assets/works/001/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "002",
+    "title": "Cathedral of Folding Light",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/002/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/002/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.90",
+        "asset": "assets/works/002/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v017",
+        "asset": "assets/works/002/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "003",
+    "title": "The Breathing Fault",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/003/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "氷山の割れ目と面の凹凸を追加 / icefall03",
+        "asset": "assets/works/003/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.26",
+        "asset": "assets/works/003/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.99 / v016",
+        "asset": "assets/works/003/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "氷山がベニヤ板のように見える。氷山のディテールを高める"
+    ]
+  },
+  {
+    "id": "004",
+    "title": "The Shape of a Whisper",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/004/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / whispernocturne05",
+        "asset": "assets/works/004/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.52",
+        "asset": "assets/works/004/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.95 / v011",
+        "asset": "assets/works/004/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "ほぼOK。Whisperが最も美しいカメラ角度を探す"
+    ]
+  },
+  {
+    "id": "005",
+    "title": "The Cable Keep",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/005/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / drydock01",
+        "asset": "assets/direction/005_drydock01.webp",
+        "source_sha256": "53f49f18a71dc75b791dfc5b08a61be5fb220c76960dfcdc2f73eda3ea327b5f"
+      },
+      {
+        "label": "修正候補",
+        "caption": "橋脚・桁・アンカーの構造を再設計 / cablekeepengineering03",
+        "asset": "assets/direction/005_cablekeepengineering03.webp",
+        "source_sha256": "4026c4ffe452336180990cdaeceb5be9c91b04834be6fd7719ceb24e52406150"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "河岸・丘陵・植生を追加 / cablekeepworld04",
+        "asset": "assets/works/005/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.06 / v009",
+        "asset": "assets/works/005/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "橋の支柱が空中に浮く。建築・工学的な橋の構造へ再定義",
+      "ブロックにまとまりMinecraftのよう。周辺環境と広がりを"
+    ]
+  },
+  {
+    "id": "006",
+    "title": "The Vault of Resonance",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/006/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "石のアーチ橋 / limestone01",
+        "asset": "assets/direction/006_limestone01.webp",
+        "source_sha256": "ef448495af1f8e035ab1e77103e0847100b34a658cee2e53bce351ddb693e304"
+      },
+      {
+        "label": "修正候補",
+        "caption": "アーチをヴォールト空間へ配置 / vault02",
+        "asset": "assets/direction/006_vault02.webp",
+        "source_sha256": "96e2dcf079fd577e87d6d3b44c75bf67c913100a8edfbc5492b01cc3c9663263"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "橋をパイプオルガンに置換 / vaultorgan05",
+        "asset": "assets/works/006/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.01 / v010",
+        "asset": "assets/works/006/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "竪壁が非接地、土台が立方体だけでディテール不足",
+      "石のアーチも美しくない。徹底的に作り直す",
+      "背景は良いが橋以外の主役へ変更"
+    ]
+  },
+  {
+    "id": "007",
+    "title": "Kintsugi Bowl",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/007/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "橋・ハープ型の構造 / harpvoid01",
+        "asset": "assets/direction/007_harpvoid01.webp",
+        "source_sha256": "74d827f8b2cfe32d4bc58a998888a511e288961b18fb8d2ffffa8518e897ec90"
+      },
+      {
+        "label": "修正候補",
+        "caption": "不均一な割れと漆の表現 / kintsugilacquer03",
+        "asset": "assets/direction/007_kintsugilacquer03.webp",
+        "source_sha256": "a23455fc034204ed0dfe539477b583c38f93b3bf41e9310ccb1ba17c8f2d77e8"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "茶器の縁と輪郭を変更 / urushiteaset04",
+        "asset": "assets/works/007/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.99 / v010",
+        "asset": "assets/works/007/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "題材良いが割れ方が均等。漆器の侘び寂び",
+      "漆器の縁が単なるPolyextrude。実際の縁を参考に自然で美しく"
+    ]
+  },
+  {
+    "id": "008",
+    "title": "Helix Rescue Route",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/008/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / helixatrium01",
+        "asset": "assets/direction/008_helixatrium01.webp",
+        "source_sha256": "3c71d66067addaea63a96970c2dfdaa42a51fdf5e7491d95b69d172a18df15cc"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / groundedhelix03",
+        "asset": "assets/works/008/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.20",
+        "asset": "assets/works/008/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.95 / v011",
+        "asset": "assets/works/008/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "階段が地面まで降りない。レイアウト維持、実用的形状"
+    ]
+  },
+  {
+    "id": "009",
+    "title": "The Radial Aqueduct",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/009/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / aqueductplan01",
+        "asset": "assets/works/009/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.47",
+        "asset": "assets/works/009/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.92 / v009",
+        "asset": "assets/works/009/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "010",
+    "title": "Rootbound Passage",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/010/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / rootcliff01",
+        "asset": "assets/direction/010_rootcliff01.webp",
+        "source_sha256": "79671b4ea33ee58ae2a0d74c94fe2071e51051c0861b5651ec99b2df265ba38f"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / ravine02",
+        "asset": "assets/works/010/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.62",
+        "asset": "assets/works/010/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.97 / v010",
+        "asset": "assets/works/010/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "011",
+    "title": "The Rose Rupture",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/011/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "橋を主役とした案 / meridianvoid01",
+        "asset": "assets/direction/011_meridianvoid01.webp",
+        "source_sha256": "18fc5448ae4f64d6c3df6b4cdbc66da6baccaaf04d081f10d6eb40b39aa22d44"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / meridianchromatic02",
+        "asset": "assets/direction/011_meridianchromatic02.webp",
+        "source_sha256": "aafbec9dcdd43348aa02a4fbe9d9fa3a8f014a98bcab67e77e3f369771c28b38"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "花状ガラスの破片を主役に変更 / roserupture01",
+        "asset": "assets/works/011/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v011",
+        "asset": "assets/works/011/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "橋が続く。壊れる主役のテーマを根本変更"
+    ]
+  },
+  {
+    "id": "012",
+    "title": "The Raised Gate",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/012/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / gateplaza01",
+        "asset": "assets/direction/012_gateplaza01.webp",
+        "source_sha256": "d60037fd1e6ffcaa465e1d7296ab4d0b7ff929deea56448a7ca2d2819e88b668"
+      },
+      {
+        "label": "修正候補",
+        "caption": "橋・対岸の構造を追加 / canalgatecourt03",
+        "asset": "assets/direction/012_canalgatecourt03.webp",
+        "source_sha256": "df08aac254d11033dde27328b2379c7fb5ca083d8c5c667413d38f2e3c5f16ef"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "河岸と周辺景観を拡張 / canalworld04",
+        "asset": "assets/works/012/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.96 / v010",
+        "asset": "assets/works/012/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "橋のテーマは良いが対岸のディテール不足",
+      "ブロックにまとまりMinecraftのよう。周辺環境を補完し世界の広がりを"
+    ]
+  },
+  {
+    "id": "013",
+    "title": "Basalt Memory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/013/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/013/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.21",
+        "asset": "assets/works/013/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.02 / v020",
+        "asset": "assets/works/013/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "014",
+    "title": "The Crystal Scar",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/014/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/014/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.14",
+        "asset": "assets/works/014/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.47 / v007",
+        "asset": "assets/works/014/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "015",
+    "title": "Dunes of Interference",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/015/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / sandstorm02",
+        "asset": "assets/direction/015_sandstorm02.webp",
+        "source_sha256": "81bfb9fb7efccb2946f8e0e2214d6c1e9662295a8ab7f81e3073e0c9816040c9"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / sandstorm03",
+        "asset": "assets/direction/015_sandstorm03.webp",
+        "source_sha256": "88b995df48f8ec0b32a842e1e96a1cd96af14516558a65978983861bb9fe05c2"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "砂嵐を追加した地形 / sandstorm04",
+        "asset": "assets/works/015/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.10 / v017",
+        "asset": "assets/works/015/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "砂漠形状は良いがのっぺり。砂嵐を追加"
+    ]
+  },
+  {
+    "id": "016",
+    "title": "Folded Time",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/016/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / mineralfolio03",
+        "asset": "assets/works/016/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.95",
+        "asset": "assets/works/016/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.00 / v008",
+        "asset": "assets/works/016/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "017",
+    "title": "Impact Glass Basin",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/017/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / obsidian03",
+        "asset": "assets/direction/017_obsidian03.webp",
+        "source_sha256": "91cf7856e570b1def4a3f13c16108ebbc51881957cddbe1260d6a02005f61991"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / obsidian04",
+        "asset": "assets/works/017/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.10",
+        "asset": "assets/works/017/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.10 / v009",
+        "asset": "assets/works/017/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "018",
+    "title": "Travertine Observatory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/018/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/018/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.16",
+        "asset": "assets/works/018/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.02 / v007",
+        "asset": "assets/works/018/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "019",
+    "title": "The Cloisonne Moth",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/019/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "明暗を修正した鉱物案 / prismstorm04",
+        "asset": "assets/direction/019_prismstorm04.webp",
+        "source_sha256": "c89d42acf17c87117f81139bcdf3ac412a53fb0f337a1b652bf4ad35d8a4b071"
+      },
+      {
+        "label": "修正候補",
+        "caption": "七宝風の蛾に変更 / cloisonnemoth01",
+        "asset": "assets/direction/019_cloisonnemoth01.webp",
+        "source_sha256": "722edc28eaf679f32deb2667ddb87b2f03b7e9ef8b571571df6af052939c4139"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "翅・触覚・胴体の輪郭を調整 / cloisonnebutterfly02",
+        "asset": "assets/works/019/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.12 / v010",
+        "asset": "assets/works/019/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "主役のインパクト不足。主役変更",
+      "蝶の体・触覚・羽の実資料。工芸品として美しく"
+    ]
+  },
+  {
+    "id": "020",
+    "title": "Blue Fault Cathedral",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/020/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / glacialfissure04",
+        "asset": "assets/direction/020_glacialfissure04.webp",
+        "source_sha256": "70fd8bef3e3d479e72d23cab1160e443b40c97af5e53ea94d8fab6757ca5311c"
+      },
+      {
+        "label": "修正候補",
+        "caption": "岩の密度と地形の接続を調整 / screecathedral03",
+        "asset": "assets/direction/020_screecathedral03.webp",
+        "source_sha256": "3ebca764e3f6ad7d146fca1c45c3e20b541cc2253f72efa7accd0cbd84a7e22d"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "蛇行する川と船体 / meanderingboatvalley04",
+        "asset": "assets/works/020/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.84 / v006",
+        "asset": "assets/works/020/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "岩と地面の境界・ポリゴンエッジを隠すほど岩スキャッターとアラインを増やす",
+      "川が直線、船が立方体"
+    ]
+  },
+  {
+    "id": "021",
+    "title": "The Seed Lantern Orchard",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/021/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / lanterngrove01",
+        "asset": "assets/works/021/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.29",
+        "asset": "assets/works/021/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v010",
+        "asset": "assets/works/021/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "022",
+    "title": "Coral Relay Forest",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/022/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / reefvitrine01",
+        "asset": "assets/direction/022_reefvitrine01.webp",
+        "source_sha256": "3e6229763f0b32b90f4b3e1b1dd4d02752a3b12c2e7e665399caa102dd423059"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / reefcanopy02",
+        "asset": "assets/works/022/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.33",
+        "asset": "assets/works/022/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.94 / v010",
+        "asset": "assets/works/022/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "単なるLシステムに見える。枝の伸長・増加とノイズで有機性"
+    ]
+  },
+  {
+    "id": "023",
+    "title": "Mycelium Junction",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/023/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / networkplate02",
+        "asset": "assets/direction/023_networkplate02.webp",
+        "source_sha256": "0f74b4f355ebc14ab2fd7ec4592c6599c24c3acb77c1ab00ed9b0fc6a0bda833"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / networkplate03",
+        "asset": "assets/works/023/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.89",
+        "asset": "assets/works/023/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.96 / v010",
+        "asset": "assets/works/023/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "質感とモチーフは良い。背景に補助オブジェクト"
+    ]
+  },
+  {
+    "id": "024",
+    "title": "The Moon Lacquer Fan",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/024/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "花を主役にした案 / lotusjewel01",
+        "asset": "assets/direction/024_lotusjewel01.webp",
+        "source_sha256": "7851c6e6dac189031fc2f0cb2b9a90f9956f54fa8691f231f9b412b6f3dac1ed"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "扇のモチーフに変更 / moonlacquerfan02",
+        "asset": "assets/works/024/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.77",
+        "asset": "assets/works/024/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v010",
+        "asset": "assets/works/024/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "078と花テーマが重複。花以外か形状工夫"
+    ]
+  },
+  {
+    "id": "025",
+    "title": "Sporelight Basin",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/025/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / mossisland01",
+        "asset": "assets/direction/025_mossisland01.webp",
+        "source_sha256": "7d5740abc4057758a788dbe0b507f7c3b447733dc413d6d6df7dad4bd076f17a"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / sporedrift02",
+        "asset": "assets/works/025/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.57",
+        "asset": "assets/works/025/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.97 / v010",
+        "asset": "assets/works/025/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "キノコ感・胞子と美しいレイアウト"
+    ]
+  },
+  {
+    "id": "026",
+    "title": "Nautilus Nursery",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/026/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / conservatoryfolio01",
+        "asset": "assets/works/026/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.98",
+        "asset": "assets/works/026/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.26 / v005",
+        "asset": "assets/works/026/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "027",
+    "title": "The Tendril Archive",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/027/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "金色の枝と先端球の案 / auricarchive02",
+        "asset": "assets/direction/027_auricarchive02.webp",
+        "source_sha256": "6cec576b0fbda00be134f8666b215ded290fa5cad170b2f5b4cc3d40bbd6b10f"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "先端表現の修正 / auricarchive03",
+        "asset": "assets/works/027/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.16",
+        "asset": "assets/works/027/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.03 / v011",
+        "asset": "assets/works/027/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "インパクト不足、地味。エレガントに",
+      "線のままの先端がある。全て球体に統一"
+    ]
+  },
+  {
+    "id": "028",
+    "title": "Dendrite Nightfall",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/028/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/028/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.06",
+        "asset": "assets/works/028/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.17 / v012",
+        "asset": "assets/works/028/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "029",
+    "title": "The Frozen Fabric Fall",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/029/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / textileB02",
+        "asset": "assets/works/029/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.30",
+        "asset": "assets/works/029/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.95 / v017",
+        "asset": "assets/works/029/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "030",
+    "title": "Wind Choir Canopy",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/030/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / windchoirF48v005",
+        "asset": "assets/works/030/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.61",
+        "asset": "assets/works/030/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v018",
+        "asset": "assets/works/030/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "031",
+    "title": "The Pleated Sea",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/031/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / porcelainwave01",
+        "asset": "assets/works/031/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.43",
+        "asset": "assets/works/031/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 2.17 / v005",
+        "asset": "assets/works/031/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "032",
+    "title": "Ribbon Gravity Well",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/032/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / ribboncyclorama02",
+        "asset": "assets/works/032/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.13",
+        "asset": "assets/works/032/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.07 / v006",
+        "asset": "assets/works/032/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "構造物は良い。地面端を隠す曲面とグラデーション"
+    ]
+  },
+  {
+    "id": "033",
+    "title": "The Woven Saddle",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/033/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "反復する屋根構造 / wovenpavilioncourt01",
+        "asset": "assets/direction/033_wovenpavilioncourt01.webp",
+        "source_sha256": "0998f971a04e00517ac77f88c1cd49018ce76e8f9cc97b8ba0014162c4c56f82"
+      },
+      {
+        "label": "修正候補",
+        "caption": "連続するアーチと配置 / wovencontinuum02",
+        "asset": "assets/direction/033_wovencontinuum02.webp",
+        "source_sha256": "62e66c4cc069964b4c18990b43babe7ca467e942256ec5e35f31086b6f17ecd9"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "材質・配色を変更 / wovenartisan03",
+        "asset": "assets/works/033/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.13 / v009",
+        "asset": "assets/works/033/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "地面端と単一屋根。連続する民族的建造物の屋根アーチ",
+      "4つコピーした配置ではなく自然なアークの数学的美しさ",
+      "形状背景は良い。地面と同色・水色の質感を変更"
+    ]
+  },
+  {
+    "id": "034",
+    "title": "Metal Tide Observatory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/034/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / satinwave01",
+        "asset": "assets/direction/034_satinwave01.webp",
+        "source_sha256": "38b2364fda8a341590d9d93d86ca76fd69a29d35f88ae983e8bc4f571dfc4a01"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / satinwave02",
+        "asset": "assets/works/034/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.25",
+        "asset": "assets/works/034/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.00 / v010",
+        "asset": "assets/works/034/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "メインほぼ維持。黒い余白に小さなアクセント"
+    ]
+  },
+  {
+    "id": "035",
+    "title": "The Tension Garden",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/035/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / tensioncourt02",
+        "asset": "assets/direction/035_tensioncourt02.webp",
+        "source_sha256": "e70f75b3757a8f92060e8dd9c814bcb8f108091e135224458c25e8305ca60739"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / tensioncourt03",
+        "asset": "assets/direction/035_tensioncourt03.webp",
+        "source_sha256": "42cc1e5f182cf3f465784dc291ed1e6c74f769a19333a3f9618187e830866855"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / tensiontrueclear05",
+        "asset": "assets/works/035/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.02 / v010",
+        "asset": "assets/works/035/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "暗く寂しい周囲。構造維持、均等で自然な補助物",
+      "メッシュ干渉・貫通を回避し美しく配置",
+      "まだメッシュが干渉してめり込む"
+    ]
+  },
+  {
+    "id": "036",
+    "title": "The Split Silk Canyon",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/036/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / silkgallery02",
+        "asset": "assets/direction/036_silkgallery02.webp",
+        "source_sha256": "4dc5ce43495a036859f110b3fd38d89f07f532ff343fb586a77132692c4d8b9f"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / silkgallery03",
+        "asset": "assets/direction/036_silkgallery03.webp",
+        "source_sha256": "29732f484c9319f69080097a192bc3ae7758d6a91d516a5a824bae9592a68da9"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / silkledcanyon04",
+        "asset": "assets/works/036/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.39 / v010",
+        "asset": "assets/works/036/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "照明のメリハリ不足。印象的なLEDライン"
+    ]
+  },
+  {
+    "id": "037",
+    "title": "The Planetary Clock Foundry",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/037/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/037/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.15",
+        "asset": "assets/works/037/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.48 / v007",
+        "asset": "assets/works/037/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "038",
+    "title": "Pendulums at the End of Time",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/038/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/038/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.81",
+        "asset": "assets/works/038/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.08 / v010",
+        "asset": "assets/works/038/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "039",
+    "title": "The Iris Engine",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/039/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/039/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.06",
+        "asset": "assets/works/039/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.13 / v007",
+        "asset": "assets/works/039/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "040",
+    "title": "Gyroscope Rescue Station",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/040/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / indigo04",
+        "asset": "assets/direction/040_indigo04.webp",
+        "source_sha256": "768c4815b404319de5607045547f8e3a2a7bd0c85d96afebf1eec537e30b5dab"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / indigo06",
+        "asset": "assets/direction/040_indigo06.webp",
+        "source_sha256": "52b72f0381d10208d2a8df70f664f43d0d359a626ab7a7023fce389f44998e65"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / gyroatelier01",
+        "asset": "assets/works/040/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.03 / v010",
+        "asset": "assets/works/040/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "041",
+    "title": "The Luthier Voice",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/041/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "ギアから弦楽器へ変更 / luthiervoice01",
+        "asset": "assets/direction/041_luthiervoice01.webp",
+        "source_sha256": "c2a03043582e13c53aafb32e83489372d99887755950ee53836e6062ba9483cb"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "ヴァイオリンの形状を調整 / luthiervoice02",
+        "asset": "assets/works/041/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.23",
+        "asset": "assets/works/041/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.84 / v009",
+        "asset": "assets/works/041/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "037と同じギア形状。041を根本変更",
+      "バイオリンのテーマはよいが形状をWeb資料から実物に近づける"
+    ]
+  },
+  {
+    "id": "042",
+    "title": "The Counterweight Choir",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/042/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/042/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.01",
+        "asset": "assets/works/042/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.94 / v017",
+        "asset": "assets/works/042/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "043",
+    "title": "The Walking Centipede Engine",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/043/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/043/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.44",
+        "asset": "assets/works/043/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.87 / v010",
+        "asset": "assets/works/043/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "044",
+    "title": "The Turbine Reliquary",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/044/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/044/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.17",
+        "asset": "assets/works/044/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.29 / v015",
+        "asset": "assets/works/044/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "045",
+    "title": "Orbital Tether Terminus",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/045/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / tetherlaunch01",
+        "asset": "assets/works/045/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.07",
+        "asset": "assets/works/045/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.00 / v010",
+        "asset": "assets/works/045/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "046",
+    "title": "The Broken Astrolabe",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/046/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / astrolabecosmic01",
+        "asset": "assets/direction/046_astrolabecosmic01.webp",
+        "source_sha256": "8711a453fa39757b9ad8e4bf9fbedd9c12096ea4cd23a87e755122bf969a1962"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / astrolabehalo02",
+        "asset": "assets/works/046/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 3.72",
+        "asset": "assets/works/046/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.01 / v010",
+        "asset": "assets/works/046/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "047",
+    "title": "Solar Sail at Perihelion",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/047/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / perihelioncorona01",
+        "asset": "assets/works/047/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 3.40",
+        "asset": "assets/works/047/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.96 / v010",
+        "asset": "assets/works/047/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "048",
+    "title": "The Jade Filigree Flight",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/048/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "アンモナイトを主役に変更 / ammonitearchive01",
+        "asset": "assets/direction/048_ammonitearchive01.webp",
+        "source_sha256": "3060046a07ff245068e911c1f25e9161db578dce23a901dee69ec019d9aaff13"
+      },
+      {
+        "label": "修正候補",
+        "caption": "トンボのモチーフへ変更 / amberflight02",
+        "asset": "assets/direction/048_amberflight02.webp",
+        "source_sha256": "81c3280e20c3fb5705f7f94ad6bf5ecff5f6fea3fa6cf12a8961869feea57b3a"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "翅・胴体の装飾と輪郭を調整 / jadefiligreeflight03",
+        "asset": "assets/works/048/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.02 / v010",
+        "asset": "assets/works/048/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "コンセプト不明、一から再設計",
+      "アンモナイトは026で使用済み。他の骨や別モチーフ",
+      "トンボの形が気持ち悪い。実物資料から自然で美しく"
+    ]
+  },
+  {
+    "id": "049",
+    "title": "Comet Shepherd Array",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/049/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / cometwake01",
+        "asset": "assets/direction/049_cometwake01.webp",
+        "source_sha256": "0d125395281663c48e84b9a1d07a29c061af4af153e28343b22457d7304ffc7d"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / cometshepherdprobe02",
+        "asset": "assets/works/049/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.74",
+        "asset": "assets/works/049/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.88 / v010",
+        "asset": "assets/works/049/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "隕石から伸びる先端の立方体の意味が不明"
+    ]
+  },
+  {
+    "id": "050",
+    "title": "The Accretion Observatory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/050/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/050/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 5.27",
+        "asset": "assets/works/050/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.00 / v007",
+        "asset": "assets/works/050/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "051",
+    "title": "Lunar Mass Driver",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/051/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / orbitalgallery01",
+        "asset": "assets/direction/051_orbitalgallery01.webp",
+        "source_sha256": "a2579c86d1eb71d07f1b4a87958a82f13bb0eaf570c6af3471a86a82817ae0b6"
+      },
+      {
+        "label": "修正候補",
+        "caption": "発光効果を加えた構図 / stormgallery02",
+        "asset": "assets/direction/051_stormgallery02.webp",
+        "source_sha256": "80e21933e4b21441fa5e7157497504a4af62816ebb79a329166dfc6e6459ed61"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "発光線と配置を調整 / luminousecho03",
+        "asset": "assets/works/051/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.05 / v010",
+        "asset": "assets/works/051/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "カメラワーク改善と雷のラインエフェクト",
+      "電気はマスドライバーの中を通る"
+    ]
+  },
+  {
+    "id": "052",
+    "title": "Midnight Harvest",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/052/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / limbvoyager02",
+        "asset": "assets/direction/052_limbvoyager02.webp",
+        "source_sha256": "c604818f8a6a9ad5821408dfa6784c25d9aeac8247f95600af1d3261cb1e7b5e"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "月・衛星から別の主役へ変更 / midnightharvest01",
+        "asset": "assets/works/052/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.52",
+        "asset": "assets/works/052/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.01 / v010",
+        "asset": "assets/works/052/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "人工衛星と月の貫通。配置改善、ハロウィン感、テーマ変更可"
+    ]
+  },
+  {
+    "id": "053",
+    "title": "The Suspended Crown Splash",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/053/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "透明材質を再調整 / crownwaterglass02",
+        "asset": "assets/direction/053_crownwaterglass02.webp",
+        "source_sha256": "87fb4f99923f57403895a2e3c9980e70f6aa3895d0a9cf42858494b442d17cd9"
+      },
+      {
+        "label": "修正候補",
+        "caption": "液膜・縁・飛沫の形状を修正 / crownliquid05",
+        "asset": "assets/direction/053_crownliquid05.webp",
+        "source_sha256": "d95c039055b7979493e35987dc85f378ec576562a2082e88c081e5bc4d0b3cc7"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "水滴クラウンの形状と反射を修正 / crownfluidjet06",
+        "asset": "assets/works/053/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v013",
+        "asset": "assets/works/053/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "みずみずしい透明感、本物の水のリアルなシェーディング",
+      "水に見えない。水シェーダーでクラウン再現",
+      "全く改善されない。リアルな水滴クラウンを一から",
+      "水滴クラウンでなくハンカチに見える。修正"
+    ]
+  },
+  {
+    "id": "054",
+    "title": "Tidal Gate at Blue Hour",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/054/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / tidalcyan01",
+        "asset": "assets/direction/054_tidalcyan01.webp",
+        "source_sha256": "d8e7fc22745a093ad56e1f20c147522a645ce739331b6b811b2ce5a4e70e9761"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / tidalcyan02",
+        "asset": "assets/direction/054_tidalcyan02.webp",
+        "source_sha256": "e545fc51ea91349777174c50ede533942de035f5e3f86471e3c46517aca93152"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / tidalcyan03",
+        "asset": "assets/works/054/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.97 / v010",
+        "asset": "assets/works/054/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "画面情報を補うアクセント"
+    ]
+  },
+  {
+    "id": "055",
+    "title": "The Vortex Engine",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/055/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / vortexrose01",
+        "asset": "assets/works/055/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 3.24",
+        "asset": "assets/works/055/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.06 / v014",
+        "asset": "assets/works/055/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "056",
+    "title": "The Laminar Water Harp",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/056/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / harpgallery01",
+        "asset": "assets/direction/056_harpgallery01.webp",
+        "source_sha256": "faff7033cc06c84e2bcc0ef6a6219fff27f341326a5671fdff792c8fff74d887"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / harpgallery02",
+        "asset": "assets/direction/056_harpgallery02.webp",
+        "source_sha256": "aee7dc8834af9d9cf0dd5b1183ed3cff4f1684aef84ec0f726f2c9a8ccaa6fbf"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / harpgallery03",
+        "asset": "assets/works/056/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.34 / v009",
+        "asset": "assets/works/056/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "シンプル過ぎる。驚く要素"
+    ]
+  },
+  {
+    "id": "057",
+    "title": "A Thousand Droplets Before Impact",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/057/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / impactmacro01",
+        "asset": "assets/direction/057_impactmacro01.webp",
+        "source_sha256": "26dcfc724c0030002e07035563d17d454796795bf7ff5015f94a9e6a90640254"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / impactseamless02",
+        "asset": "assets/works/057/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.43",
+        "asset": "assets/works/057/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.94 / v011",
+        "asset": "assets/works/057/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "水面の端を隠し、意味の不明なリングラインを見直す"
+    ]
+  },
+  {
+    "id": "058",
+    "title": "The Frozen Shockwave",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/058/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / shockwaveatlas01",
+        "asset": "assets/works/058/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.43",
+        "asset": "assets/works/058/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.97 / v007",
+        "asset": "assets/works/058/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "059",
+    "title": "Foam Cathedral",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/059/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / opaldrift01",
+        "asset": "assets/direction/059_opaldrift01.webp",
+        "source_sha256": "33f5a81a9c6ce3ae3be1d93e257c730f50927f31d1cbeeaa1e300b46dd7d9cb6"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / opaldrift02",
+        "asset": "assets/works/059/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.96",
+        "asset": "assets/works/059/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v010",
+        "asset": "assets/works/059/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "060",
+    "title": "The Spiral Waterfall",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/060/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / spiralportrait01",
+        "asset": "assets/works/060/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 3.33",
+        "asset": "assets/works/060/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.02 / v010",
+        "asset": "assets/works/060/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "061",
+    "title": "The Mobius Library",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/061/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / vellum03",
+        "asset": "assets/works/061/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.35",
+        "asset": "assets/works/061/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.29 / v006",
+        "asset": "assets/works/061/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "062",
+    "title": "The Enneper Pavilion",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/062/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / ivorysweep02",
+        "asset": "assets/direction/062_ivorysweep02.webp",
+        "source_sha256": "41f5d387747adc085bddf45b0f566294ec951ddb4cf046560806b005accdeccf"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / ivoryrelight03",
+        "asset": "assets/works/062/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.87",
+        "asset": "assets/works/062/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.81 / v007",
+        "asset": "assets/works/062/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "063",
+    "title": "Catenoid of Two Horizons",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/063/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/063/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.81",
+        "asset": "assets/works/063/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.25 / v017",
+        "asset": "assets/works/063/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "064",
+    "title": "The Trefoil Transit",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/064/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / pavilion02",
+        "asset": "assets/direction/064_pavilion02.webp",
+        "source_sha256": "f866df592cd01357f43657da4a66f010cdf2477ed77da28f60556913c7e9e5d1"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / trefoilovalcourt01",
+        "asset": "assets/works/064/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.30",
+        "asset": "assets/works/064/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v010",
+        "asset": "assets/works/064/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "地面端を隠すか四角以外の美しい土台"
+    ]
+  },
+  {
+    "id": "065",
+    "title": "The Gyroid Threshold",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/065/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / gyroidclerestory01",
+        "asset": "assets/works/065/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.74",
+        "asset": "assets/works/065/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.85 / v006",
+        "asset": "assets/works/065/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "066",
+    "title": "The Dini Lighthouse",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/066/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/066/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.65",
+        "asset": "assets/works/066/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.31 / v006",
+        "asset": "assets/works/066/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "067",
+    "title": "The Seashell Equation",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/067/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / midnightmouth01",
+        "asset": "assets/direction/067_midnightmouth01.webp",
+        "source_sha256": "03961d0537a9382ac4e280cfff9d2e139372ea7d22b3aeedb587a5f18316b183"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / midnightmouth03",
+        "asset": "assets/direction/067_midnightmouth03.webp",
+        "source_sha256": "c4f984bdbe68456b7529f9a6c026a543c82180841f11154ef755e5cf955b7fe8"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / midnightmouth04",
+        "asset": "assets/works/067/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.04 / v006",
+        "asset": "assets/works/067/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "068",
+    "title": "The Fourier Sanctuary",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/068/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/068/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.20",
+        "asset": "assets/works/068/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.62 / v007",
+        "asset": "assets/works/068/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "069",
+    "title": "The Magnetic Pilgrimage",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/069/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / fieldmargin02",
+        "asset": "assets/works/069/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.66",
+        "asset": "assets/works/069/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.57 / v009",
+        "asset": "assets/works/069/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "070",
+    "title": "Fibonacci Launch Garden",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/070/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / porcelain03",
+        "asset": "assets/works/070/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.03",
+        "asset": "assets/works/070/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.93 / v006",
+        "asset": "assets/works/070/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "071",
+    "title": "The Strange Attractor Beacon",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/071/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / lanternroom01",
+        "asset": "assets/works/071/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.38",
+        "asset": "assets/works/071/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.77 / v008",
+        "asset": "assets/works/071/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "072",
+    "title": "The Vector Reef",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/072/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / tideline03",
+        "asset": "assets/direction/072_tideline03.webp",
+        "source_sha256": "48edae6263daf38ce8093adee03f32e236422bec885b33baad4b3400812ba286"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/072/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.37",
+        "asset": "assets/works/072/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.31 / v010",
+        "asset": "assets/works/072/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "073",
+    "title": "The Interference Archive",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/073/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / topograph02",
+        "asset": "assets/direction/073_topograph02.webp",
+        "source_sha256": "0b2238255e34d65ae3d526ef4854fa298504d17339f2169f2294a1c8a224ac48"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / topograph03",
+        "asset": "assets/works/073/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.83",
+        "asset": "assets/works/073/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.03 / v006",
+        "asset": "assets/works/073/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "074",
+    "title": "The Flocking Horizon",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/074/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / murmuration01",
+        "asset": "assets/direction/074_murmuration01.webp",
+        "source_sha256": "16e6ab2d052b5d94414f5437c327633612ddaaf3f95d574209d775b0b86f1e61"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / murmuration02",
+        "asset": "assets/works/074/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.27",
+        "asset": "assets/works/074/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.25 / v010",
+        "asset": "assets/works/074/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "075",
+    "title": "The Diffusion Labyrinth",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/075/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/075/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.61",
+        "asset": "assets/works/075/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.91 / v010",
+        "asset": "assets/works/075/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "076",
+    "title": "The Neural Signal Cathedral",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/076/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / neuralchroma02",
+        "asset": "assets/direction/076_neuralchroma02.webp",
+        "source_sha256": "a88420b97e8b12751800b6b40dc8fdda3439e7d3a3e9470aa6f5c8ea784d6dee"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / cathedraltracery04",
+        "asset": "assets/works/076/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.99",
+        "asset": "assets/works/076/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.94 / v007",
+        "asset": "assets/works/076/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "ニューラル感と080との差別化"
+    ]
+  },
+  {
+    "id": "077",
+    "title": "The DNA Transit Hall",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/077/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "初期のDNA形状 / inkhelix01",
+        "asset": "assets/direction/077_inkhelix01.webp",
+        "source_sha256": "a931219381f797513f41eb20a5ac78ac13007a5f97bff07cc516ae515efe410a"
+      },
+      {
+        "label": "修正候補",
+        "caption": "色と構図を変更 / helixchroma02",
+        "asset": "assets/direction/077_helixchroma02.webp",
+        "source_sha256": "12bcda662583fe43d22d1ca9d55e7a7b9744a56e4fa2ee48c7e1a72f1330743f"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "細長い全景の二重らせん / verticalribbon04",
+        "asset": "assets/works/077/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v010",
+        "asset": "assets/works/077/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "DNAの縦潰れと邪魔なラインを除く",
+      "改善していない。学術的DNAの細長い形状、切れている先端は不可"
+    ]
+  },
+  {
+    "id": "078",
+    "title": "Diatom Spaceport",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/078/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "放射状の花形モチーフ / radialporcelain03",
+        "asset": "assets/works/078/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.76",
+        "asset": "assets/works/078/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v011",
+        "asset": "assets/works/078/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "工夫不足。面白い絵作り",
+      "何も変わっていない。美しいモチーフ"
+    ]
+  },
+  {
+    "id": "079",
+    "title": "The Bacteriophage Citadel",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/079/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/079/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.06",
+        "asset": "assets/works/079/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.06 / v016",
+        "asset": "assets/works/079/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "080",
+    "title": "The Carbon Lattice Frontier",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/080/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / latticechroma02",
+        "asset": "assets/direction/080_latticechroma02.webp",
+        "source_sha256": "e638e20f1d1073726c9aedcaff128d409da30c96fb856c79dc364f22d42ad5f0"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / foldedhoneycomb03",
+        "asset": "assets/works/080/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.48",
+        "asset": "assets/works/080/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v010",
+        "asset": "assets/works/080/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "076との差別化"
+    ]
+  },
+  {
+    "id": "081",
+    "title": "The Resonant Ornaments",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/081/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / winesignal02",
+        "asset": "assets/direction/081_winesignal02.webp",
+        "source_sha256": "083b688c3aca68f211dc6d20537d19c0c067c6549b94b122fb4d3d80221d6c07"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / synapsecontrast02",
+        "asset": "assets/direction/081_synapsecontrast02.webp",
+        "source_sha256": "19505a974c5d239c707c8bb37bb56b5260a1c55e0f02e5b450be285321812005"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / resonantornaments03",
+        "asset": "assets/works/081/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.94 / v010",
+        "asset": "assets/works/081/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "緑の2球がシナプスに見えない"
+    ]
+  },
+  {
+    "id": "082",
+    "title": "Diffusion-Limited Growth Laboratory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/082/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / dendriteplate01",
+        "asset": "assets/direction/082_dendriteplate01.webp",
+        "source_sha256": "db57110e730b35d9e1972da347dd6b418b1ba754e8e181f98c9173b24f7a75bf"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / dendriteplate02",
+        "asset": "assets/works/082/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 4.59",
+        "asset": "assets/works/082/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.95 / v010",
+        "asset": "assets/works/082/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "083",
+    "title": "The Virus Envelope Observatory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/083/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / slateorbit02",
+        "asset": "assets/direction/083_slateorbit02.webp",
+        "source_sha256": "2d4999331096be703705c0719e2780efcd2946937f1d9664bac2262879c59016"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / slateobservatory03",
+        "asset": "assets/works/083/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 3.21",
+        "asset": "assets/works/083/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.98 / v011",
+        "asset": "assets/works/083/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "084",
+    "title": "The Mitochondrial Machine",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/084/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / foldchroma02",
+        "asset": "assets/works/084/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.61",
+        "asset": "assets/works/084/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.27 / v007",
+        "asset": "assets/works/084/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "085",
+    "title": "The Shattered Monument",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/085/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/085/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.97",
+        "asset": "assets/works/085/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.86 / v016",
+        "asset": "assets/works/085/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "086",
+    "title": "Pomegranate Study",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/086/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / ravine01",
+        "asset": "assets/direction/086_ravine01.webp",
+        "source_sha256": "f4c26a8c721f28b664cd8cf7025db5bdb9df40049f85f60cfc302defe9afb1a4"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / ravine02",
+        "asset": "assets/direction/086_ravine02.webp",
+        "source_sha256": "5db8373db13c1b86af517e2f986b2cd7acbdf9246e4766d0a176fe29c645b2b2"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / pomegranate01",
+        "asset": "assets/works/086/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.93 / v011",
+        "asset": "assets/works/086/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "087",
+    "title": "The Radial Impact Vault",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/087/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/087/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.72",
+        "asset": "assets/works/087/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.01 / v008",
+        "asset": "assets/works/087/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "088",
+    "title": "The Falling Glass Choir",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/088/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / prismhall01",
+        "asset": "assets/works/088/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.92",
+        "asset": "assets/works/088/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.81 / v007",
+        "asset": "assets/works/088/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "089",
+    "title": "Chromatic Interference",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/089/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / cityslice01",
+        "asset": "assets/direction/089_cityslice01.webp",
+        "source_sha256": "da68c820ba9dbea448c33af9627e48cd838e6a5b2942fcdae403801bce5929cb"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / cityslice02",
+        "asset": "assets/direction/089_cityslice02.webp",
+        "source_sha256": "aa35da2bb5b18b05bc6256fdc3d2a52b2ebbadda9ac214369cf27824ae0b1a2c"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "街路から抽象的な色・形へ変更 / chromaticinterference01",
+        "asset": "assets/works/089/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.92 / v007",
+        "asset": "assets/works/089/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "テーマと表現意図不明、再設計か驚く抽象美術"
+    ]
+  },
+  {
+    "id": "090",
+    "title": "The Unzipped Spacecraft Hull",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/090/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/090/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.10",
+        "asset": "assets/works/090/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.07 / v006",
+        "asset": "assets/works/090/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "091",
+    "title": "The Collapsing Column Forest",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/091/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / sunkenatrium01",
+        "asset": "assets/works/091/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.96",
+        "asset": "assets/works/091/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.31 / v006",
+        "asset": "assets/works/091/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "092",
+    "title": "The Ring That Remembered",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/092/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / eclipse01",
+        "asset": "assets/works/092/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.63",
+        "asset": "assets/works/092/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.52 / v007",
+        "asset": "assets/works/092/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "093",
+    "title": "The Caustic Ribbon Chapel",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/093/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/093/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.28",
+        "asset": "assets/works/093/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.97 / v009",
+        "asset": "assets/works/093/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "094",
+    "title": "The Lissajous Witness",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/094/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / lissajousvelvet02",
+        "asset": "assets/works/094/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 5.25",
+        "asset": "assets/works/094/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.89 / v011",
+        "asset": "assets/works/094/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "095",
+    "title": "The Type Foundry",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/095/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / typefoundry01",
+        "asset": "assets/direction/095_typefoundry01.webp",
+        "source_sha256": "9a70f768bb4bdfe338bcf41a17de37e0cc43d6cf9298c76e51f20a6b9fde1578"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / typefoundry02",
+        "asset": "assets/works/095/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 2.67",
+        "asset": "assets/works/095/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.91 / v011",
+        "asset": "assets/works/095/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "096",
+    "title": "The Wavefront Council",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/096/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/096/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.80",
+        "asset": "assets/works/096/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.11 / v007",
+        "asset": "assets/works/096/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "097",
+    "title": "The Anamorphic Eye",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/097/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/097/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.33",
+        "asset": "assets/works/097/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.27 / v006",
+        "asset": "assets/works/097/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "098",
+    "title": "The Penrose Triangle Horizon",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/098/initial-thumb.webp"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / penroseporcelain01",
+        "asset": "assets/direction/098_penroseporcelain01.webp",
+        "source_sha256": "bc262b1627ab929bcfef54d08814953be81c36589b17474ba144ccafc9b21dda"
+      },
+      {
+        "label": "修正候補",
+        "caption": "制作途中の候補画像 / penrosefacetjade03",
+        "asset": "assets/direction/098_penrosefacetjade03.webp",
+        "source_sha256": "4efef865dd98d4412092adebf7a54d20508733ac9cbecc5ae41843f92c08cf32"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / penrosevelvetfield04",
+        "asset": "assets/works/098/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.99 / v007",
+        "asset": "assets/works/098/thumb.webp"
+      }
+    ],
+    "feedback": [
+      "砂漠色の地面をやめ、主役を引き立てる背景"
+    ]
+  },
+  {
+    "id": "099",
+    "title": "The Paper Observatory",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/099/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり） / paperobservatory01",
+        "asset": "assets/works/099/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 1.14",
+        "asset": "assets/works/099/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 1.09 / v006",
+        "asset": "assets/works/099/thumb.webp"
+      }
+    ],
+    "feedback": []
+  },
+  {
+    "id": "100",
+    "title": "The Last Signal Garden",
+    "images": [
+      {
+        "label": "初稿",
+        "caption": "初期画像",
+        "asset": "assets/works/100/initial-thumb.webp"
+      },
+      {
+        "label": "Mantra 採用原版",
+        "caption": "移行に採用した原版（候補とは別系統の場合あり）",
+        "asset": "assets/works/100/mantra-thumb.webp"
+      },
+      {
+        "label": "Solaris 移行試験",
+        "caption": "原版との平均表示輝度比 0.31",
+        "asset": "assets/works/100/parity-thumb.webp"
+      },
+      {
+        "label": "Solaris 最終版",
+        "caption": "平均表示輝度比 0.90 / v009",
+        "asset": "assets/works/100/thumb.webp"
+      }
+    ],
+    "feedback": []
+  }
+]

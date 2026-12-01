@@ -41,6 +41,7 @@ python scripts/add_initial.py
 python scripts/add_hip_learning.py
 python scripts/add_hip_index.py
 python scripts/minimalize.py
+python scripts/add_direction.py
 python scripts/verify.py
 ```
 

@@ -15,7 +15,7 @@ intro={
 nav={'ホーム':'トップ','最終作品':'最終作品','初稿':'初稿','初稿→最終':'初稿・最終比較','移行比較':'Mantra・Solaris','制作の狙い':'制作意図','HIP・解説':'HIP・ノード','計測':'計測','AIと人間':'制作ログ'}
 home=(D/'index.html');s=B(home.read_text(encoding='utf8'),'html.parser'); main=s.main
 main.clear()
-content='''<h1>HoudiniとAI：100作品</h1><p class="lead">2026年11月11日〜30日に制作した100作品の画像、制作記録、検証結果。Houdini MCP、Mantra、Solaris / Karma XPUを使用。</p><div class="home-links"><a href="gallery/">最終作品一覧 <span>100点</span></a><a href="initial/">初稿一覧 <span>100点</span></a><a href="evolution/">初稿・最終版比較 <span>100点</span></a><a href="migration/">Mantra・Solaris比較 <span>100点</span></a><a href="intent/">制作意図・技術 <span>100点</span></a><a href="hip/">HIP・ノード構成 <span>100点</span></a><a href="metrics/">計測結果 <span>CSV・JSON</span></a><a href="workflow/">制作ログ・指示 <span>MCP・hython・CMD</span></a></div><section><h2>最終版（一部）</h2><div class="home-images">'''
+content='''<h1>HoudiniとAI：100作品</h1><p class="lead">2026年11月11日〜30日に制作した100作品の画像、制作記録、検証結果。Houdini MCP、Mantra、Solaris / Karma XPUを使用。</p><div class="home-links"><a href="gallery/">最終作品一覧 <span>100点</span></a><a href="initial/">初稿一覧 <span>100点</span></a><a href="evolution/">初稿・最終版比較 <span>100点</span></a><a href="direction/">制作過程・ディレクション <span>100点</span></a><a href="migration/">Mantra・Solaris比較 <span>100点</span></a><a href="intent/">制作意図・技術 <span>100点</span></a><a href="hip/">HIP・ノード構成 <span>100点</span></a><a href="metrics/">計測結果 <span>CSV・JSON</span></a><a href="workflow/">制作ログ・指示 <span>MCP・hython・CMD</span></a></div><section><h2>最終版（一部）</h2><div class="home-images">'''
 meta=__import__('json').loads((D/'data/works.json').read_text(encoding='utf8'))
 lookup={r['id']:r for r in meta}
 for i in ['001','019','033','053','063','098']:
